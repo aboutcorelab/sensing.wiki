@@ -222,4 +222,4 @@ LLM-as-a-Judge는 대규모 언어 모델을 활용한 확장 가능한 평가�
 
 ---
 
-**🤖 Generated with Claude Sonnet 4.5 by AboutCoreLab AI Trends Research Team**
+**🤖 Generated with Claude Sonnet 4.5 by @aboutcorelab AI Trends Research Team**
