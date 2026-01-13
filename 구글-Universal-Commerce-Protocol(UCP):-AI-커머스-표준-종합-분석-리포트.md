@@ -1,12 +1,3 @@
----
-title: "구글 Universal Commerce Protocol(UCP): AI 커머스 표준 종합 분석 리포트"
-date: "2026-01-13"
-category: "AI Commerce Trends"
-type: "comprehensive_report"
-verified_sources: 10
-verification_rate: "100%"
----
-
 # 구글 Universal Commerce Protocol(UCP): AI 커머스 표준 종합 분석 리포트
 
 ## 요약 (Executive Summary)
@@ -396,14 +387,5 @@ UCP는 선택이 아닌 필수다. 2026년 현재, 에이전트 커머스는 실
 ### 한국 언론
 10. [구글, AI 기반 에이전트 쇼핑 개방형 표준 UCP 공개 - 테크42](https://www.tech42.co.kr/%EA%B5%AC%EA%B8%80-ai-%EA%B8%B0%EB%B0%98-%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8-%EC%87%BC%ED%95%91-%EA%B0%9C%EB%B0%A9%ED%98%95-%ED%91%9C%EC%A4%80-ucp-%EA%B3%B5%EA%B0%9C/)
 
----
-
-**문서 정보**:
-- 작성일: 2026년 1월 13일
-- 검증 소스: 10개 (100% 검증 통과)
-- 신뢰도: 높음 (공식 문서, 기업 발표, 주요 언론)
-- 버전: 1.0
-
----
 
 *이 리포트는 검증된 소스를 기반으로 작성되었으며, AI 커머스 및 리테일 전략 수립에 활용할 수 있습니다.*
