@@ -39,6 +39,10 @@ Perplexity Computer는 19개 이종 AI 모델을 단일 인터페이스에서 �
 
 Perplexity AI는 창립 3년 만에 AI 검색 분야의 이례적 성장을 기록했다. 2023년 3월 월간 활성 사용자 200만 명에서 2026년 초 4,500만 명으로 급증했으며, ARR은 2024년 말 8,000만 달러에서 2026년 2월 약 2억 달러로 성장했다([DemandSage](https://www.demandsage.com/perplexity-ai-statistics/)). Series E-6까지 누적 투자금 15억 달러를 조달했고, 기업 가치는 212억 달러에 달한다.
 
+![DemandSage](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260313/20260313_item_01.webp)
+*출처: [DemandSage](https://www.demandsage.com/perplexity-ai-statistics/)*
+
+
 2025년 5월 한 달 기준 처리 쿼리 수 7.8억 건, 일평균 3천만 건이다. 전년 대비 전체 성장률이 800%에 달하며, 인도에서만 2025년 2분기 YoY 640% 성장을 기록하는 등 국제 확장도 가속 중이다.
 
 ### 전략적 피벗의 맥락
@@ -73,6 +77,10 @@ Perplexity Computer의 기술적 핵심은 단일 모델이 아닌 이종 멀티
 
 Personal Computer는 하드웨어가 아닌 소프트웨어다([9to5Mac](https://9to5mac.com/2026/03/11/perplexitys-personal-computer-is-a-cloud-based-ai-agent-running-on-mac-mini/)). Mac mini 위에서 항상 실행되는 앱이 브릿지 역할을 수행하며, AI 처리는 Perplexity의 보안 클라우드 서버에서 이루어진다.
 
+![9to5Mac](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260313/20260313_item_02.webp)
+*출처: [9to5Mac](https://9to5mac.com/2026/03/11/perplexitys-personal-computer-is-a-cloud-based-ai-agent-running-on-mac-mini/)*
+
+
 ```
 [사용자 Mac mini] ← 로컬 앱(브릿지) ↔ [Perplexity 보안 클라우드 서버]
        ↓                                          ↓
@@ -86,6 +94,10 @@ Gmail / Slack / GitHub / Notion / Salesforce (24/7 연결)
 #### Agent API와 MCP 이탈
 
 CTO Denis Yarats는 Ask 2026 컨퍼런스에서 Anthropic의 MCP(Model Context Protocol)에서 벗어나 전통 API와 CLI 방식으로 전환한다고 선언했다([Awesome Agents](https://awesomeagents.ai/news/perplexity-agent-api-mcp-shift/)). MCP의 문제점은 두 가지다.
+
+![Awesome Agents](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260313/20260313_item_03.webp)
+*출처: [Awesome Agents](https://awesomeagents.ai/news/perplexity-agent-api-mcp-shift/)*
+
 
 첫째, 컨텍스트 윈도우 소비 과다다. 모든 도구 정의, 파라미터 스키마, 응답 형식이 모델의 작업 메모리를 잠식하며, 장기 대화에서 오버헤드가 누적된다. 둘째, 복잡한 인증 체계다.
 
