@@ -9,4 +9,5 @@
 <!-- marketing-start -->
 - [20260311-AI-심층분석-멀티에이전트-프레임워크-심층분석](20260311-AI-심층분석-멀티에이전트-프레임워크-심층분석)
 - [20260311-AI-심층분석-claude-code-agent](20260311-AI-심층분석-claude-code-agent)
+- [20260313-AI-심층분석-perplexity-computer](20260313-AI-심층분석-perplexity-computer)
 <!-- marketing-end -->
