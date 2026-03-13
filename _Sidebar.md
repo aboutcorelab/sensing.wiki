@@ -11,4 +11,5 @@
 - [20260311-AI-심층분석-claude-code-agent](20260311-AI-심층분석-claude-code-agent)
 - [20260313-AI-심층분석-perplexity-computer](20260313-AI-심층분석-perplexity-computer)
 - [20260313-AI-심층분석-perplexity-computer](20260313-AI-심층분석-perplexity-computer)
+- [20260313-AI-심층분석-deepseek-v4](20260313-AI-심층분석-deepseek-v4)
 <!-- marketing-end -->
