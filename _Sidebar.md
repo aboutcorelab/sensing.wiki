@@ -14,4 +14,5 @@
 - [20260313-AI-심층분석-deepseek-v4](20260313-AI-심층분석-deepseek-v4)
 - [20260314-AI-심층분석-openclaw](20260314-AI-심층분석-openclaw)
 - [20260316-AI-심층분석-claude-skill-2.0](20260316-AI-심층분석-claude-skill-2.0)
+- [20260316-AI-심층분석-claude-skill-2.0](20260316-AI-심층분석-claude-skill-2.0)
 <!-- marketing-end -->
