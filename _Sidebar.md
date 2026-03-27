@@ -26,4 +26,5 @@
 - [20260323-AI-심층분석-openclaw-claw-models-analysis](20260323-AI-심층분석-openclaw-claw-models-analysis)
 - [20260323-AI-심층분석-openclaw-vs-gemini-gpt-claude-차이점-분석](20260323-AI-심층분석-openclaw-vs-gemini-gpt-claude-차이점-분석)
 - [20260327-AI-심층분석-multi-agent-framework](20260327-AI-심층분석-multi-agent-framework)
+- [20260327-AI-심층분석-agent-design-patterns](20260327-AI-심층분석-agent-design-patterns)
 <!-- marketing-end -->
