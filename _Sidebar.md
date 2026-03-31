@@ -31,6 +31,7 @@
 - [20260327-AI-심층분석-agent-design-patterns](20260327-AI-심층분석-agent-design-patterns)
 - [20260327-AI-심층분석-ai-agent-작성-방법-가이드-원칙](20260327-AI-심층분석-ai-agent-작성-방법-가이드-원칙)
 - [20260331-AI-심층분석-deepagent](20260331-AI-심층분석-deepagent)
+- [20260331-AI-심층분석-openclaw-soulmd-self-correction-agent-framework-비교](20260331-AI-심층분석-openclaw-soulmd-self-correction-agent-framework-비교)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
