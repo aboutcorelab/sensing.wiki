@@ -40,4 +40,5 @@
 <!-- paper-research-start -->
 - [20260327-AI-논문분석-effective-ai-agent-design](20260327-AI-논문분석-effective-ai-agent-design)
 - [20260403-AI-논문분석-agent-framework-differentiation](20260403-AI-논문분석-agent-framework-differentiation)
+- [20260403-AI-논문분석-agent-framework-differentiation](20260403-AI-논문분석-agent-framework-differentiation)
 <!-- paper-research-end -->
