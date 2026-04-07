@@ -1,199 +1,250 @@
-# Agent Framework를 Harness Engineering을 통해 차별화하는 방법 -- 심층 분석 리포트
+# Agent Framework를 Harness Engineering을 통해 차별화하는 방법 — 심층 분석 리포트
 
 > 작성일: 2026-04-08 | 작성: 어바웃코어랩 AI 리서치팀
 
 ## 1. Executive Summary (경영진 요약)
 
-> **리포트 목적**: 다양한 물리 디바이스 포트폴리오를 보유한 기업이 Agent Framework 경쟁에서 Harness Engineering을 통해 차별화할 수 있는 전략 방향을 제안한다.
+> **리포트 목적**: 다양한 디바이스 포트폴리오(모바일, 워치, 가전, TV)를 보유한 기업이 Agent Framework에서 Harness Engineering을 통해 어떻게 차별화된 경쟁 우위를 확보할 수 있는지에 대한 전략적 방향을 제시한다.
 
 **[SCR 프레이밍]**
-- **상황(S)**: 2025년이 AI 에이전트의 해였다면, 2026년은 에이전트 하네스(Harness)의 해이다. Anthropic, OpenAI, Google, Microsoft 등 주요 AI 기업이 모두 에이전트 프레임워크를 출시했고, Gartner는 2026년 말까지 엔터프라이즈 앱의 40%가 AI 에이전트를 탑재할 것으로 전망한다([Gartner, 2025](https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025)). 이제 에이전트 프레임워크 자체는 상품화(commoditization)되고 있으며, 차별화의 핵심 축이 '어떤 모델을 쓰느냐'에서 '어떤 하네스를 설계하느냐'로 이동하고 있다.
-- **문제(C)**: 소프트웨어 영역의 하네스 설계는 경쟁사도 동일한 패턴을 적용할 수 있어 지속적 차별화가 어렵다. 모바일, 워치, 가전, TV 등 다양한 디바이스 포트폴리오를 보유한 기업이 "디지털 월드의 Agent를 Physical World로 꺼내는" 비전을 실현하려면, 소프트웨어 하네스만으로는 충분하지 않다.
-- **해결(R)**: 물리 디바이스 포트폴리오를 Harness Engineering의 고유 자산으로 활용하여 **Device-Aware Harness**, **Cross-Device Context Handoff**, **Physical-Digital Feedback Loop** 세 가지 차별화 축을 구축해야 한다. 경쟁사가 소프트웨어 하네스에 머무를 때, 하드웨어-소프트웨어 통합 하네스로 진입 장벽을 만드는 것이 핵심 전략이다.
+- **상황(S)**: 2025년은 AI 에이전트의 해였고, 2026년은 '에이전트 하네스(Agent Harness)'의 해로 전환되고 있다. OpenAI, Anthropic, Google, Microsoft 등 주요 AI 기업이 하네스 설계 패턴을 공개하며, Meta는 에이전트 하네스 기술을 보유한 Manus를 약 20억 달러에 인수했다. 이는 모델 자체보다 하네스가 더 큰 가치를 지닌다는 시장의 평가이다.
+- **문제(C)**: Agent Framework 시장의 경쟁이 심화되면서 LangGraph, CrewAI, Microsoft Agent Framework 등 동일 포지션의 경쟁자가 난립하고 있다. 그러나 대부분의 프레임워크가 디지털 세계(소프트웨어) 에이전트에 집중하고 있어, 물리 세계(Physical World)로의 확장은 아직 블루오션이다. 다양한 디바이스 포트폴리오를 보유한 기업만이 이 기회를 실현할 수 있으며, 이를 놓치면 소프트웨어 전용 에이전트 기업에 플랫폼 리더십을 빼앗길 수 있다.
+- **해결(R)**: '디바이스-네이티브 하네스 아키텍처'를 구축하여 디지털 에이전트를 물리 세계로 확장하는 것이 핵심 전략이다. 모바일, 워치, 가전, TV 각각의 센서/액추에이터에 최적화된 하네스를 설계하고, MCP/A2A 프로토콜 기반의 크로스디바이스 오케스트레이션을 통해 경쟁사가 모방하기 어려운 통합 에이전트 경험을 제공해야 한다.
 
 **핵심 포인트 (5가지)**:
-1. **Harness Engineering이 새로운 경쟁 무기이다**: Anthropic은 "모델을 동일하게 유지하면서 하네스만 변경해도 에이전트를 평균에서 최상위로 끌어올릴 수 있다"고 발표했다([Anthropic, 2026](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)). OpenAI Codex 팀은 3명이 하네스 엔지니어링으로 5개월간 100만 줄, 1,500 PR을 달성했다([OpenAI, 2026](https://openai.com/index/harness-engineering/)).
-2. **에이전트 프레임워크는 이미 상품화 단계에 진입했다**: Claude Agent SDK, OpenAI Agents SDK, Google ADK, Microsoft Agent Framework 등 주요 플레이어가 모두 SDK를 제공하며, MCP(월 9,700만 다운로드)와 A2A 프로토콜이 표준으로 수렴 중이다([MorphLLM, 2026](https://www.morphllm.com/ai-agent-framework)).
-3. **물리 디바이스 하네스가 진정한 차별화 축이다**: 소프트웨어 하네스는 복제 가능하지만, 모바일-워치-TV-가전에 걸친 Cross-Device Harness는 하드웨어 포트폴리오 없이는 구현 불가능하다. Samsung은 이미 Gemini+Perplexity+Bixby 3중 AI 전략과 4.3억 SmartThings 사용자 기반으로 이 방향을 선점하고 있다([Samsung Newsroom, 2026](https://news.samsung.com/global/connected-comprehension-inside-samsungs-2026-ai-home)).
-4. **Physical AI 시장이 급성장 중이다**: Embodied AI 시장은 2025년 44.4억 달러에서 2030년 230.6억 달러로 CAGR 39.0% 성장이 예상되며, 엣지 AI 시장은 2025년 249.1억 달러에서 2033년 1,186.9억 달러로 성장 전망이다([Edge AI Vision Alliance, 2026](https://www.edge-ai-vision.com/2026/03/2026-the-year-intelligence-gets-physical/)).
-5. **MCP를 물리 디바이스로 확장하면 에이전트의 도구 접근 범위가 혁신적으로 넓어진다**: IoT 디바이스를 MCP 서버로 노출하면, AI 에이전트가 물리 세계의 센서와 액추에이터를 소프트웨어 도구처럼 자연스럽게 호출할 수 있다.
+- **하네스가 진정한 경쟁 우위이다.** Meta의 Manus $2B 인수가 증명하듯, 데모에서 잘 작동하는 에이전트와 프로덕션에서 신뢰할 수 있는 에이전트의 차이는 전적으로 하네스 품질에 달렸다. ([MorphLLM](https://www.morphllm.com/agent-engineering))
+- **디지털-물리 연속체가 다음 전장이다.** Microsoft Magma(VLA 모델), AWS Physical AI(에지-클라우드), NVIDIA Jetson Thor(에지 추론)가 물리 세계 에이전트 인프라를 구축하고 있으며, Gartner는 2026년까지 기업 앱의 40%가 AI 에이전트를 포함할 것으로 예측한다. ([Microsoft Research](https://www.microsoft.com/en-us/research/blog/magma-a-foundation-model-for-multimodal-ai-agents-across-digital-and-physical-worlds/))
+- **다양한 디바이스 포트폴리오가 전략적 자산이다.** Samsung(SmartThings 4.3억 사용자)과 LG(Agent Appliances)가 CES 2026에서 보여주었듯, 모바일-워치-가전-TV를 아우르는 통합 에이전트 플랫폼은 소프트웨어 전용 기업이 구축할 수 없는 해자(moat)이다. ([Samsung Newsroom](https://news.samsung.com/global/samsung-presents-your-companion-to-ai-living-at-the-first-look-during-ces-2026))
+- **표준 프로토콜이 게임 체인저이다.** Anthropic의 MCP(Model Context Protocol)는 AI의 USB-C로 불리며, Google의 A2A(Agent2Agent) 프로토콜은 프레임워크 무관 에이전트 간 통신을 표준화한다. 이 두 프로토콜을 디바이스 하네스에 통합하면 개방형 에코시스템의 허브가 될 수 있다. ([Anthropic](https://www.anthropic.com/news/model-context-protocol), [Google ADK](https://google.github.io/adk-docs/a2a/))
+- **멀티 에이전트 아키텍처는 45% 빠른 문제 해결과 60% 높은 정확도를 달성한다.** BCG 분석에 따르면 관계적 지능(relational intelligence)이 에이전틱 시대의 핵심 차별화 요소이며, 이는 디바이스 포트폴리오를 통해 축적된 사용자 컨텍스트 데이터에서 나온다. ([BCG](https://www.bcg.com/publications/2025/agents-accelerate-next-wave-of-ai-value-creation))
 
-![Samsung’s Digital Appliances leadership highlighted the company’s industry-leading innovation and vision for the smart home of tomorrow](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260408/20260408_item_03.webp)
-*Samsung’s Digital Appliances leadership highlighted the company’s industry-leading innovation and vision for the smart home of tomorrow*
-*출처: [Home Companion: Comprehension of Samsung Bespoke AI 2026](https://news.samsung.com/global/connected-comprehension-inside-samsungs-2026-ai-home)*
-
-
-![By Ryan Lopopolo, Member of the Technical Staff](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260408/20260408_item_02.webp)
-*By Ryan Lopopolo, Member of the Technical Staff*
-*출처: [Harness engineering: leveraging Codex in an agent-first world](https://openai.com/index/harness-engineering/)*
+![An abstract illustration of critical context connecting to a central hub](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260408/20260408_item_03.webp)
+*An abstract illustration of critical context connecting to a central hub*
+*출처: [Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol)*
 
 
-![Anthropic logo](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260408/20260408_item_01.webp)
-*Anthropic logo*
-*출처: [Effective harnesses for long-running agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)*
+![Next-generation AI-powered devices and experiences to be showcased at the company’s exclusive exhibition through January 7](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260408/20260408_item_02.webp)
+*Next-generation AI-powered devices and experiences to be showcased at the company’s exclusive exhibition through January 7*
+*출처: [Samsung Presents ‘Your Companion to AI Living’ at The First Look During CES 2026](https://news.samsung.com/global/samsung-presents-your-companion-to-ai-living-at-the-first-look-during-ces-2026)*
+
+
+![Explore Magma, a foundation model that can empower AI assistants to interpret environments, plan actions, and execute tasks across digital and phys...](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260408/20260408_item_01.webp)
+*Explore Magma, a foundation model that can empower AI assistants to interpret environments, plan actions, and execute tasks across digital and phys...*
+*출처: [Magma, AI for digital and physical worlds](https://www.microsoft.com/en-us/research/blog/magma-a-foundation-model-for-multimodal-ai-agents-across-digital-and-physical-worlds/)*
 
 
 ---
 
 ## 2. 주요 관심 이슈 (Key Concerns)
 
-### 이슈 1: 하네스 설계 역량이 조직의 AI 경쟁력을 결정한다
+### 이슈 1: "하네스 표준화 전쟁"에서의 포지셔닝
 
-Harness Engineering은 2026년 AI 엔지니어링의 가장 중요한 신규 분야로 부상했다. Anthropic의 연구에 따르면, 에이전트의 생산 품질은 모델 성능보다 하네스 설계에 더 크게 좌우된다([Anthropic, 2026](https://www.anthropic.com/engineering/harness-design-long-running-apps)). 핵심 원리는 5대 기둥으로 정리된다: 도구 오케스트레이션, 가드레일/안전 제약, 에러 복구/피드백 루프, 관찰 가능성, 휴먼-인-더-루프([NxCode, 2026](https://www.nxcode.io/resources/news/what-is-harness-engineering-complete-guide-2026)). 현재 상태는 대부분의 기업이 소프트웨어 영역의 하네스(코드 에이전트, 문서 처리 등)에만 집중하고 있으며, 물리 디바이스 하네스를 체계적으로 설계한 사례는 극히 드물다. 변곡점은 2026년 하반기 MCP 기반 IoT 통합이 본격화되는 시점이며, 이때까지 디바이스 하네스 표준을 선점하지 못하면 후발 주자로 전락할 수 있다.
+에이전트 프레임워크 시장이 급속히 표준화되고 있다. Anthropic MCP는 Linux Foundation 산하 AAIF에 기증되어 사실상 업계 표준이 되었고, Google A2A는 프레임워크 간 상호운용성을 보장한다. 현재 이 표준들은 디지털(소프트웨어) 에이전트 중심으로 설계되어 있으나, 물리 디바이스 확장을 위한 MCP 서버/A2A 에이전트 구현 사례가 등장하고 있다(Anthropic 해커톤에서의 3D 프린터 MCP 서버 등). 6개월 내에 디바이스 연결을 위한 MCP/A2A 확장 표준이 정립될 가능성이 높으며, 이 시점에 표준 제정에 참여하지 못하면 후발 주자가 될 수 있다. ([Anthropic MCP](https://www.anthropic.com/news/model-context-protocol))
 
-### 이슈 2: Apple-Google 제휴로 디바이스 AI 에코시스템 경쟁이 재편되고 있다
+### 이슈 2: "에지 추론 성능" 격차에 따른 디바이스별 에이전트 품질
 
-Apple이 OpenAI 대신 Google과 다년간 협력 협정을 체결하여 Gemini 기반 Apple Foundation Models를 구축하기로 했다([CNBC, 2026](https://www.cnbc.com/2026/02/25/samsung-s26-launch-gemini-ai-apple-siri.html)). 이로써 Google의 AI 모델이 Android와 iOS 양대 플랫폼에 동시 탑재되는 초유의 상황이 발생했다. Samsung은 Gemini(에이전틱 작업) + Perplexity(웹 쿼리) + Bixby(온디바이스) 3중 AI 엔진으로 대응하고 있으나, 모델 계층에서는 Google 의존도가 높아졌다. 이 상황에서 모델이 아닌 하네스로 차별화하는 전략이 더욱 중요해졌다.
+NVIDIA Jetson Thor가 에지에서 대형 VLM/VLA 모델을 실시간 실행할 수 있게 되면서, 디바이스의 컴퓨팅 파워가 에이전트 품질을 직접 결정하는 시대가 열렸다. 모바일과 TV는 비교적 충분한 컴퓨팅 자원을 가지지만, 워치와 소형 가전은 자원이 제한적이다. 이 격차를 하네스 레벨에서 해결하지 못하면 "디바이스마다 에이전트 경험이 다른" 파편화 문제가 발생한다. 에지-클라우드 하이브리드 추론 전략을 하네스 아키텍처에 내장해야 한다. ([NVIDIA Blog](https://blogs.nvidia.com/blog/jetson-thor-physical-ai-edge/))
 
-### 이슈 3: 엣지 디바이스에서의 에이전트 실행 효율성이 기술적 병목이다
+### 이슈 3: 경쟁사와 동일 포지션에서의 차별화 시간 압박
 
-물리 디바이스 하네스의 최대 과제는 엣지 컴퓨팅 제약이다. 멀티 에이전트 대화 한 건당 20회 이상의 LLM 호출이 발생하는 현재 아키텍처는 클라우드 환경에서는 문제없지만, 워치나 이어버드 같은 소형 디바이스에서는 실행 불가능하다. AWS의 온디바이스 SLM과 에이전틱 오케스트레이션 연구가 이 문제의 해결 방향을 제시하고 있으나([AWS, 2026](https://aws.amazon.com/blogs/industries/on-device-slms-with-agentic-orchestration-for-hyper-personalized-customer-experiences-in-telecom/)), 디바이스 유형별 최적 SLM-LLM 하이브리드 아키텍처는 아직 확립되지 않았다.
+Samsung과 LG가 각각 SmartThings/Agent Appliances 전략을 공격적으로 전개하고 있으며, Arm 진영은 Embedded World 2026에서 분산 에이전트 오케스트레이션 데모를 선보였다. AWS, Microsoft, Google 모두 Physical AI 솔루션을 출시하고 있다. 차별화 창(differentiation window)은 12-18개월로 추정되며, 이 기간 내에 디바이스-네이티브 하네스 아키텍처를 구축하지 못하면 범용 클라우드 에이전트 솔루션에 의존하게 되어 하드웨어 차별화의 의미가 희석된다.
 
 ---
 
 ## 3. 주제 배경 및 현황 (Background & Current State)
 
-Harness Engineering은 AI 에이전트 주변의 시스템, 제약, 피드백 루프를 설계하는 분야로, 2025년 말부터 본격적으로 학문적/산업적 정체성을 갖추기 시작했다. 말(AI 모델)과 마구(Harness)의 비유가 핵심을 잘 표현한다: 말이 아무리 강력해도 안장, 굴레, 고삐 없이는 그 능력을 생산적으로 활용할 수 없다([NxCode, 2026](https://www.nxcode.io/resources/news/what-is-harness-engineering-complete-guide-2026)). 엔지니어링 팀의 역할도 근본적으로 변화하고 있다. 더 이상 코드를 직접 작성하는 것이 아니라 "환경을 설계하고, 의도를 명세하고, 피드백 루프를 구축"하는 것이 주요 업무가 되었다.
+### Harness Engineering의 부상
 
-에이전트 프레임워크 시장은 프로바이더 네이티브 SDK와 독립 프레임워크로 양분되어 있다. Claude Agent SDK는 200개 이상 MCP 서버와의 통합 깊이에서, OpenAI Agents SDK는 에이전트 간 핸드오프 모델의 깔끔함에서, Google ADK는 4개 언어(Python, TypeScript, Java, Go) 지원과 네이티브 A2A 프로토콜에서, Microsoft Agent Framework은 AutoGen+Semantic Kernel 결합의 엔터프라이즈 기능에서 각각 차별점을 갖는다([MorphLLM, 2026](https://www.morphllm.com/ai-agent-framework)). 독립 프레임워크 중에서는 LangGraph가 영구 체크포인팅과 타임트래블 디버깅으로, CrewAI가 45,900개 이상 GitHub 스타와 월 520만 다운로드의 커뮤니티 규모로 각각 강세를 보인다.
+Harness Engineering은 AI 에이전트를 감싸는 인프라 전체를 설계하는 신흥 분야이다. Anthropic은 이를 "강력하지만 예측 불가능한 AI 에이전트가 신뢰할 수 있는 출력을 생산하도록 안내하는 제약, 도구, 피드백 루프, 문서화, 검증 시스템의 설계"로 정의한다. 완전한 하네스는 LLM, 도구, 계획 루프, 컨텍스트 엔지니어링, 샌드박스, 메모리, 오케스트레이션 레이어, 서빙 레이어로 구성된다. 핵심 통찰은 에이전트의 성패가 모델이 아닌 하네스에 의해 결정된다는 것이다. ([Anthropic Engineering](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents))
 
-프로토콜 표준화도 빠르게 진행 중이다. MCP(Model Context Protocol)는 Anthropic이 개발하여 2025년 12월 Linux Foundation의 AAIF에 기부했으며, 2026년 2월 기준 월 9,700만 SDK 다운로드를 기록하고 있다. A2A(Agent-to-Agent Protocol)는 Google Cloud가 2025년 4월 발표했으며, ACP(Agent Communication Protocol)가 A2A로 통합되어 Linux Foundation 거버넌스 하에 표준화되었다([DEV Community, 2026](https://dev.to/pockit_tools/mcp-vs-a2a-the-complete-guide-to-ai-agent-protocols-in-2026-30li)). MCP는 에이전트-도구 간 수직 통합, A2A는 에이전트 간 수평 통합을 담당하며, 이 두 프로토콜이 에이전트 생태계의 표준 인프라를 형성하고 있다.
+2025년 에이전트 프레임워크 경쟁이 치열해지면서 OpenAI(Agents SDK), Google(ADK), Anthropic(Agent SDK), Microsoft(Agent Framework), LangChain(LangGraph), CrewAI 등이 시장에 진입했다. 그러나 2026년으로 접어들면서 업계의 관심은 프레임워크 자체에서 '하네스 품질'로 이동했다. Meta가 Manus를 약 20억 달러에 인수한 핵심 이유가 모델이 아닌 하네스 기술이었다는 사실은 이 전환을 상징적으로 보여준다. ([MorphLLM](https://www.morphllm.com/agent-engineering))
 
-동시에 Physical AI 시장이 급성장하며 AI가 디지털 세계에서 물리 세계로 확장되고 있다. NVIDIA는 Omniverse, Isaac, Cosmos, Jetson Thor, OSMO로 구성된 풀스택 Physical AI 프레임워크를 제공하며([NVIDIA Blog, 2026](https://blogs.nvidia.com/blog/physical-ai-open-models-robot-autonomous-systems-omniverse/)), Sim-to-Real 파이프라인(시뮬레이션 → 정책 훈련 → 실세계 배포)을 표준화했다. CES 2026에서는 Meta Ray-Ban 스마트 글래스, XGIMI MemoMind AI 글래스, Bosch Cook AI 등 에이전틱 AI가 탑재된 소비자 디바이스가 본격 등장했다([Arm Newsroom, 2026](https://newsroom.arm.com/blog/top-trends-for-ces-2026)).
+### Physical AI: 디지털에서 물리 세계로의 확장
+
+동시에 AI 에이전트의 영역이 디지털 세계에서 물리 세계로 확장되는 거대한 트렌드가 진행 중이다. Microsoft Research의 Magma는 디지털과 물리 환경 모두에서 작동하는 Vision-Language-Action(VLA) 파운데이션 모델을 선보였으며, AWS는 Strands Agents + Bedrock AgentCore + NVIDIA GR00T를 결합한 에지-클라우드 Physical AI 아키텍처를 공개했다. NVIDIA는 Jetson Thor를 통해 에지 디바이스에서 대형 트랜스포머 모델의 실시간 추론을 가능하게 했다. Arm은 Embedded World 2026에서 분산 에이전트들이 중앙 게이트웨이 없이 서로를 발견하고 실시간으로 조율하는 데모를 선보였다. ([Microsoft Magma](https://www.microsoft.com/en-us/research/blog/magma-a-foundation-model-for-multimodal-ai-agents-across-digital-and-physical-worlds/), [AWS Physical AI](https://aws.amazon.com/blogs/opensource/building-intelligent-physical-ai-from-edge-to-cloud-with-strands-agents-bedrock-agentcore-claude-4-5-nvidia-gr00t-and-hugging-face-lerobot/), [NVIDIA Jetson Thor](https://blogs.nvidia.com/blog/jetson-thor-physical-ai-edge/), [Arm Embedded World 2026](https://newsroom.arm.com/blog/arm-embedded-world-2026))
+
+### 디바이스 기업의 에이전트 전략
+
+Samsung은 CES 2026에서 'Companion to AI Living' 비전을 공개하며, AI를 회사의 R&D, 제품 개발, 운영, 사용자 경험을 연결하는 철학으로 제시했다. SmartThings는 4억 3천만 사용자를 서비스하며, Bespoke AI 가전이 'Home Companion'으로 진화하고 있다. LG는 'AI in Action' 3대 전략 축을 통해 Agent Appliances 개념을 도입했으며, ThinQ+webOS 플랫폼으로 디바이스를 오케스트레이션된 시스템으로 연결하고, CLOiD 홈 로봇을 물리 환경에서 행동하는 전문 에이전트로 출시했다. AI 통합 가전 시장은 2025-2032년 CAGR 14%로 성장이 전망된다. ([Samsung CES 2026](https://news.samsung.com/global/samsung-presents-your-companion-to-ai-living-at-the-first-look-during-ces-2026), [LG CES 2026](https://www.lg.com/global/mobility/media-center/press-release/20260105-event-lg-ai-in-action-ces2026))
 
 ---
 
 ## 4. 심층 분석 (Deep Analysis)
 
-### 4-1. 기술적 분석: Harness Engineering의 핵심 아키텍처
+### 4-1. 기술적 분석: Harness 설계 패턴과 아키텍처
 
-**Anthropic의 이중 에이전트 구조와 3-에이전트 아키텍처**
+#### Anthropic의 하네스 아키텍처: 생성-평가 분리 원칙
 
-Anthropic은 두 가지 하네스 아키텍처를 공개했다. 첫 번째는 장시간 실행 에이전트를 위한 **Initializer-Coding Agent** 구조이다([Anthropic, 2026](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)). 핵심 문제는 에이전트가 복수의 컨텍스트 윈도우에서 작업할 때 이전 세션의 기억이 없다는 것이다. 해결책으로 초기화 에이전트가 첫 세션에서 환경(init.sh, progress 파일, 기능 목록)을 설정하고, 이후 코딩 에이전트가 세션별로 점진적 작업을 수행한다. 기능 목록을 200개 이상 항목의 JSON으로 관리하며, 브라우저 자동화 도구(Puppeteer MCP)를 통한 E2E 테스트가 에이전트 성능을 획기적으로 향상시켰다.
+Anthropic은 두 가지 핵심 하네스 패턴을 공개했다. 첫째, **Initializer-Coding Agent 패턴**은 장시간 실행 에이전트의 컨텍스트 연속성 문제를 해결한다. Initializer가 환경을 설정하고 200개 이상의 상세 사양을 JSON 형식으로 생성한 뒤, Coding Agent가 세션마다 진행 파일과 git 히스토리를 읽어 이전 작업을 이해하고 단일 기능을 점진적으로 구현한다. 핵심 발견은 JSON이 Markdown보다 에이전트의 부적절한 수정에 강하다는 것이다. ([Anthropic - Effective Harnesses](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents))
 
-두 번째는 **Planner-Generator-Evaluator 3-에이전트 아키텍처**이다([Anthropic, 2026](https://www.anthropic.com/engineering/harness-design-long-running-apps)). Planner가 사용자 프롬프트를 포괄적 제품 사양으로 변환하고, Generator가 반복적 구현을 수행하며, Evaluator가 Playwright MCP로 실행 중인 애플리케이션과 상호작용하여 품질을 검증한다. 핵심 발견은 **자기 평가 편향(self-evaluation bias)** 문제이다: "에이전트에게 자신의 작업을 평가하도록 요청하면, 품질이 명백히 낮아도 자신감 있게 칭찬한다." 생성과 평가를 분리하는 것이 생성자를 자기 비판적으로 만드는 것보다 훨씬 효과적이었다. 이 아키텍처는 2-4시간 자율 연속 실행이 가능하며, DAW 예제에서 약 $125의 토큰 비용이 소요되었다.
+둘째, **Planner-Generator-Evaluator 3-에이전트 아키텍처**는 GAN에서 영감을 받았다. 에이전트에게 자기 작업을 평가하게 하면 품질이 명백히 낮아도 자신감 있게 칭찬하는 편향이 나타난다. 이 문제를 해결하기 위해 생성과 평가를 분리하여 Evaluator Agent가 Playwright로 실행 중인 애플리케이션과 직접 상호작용하며 품질을 검증한다. Opus 4.6에서는 자동 컴팩션을 통한 연속 세션이 가능해져 2-4시간 연속 실행이 가능하다(비용 약 $125/세션). ([Anthropic - Harness Design](https://www.anthropic.com/engineering/harness-design-long-running-apps))
 
-**컨텍스트 관리 전략: 컴팩션 vs 리셋**
+#### OpenAI의 하네스 아키텍처: 에이전트 가독성과 이식성
 
-컨텍스트 관리에서 중요한 발견이 있다. Claude Sonnet 4.5에서는 컴팩션(대화 요약) 대신 **컨텍스트 리셋**(컨텍스트를 완전히 비우고 구조화된 핸드오프 아티팩트로 대체)이 더 효과적이었다. 그러나 Claude Opus 4.6의 성능 개선으로 이 필요성이 줄어들어, "하네스 구성 요소는 모델 한계에 대한 가정을 인코딩하므로 지속적 재검증이 필요하다"는 원칙이 도출되었다. 이 원칙은 물리 디바이스 하네스에도 직접 적용된다: 디바이스의 컴퓨팅 역량이 발전함에 따라 하네스 아키텍처도 지속적으로 업데이트해야 한다.
+OpenAI는 Codex 하네스에서 '에이전트 가독성(agent legibility)' 최적화를 핵심 원칙으로 삼았다. Golden principles를 리포지토리에 직접 내장하여 에이전트가 비즈니스 도메인 전체를 코드베이스에서 직접 추론할 수 있게 한다. App Server 아키텍처는 동일한 에이전트 루프를 웹과 IDE(VS Code 확장) 양쪽에서 구동할 수 있도록 하네스를 표준화된 서버로 추상화했다. 이는 하네스의 이식성(portability) 개념으로, 다양한 프론트엔드에서 동일한 에이전트 품질을 보장하는 설계이다. ([OpenAI - Harness Engineering](https://openai.com/index/harness-engineering/))
 
-**OpenAI Codex의 하네스 엔지니어링 생산성 사례**
+#### IMPACT 프레임워크와 차별화 매트릭스
 
-OpenAI Codex 팀은 AGENTS.md 설정 파일, 재현 가능한 개발 환경, CI 통합 기계적 불변량(mechanical invariants)으로 구성된 하네스를 설계했다([OpenAI, 2026](https://openai.com/index/harness-engineering/)). 그 결과 3명의 엔지니어가 GPT-5와 Codex CLI로 5개월간 약 100만 줄의 코드를 생성하고 1,500개 PR을 병합했다. 엔지니어당 일 평균 3.5개 PR이라는 기존 대비 혁신적인 처리량을 달성했으며, 팀이 7명으로 성장하면서 처리량이 더 증가했다.
+swyx의 IMPACT 프레임워크는 에이전트의 6가지 필수 구성요소를 정의한다: Intent(목표 검증), Memory(세션 간 일관성), Planning(편집 가능 다단계 계획), Authority(권한 모델), Control Flow(LLM 기반 동적 실행), Tools(RAG, 샌드박스, 브라우저 자동화). 모든 주요 코딩 에이전트가 ReAct 패턴(READ -> PLAN -> ACT -> OBSERVE -> RETRY/ESCALATE/CHECKPOINT)을 구현하지만, **차별화는 하네스가 각 단계를 관리하는 방식**에서 나타난다. ([MorphLLM](https://www.morphllm.com/agent-engineering))
 
-### 4-2. 시장/비즈니스 분석: 경쟁 구도와 에코시스템 전쟁
+| 차별화 축 | 전략 | 효과 |
+|----------|------|------|
+| **컨텍스트 엔지니어링** | CLAUDE.md + JIT 검색 vs 리포 인덱싱 | 95% 컨텍스트 축소(Claude Code MCP) |
+| **도구 관리** | MCP lazy-loading vs logit 마스킹 vs 상태 머신 | 캐시 효율성, 모델 혼란 방지 |
+| **오류 복구** | Git 체크포인트 vs 추론 트레이스 알림 | 추론 연속성 상실 시 30% 성능 저하 |
+| **멀티 에이전트** | 격리된 컨텍스트 윈도우(전문 에이전트별) | 컨텍스트 오염 방지 |
 
-**프레임워크 상품화와 인프라 경쟁으로의 전환**
+#### 표준 프로토콜: MCP와 A2A
 
-에이전트 프레임워크 시장의 핵심 인사이트는 "인프라가 프레임워크 선택보다 더 중요하다"는 것이다([MorphLLM, 2026](https://www.morphllm.com/ai-agent-framework)). 빠른 코드 적용, 시맨틱 검색, 샌드박스 실행이 실제 프로덕션 에이전트 시스템의 병목이며, 어떤 SDK를 선택하느냐는 상대적으로 덜 중요하다. 이는 물리 디바이스 기업에 유리한 상황을 만든다: 디바이스 자체가 곧 인프라이기 때문이다.
+Anthropic의 MCP(Model Context Protocol)는 AI 시스템이 외부 도구, 시스템, 데이터 소스와 통합하는 오픈 표준으로, 'AI의 USB-C 포트'로 불린다. 3가지 프리미티브(tools, resources, prompts)를 정의하며, OpenAI와 Google DeepMind를 포함한 주요 AI 기업이 채택했다. 2025년 12월 Linux Foundation 산하 AAIF에 기증되어 사실상 업계 표준이 되었다. 특히 물리 세계 통합 잠재력이 주목할 만하다 -- Anthropic 내부 해커톤에서 3D 프린터를 제어하는 MCP 서버가 구현되어 Claude가 Blender에서 3D 디자인을 만들고 출력하는 것이 실증되었다. ([Anthropic MCP](https://www.anthropic.com/news/model-context-protocol))
 
-주요 트레이드오프로는 토큰 비용(멀티 에이전트 대화당 20회 이상 LLM 호출), 추상화 오버헤드(역할 기반 프레임워크의 성능 비용), 언어 지원(대부분 Python 전용, Google ADK만 4개 언어), 상태 지속성(LangGraph만 프로덕션급 체크포인팅 제공)이 있다.
+Google의 A2A(Agent2Agent) 프로토콜은 ADK, LangGraph, CrewAI 등 프레임워크와 벤더에 무관하게 에이전트 간 상호 통신을 가능하게 한다. Remote Agent가 별도 서비스로 네트워크를 통해 통신하며, 0.2 버전에서 stateless 상호작용과 OpenAPI 기반 인증을 지원한다. 멀티모달 기능으로 이미지, 오디오, 비디오를 네이티브로 처리한다. ([Google ADK A2A](https://google.github.io/adk-docs/a2a/))
 
-**디바이스 에코시스템 경쟁 구도**
+### 4-2. 시장/비즈니스 분석: Physical AI 에이전트 시장의 경쟁 구도
 
-Samsung은 세 가지 AI 엔진을 결합하는 멀티 에이전트 전략을 채택했다: Google Gemini(앱 간 에이전틱 작업), Perplexity(웹 기반 쿼리), Samsung Bixby(온디바이스 어시스턴트)([CNBC, 2026](https://www.cnbc.com/2026/02/25/samsung-s26-launch-gemini-ai-apple-siri.html)). SmartThings 4.3억 사용자를 기반으로 Bespoke AI 가전을 "Home Companion"으로 진화시키고 있으며, 디바이스에 Bixby 음성 인식, 화면, 카메라를 탑재하여 능동적 응답 시스템을 구현했다([Samsung Newsroom, 2026](https://news.samsung.com/global/connected-comprehension-inside-samsungs-2026-ai-home)). Apple은 Google Gemini 기반으로 전환하여 iOS+Android 양대 플랫폼에 동일한 모델이 탑재되는 상황이 발생했다. Counterpoint Research에 따르면 Apple은 글로벌 활성 스마트폰의 약 25%, Samsung은 18%를 차지한다.
+#### 주요 플레이어별 포지셔닝
 
-**시장 규모와 성장 전망**
+| 플레이어 | 전략 | 강점 | 약점 |
+|---------|------|------|------|
+| **OpenAI** | Codex 하네스, 소프트웨어 에이전트 중심 | 모델 성능, 개발자 생태계 | 하드웨어/물리 세계 부재 |
+| **Anthropic** | MCP 표준, 장시간 에이전트 하네스 | 오픈 프로토콜, 안전성 | 디바이스 직접 통합 경험 부재 |
+| **Google** | ADK+A2A, 멀티모달 에이전트 | Android/Nest 에코시스템, 멀티모달 | 가전/TV 포트폴리오 제한적 |
+| **Microsoft** | Magma VLA, Foundry Local | 엔터프라이즈 통합, Physical AI 연구 | 소비자 디바이스 포트폴리오 부재 |
+| **AWS** | Strands Agents, 에지-클라우드 | IoT Greengrass, 클라우드 인프라 | 자체 디바이스 부재 |
+| **NVIDIA** | Jetson Thor, 3-컴퓨터 솔루션 | 에지 추론 하드웨어 | 소비자 디바이스/서비스 부재 |
+| **Samsung** | SmartThings, Bespoke AI | 4.3억 사용자, 전 디바이스 포트폴리오 | 자체 에이전트 프레임워크 미약 |
+| **LG** | Agent Appliances, ThinQ+webOS | 가전 강자, CLOiD 로봇 | 모바일 디바이스 부재 |
 
-| 시장 | 2025년 | 목표 연도 | 예상 규모 | CAGR |
-|------|--------|----------|----------|------|
-| Embodied AI | $44.4억 | 2030년 | $230.6억 | 39.0% |
-| 엣지 AI | $249.1억 | 2033년 | $1,186.9억 | 21.7% |
-| 온디바이스 AI | - | - | 급성장 | - |
+핵심 인사이트: 소프트웨어 에이전트 기업(OpenAI, Anthropic)은 하네스 기술은 우수하지만 물리 디바이스가 없고, 디바이스 기업(Samsung, LG)은 포트폴리오는 강하지만 에이전트 하네스 기술이 미약하다. **디바이스 포트폴리오 + 정교한 하네스 엔지니어링의 결합**이 가장 강력한 포지션이 된다.
 
-### 4-3. 활용 사례 및 실무 적용: 디바이스 Harness 차별화 전략
+#### 시장 규모와 성장 전망
 
-**차별화 축 1: Device-Aware Harness**
+AI 통합 가전 시장은 2025-2032년 CAGR 14%로 성장이 전망된다. Gartner는 2026년까지 기업 애플리케이션의 40%가 작업 특화 AI 에이전트를 포함할 것으로 예측한다(2025년 5% 미만에서 급증). BCG에 따르면 멀티 에이전트 아키텍처를 도입한 조직은 단일 에이전트 대비 45% 빠른 문제 해결과 60% 더 정확한 결과를 달성한다. ([AIMultiple](https://research.aimultiple.com/agentic-ai-trends/), [BCG](https://www.bcg.com/publications/2025/agents-accelerate-next-wave-of-ai-value-creation))
 
-디바이스 유형별로 최적화된 에이전트 하네스를 설계하는 전략이다. 모바일은 풀 컨텍스트와 멀티모달 입력(카메라, 마이크, GPS)을 활용한 고성능 에이전트를 운영하고, 워치는 극소형 SLM 기반의 빠른 응답에 특화하며, TV는 대화면 시각적 피드백과 가족 단위 멀티유저 컨텍스트를 지원하고, 가전은 센서 데이터 기반의 자율 운영 에이전트로 설계한다. 각 디바이스의 하네스는 동일한 에이전트 프레임워크 위에 디바이스 특화 가드레일, 도구 세트, 피드백 루프를 적용한다. 이 접근은 Anthropic의 "하네스 구성 요소는 환경 가정을 인코딩한다"는 원칙을 물리 디바이스에 적용한 것이다.
+### 4-3. 활용 사례 및 실무 적용: 디바이스-네이티브 하네스의 차별화 전략
 
-**차별화 축 2: Cross-Device Context Handoff**
+#### 차별화 축 1: 디바이스-네이티브 하네스 아키텍처
 
-Anthropic의 컨텍스트 핸드오프 연구를 디바이스 간으로 확장하는 전략이다. 사용자가 워치에서 시작한 작업의 컨텍스트를 TV로 원활하게 이전하거나, 모바일에서 조사한 레시피를 냉장고 디스플레이와 오븐에 자동 전달하는 시나리오를 구현한다. 이 과정에서 A2A 프로토콜의 Agent Cards를 활용하면 각 디바이스의 에이전트가 자신의 능력을 선언하고, 다른 디바이스 에이전트에게 작업을 위임할 수 있다. 소프트웨어 에이전트 간의 핸드오프와 달리, 물리 디바이스 간 핸드오프는 하드웨어 포트폴리오가 전제되므로 경쟁사가 쉽게 모방할 수 없다.
+각 디바이스의 고유 센서, 액추에이터, 컨텍스트를 하네스 레벨에서 통합하는 것이 핵심이다. arXiv 논문 "Skilled AI Agents for Embedded and IoT Systems Development"에서 제안하는 스킬 기반 접근법이 이 전략의 이론적 토대를 제공한다. 특정 디바이스의 필수 프로그래밍 패턴, 초기화 제약, 알려진 실패 모드를 컴팩트한 문서(스킬)로 증류하여 에이전트의 토큰 오버헤드를 줄이고 신뢰성을 향상시킨다. ([arXiv](https://arxiv.org/html/2603.19583v1))
 
-**차별화 축 3: Physical-Digital Feedback Loop**
+| 디바이스 | 고유 센서/인터페이스 | 하네스 특화 요소 | 에이전트 차별화 시나리오 |
+|---------|-------------------|----------------|---------------------|
+| **모바일** | 카메라, GPS, 가속도계, NFC | 멀티모달 입력, 위치 기반 컨텍스트 | 시각적 검사 + 위치 인식 태스크 위임 |
+| **워치** | 심박 센서, 자이로스코프 | 저전력 추론, 헬스 컨텍스트 | 건강 상태 기반 에이전트 행동 조정 |
+| **가전** | 온도/습도 센서, 카메라, 마이크 | 상시 가동, 환경 모니터링 | 가정 환경 인지 + 자율 에너지 관리 |
+| **TV** | 대형 디스플레이, 원격 마이크 | 시각적 피드백, 음성 상호작용 | 정보 대시보드 + 멀티모달 브리핑 |
 
-Anthropic의 Planner-Generator-Evaluator 아키텍처에서 Evaluator가 Playwright MCP로 앱과 상호작용하여 품질을 검증하는 것처럼, 물리 디바이스에서는 **센서 데이터가 Evaluator 역할**을 수행할 수 있다. 예를 들어, 에어컨 에이전트가 온도를 조절한 후 온도 센서로 결과를 검증하거나, 조명 에이전트가 밝기를 변경한 후 조도 센서로 확인하는 피드백 루프를 구성한다. 이 Physical-Digital Feedback Loop는 소프트웨어만으로는 구현 불가능한, 물리 세계 특유의 하네스 구성 요소이다.
+#### 차별화 축 2: 크로스디바이스 에이전트 오케스트레이션
 
-**차별화 축 4: Edge-Cloud Hybrid Harness**
+Hugging Face의 멀티 에이전트 태스크 위임 프레임워크에서 제안하는 '분산 에지 컴퓨트' 개념을 적용한다. Control Plane이 복잡한 작업을 하위 작업으로 분해하고 네트워크에서 가장 적합한 에이전트(디바이스)에 분배한다. Google A2A 프로토콜을 통해 각 디바이스의 에이전트가 프레임워크에 무관하게 상호 통신하며, Anthropic MCP로 각 디바이스의 도구/리소스를 표준화된 방식으로 노출한다. ([Hugging Face](https://huggingface.co/blog/adarshxs/agentic-task-delegation))
 
-AWS의 온디바이스 SLM 연구([AWS, 2026](https://aws.amazon.com/blogs/industries/on-device-slms-with-agentic-orchestration-for-hyper-personalized-customer-experiences-in-telecom/))를 확장하여, 디바이스별 SLM과 클라우드 LLM의 하이브리드 오케스트레이션을 설계한다. 워치의 소형 SLM이 즉각적 반응을 처리하고, 복잡한 추론은 모바일의 중형 SLM이 담당하며, 고난도 계획 수립은 클라우드 LLM으로 에스컬레이션하는 계층적 하네스 구조이다. 네트워크 연결이 제한된 환경에서도 디바이스 레벨 에이전트가 독립 운영할 수 있는 회복력(resilience)이 핵심이다.
+**실제 시나리오 예시**: 사용자가 모바일로 "내일 중요한 미팅 준비해줘"라고 요청하면, (1) 모바일 에이전트가 캘린더와 이메일을 확인하고 미팅 컨텍스트를 수집, (2) TV 에이전트가 관련 브리핑 자료를 대화면에 표시, (3) 가전 에이전트가 아침 알람과 커피 머신을 조정, (4) 워치 에이전트가 수면 패턴을 분석하여 최적 기상 시간을 제안하는 멀티디바이스 오케스트레이션이 가능하다.
 
-**차별화 축 5: MCP를 물리 디바이스로 확장**
+#### 차별화 축 3: Physical-Digital 연속체 (시뮬레이션-실제 전환)
 
-MCP는 현재 소프트웨어 도구(파일 시스템, 데이터베이스, API)와의 통합에 집중되어 있으나, IoT 디바이스를 MCP 서버로 노출하면 에이전트가 물리 세계의 센서와 액추에이터를 소프트웨어 도구처럼 호출할 수 있다. ThingsBoard MCP Server가 이미 LLM과 IoT 플랫폼의 자연어 상호작용을 시연했다([DEV Community, 2026](https://dev.to/pockit_tools/mcp-vs-a2a-the-complete-guide-to-ai-agent-protocols-in-2026-30li)). 가전, 조명, HVAC, 보안 카메라 등 모든 디바이스를 MCP 서버로 표준화하면, 하나의 에이전트가 물리 환경 전체를 도구로 사용할 수 있는 독보적 플랫폼이 완성된다.
+Microsoft의 Foundry Local 접근법은 중요한 패턴을 보여준다. 시뮬레이션(PyBullet)에서 에이전트의 행동을 검증한 후, 동일한 에이전트 프레임워크를 유지하면서 스택의 가장 낮은 레이어만 교체하여 실제 하드웨어로 전환한다. NVIDIA의 3-컴퓨터 솔루션(DGX 훈련 -> Omniverse/Cosmos 시뮬레이션 -> Jetson Thor 추론)도 이 패턴을 따른다. 다양한 디바이스 포트폴리오를 가진 기업은 이 시뮬레이션-실제 전환 파이프라인을 각 디바이스 카테고리에 맞게 구축하여, 에이전트 행동을 디지털 트윈에서 먼저 검증하고 물리 디바이스에 배포할 수 있다. ([Microsoft Foundry Local](https://techcommunity.microsoft.com/blog/azuredevcommunityblog/building-real-world-ai-automation-with-foundry-local-and-the-microsoft-agent-fra/4501898), [NVIDIA Jetson Thor](https://blogs.nvidia.com/blog/jetson-thor-physical-ai-edge/))
+
+#### 차별화 축 4: 관계적 지능 기반 개인화
+
+BCG가 강조하는 '관계적 지능(relational intelligence)'은 디바이스 포트폴리오를 통해 축적된 사용자 컨텍스트 데이터에서 나온다. Samsung SmartThings의 4.3억 사용자 데이터와 같은 규모의 데이터셋은 소프트웨어 전용 에이전트 기업이 확보하기 어렵다. 모바일의 행동 패턴, 워치의 건강 데이터, 가전의 생활 루틴, TV의 콘텐츠 선호도를 통합하면 세계에서 가장 풍부한 개인화 컨텍스트가 된다. 이를 하네스의 Memory 컴포넌트(IMPACT 프레임워크)에 통합하면 에이전트가 진정으로 사용자를 "이해"하는 경험을 제공할 수 있다.
 
 ---
 
 ## 5. 전략적 인사이트 (Strategic Insights)
 
-Harness Engineering의 부상은 AI 산업의 가치 이동(value migration)을 나타낸다. 가치가 모델 계층에서 오케스트레이션 계층으로 이동하고 있으며, 물리 디바이스를 보유한 기업은 이 오케스트레이션을 하드웨어-소프트웨어 통합 수준에서 수행할 수 있는 유일한 포지션에 있다. 소프트웨어 전용 AI 기업(Anthropic, OpenAI 등)은 아무리 뛰어난 모델과 프레임워크를 만들어도 물리 디바이스 하네스를 직접 설계할 수 없다. 반대로, 하드웨어 기업이 소프트웨어 하네스 역량만 갖추면 양쪽 모두를 포괄하는 풀스택 하네스를 제공할 수 있다.
+### 거시적 영향: "하네스가 새로운 OS"
 
-**단기(3-6개월)**: 주력 디바이스(모바일, TV)에 대해 Device-Aware Harness의 프로토타입을 설계하고, MCP 기반으로 SmartThings 디바이스를 도구로 노출하는 PoC(개념 증명)를 진행한다. Anthropic의 Initializer-Coding Agent 패턴을 물리 디바이스 에이전트에 적용하는 것이 첫 단계이다.
+에이전틱 AI 시대에서 하네스는 전통적인 운영체제(OS)의 역할을 대체하고 있다. OS가 애플리케이션과 하드웨어 사이의 추상화 계층이었듯, 하네스는 AI 모델과 실행 환경(디바이스, 도구, 데이터) 사이의 추상화 계층이다. 다양한 디바이스 포트폴리오를 보유한 기업이 이 '새로운 OS'를 장악하면, 플랫폼 비즈니스의 네트워크 효과와 전환 비용(switching cost)을 확보할 수 있다.
 
-**중기(1-2년)**: Cross-Device Context Handoff 프로토콜을 확립하고, A2A 기반의 디바이스 간 에이전트 협업 체계를 구축한다. 가전(냉장고, 세탁기, 에어컨)에 에이전틱 AI를 확장하여 Home Companion 생태계를 완성한다. 디바이스별 SLM-LLM 하이브리드 아키텍처를 최적화한다.
+### 단기 전망 (3-6개월): 프로토콜 표준 선점
 
-**장기(3년 이상)**: Physical-Digital Feedback Loop를 완성하여 모든 디바이스가 에이전트의 센서이자 액추에이터로 기능하는 "환경 인지 에이전트(Environment-Aware Agent)" 생태계를 구축한다. NVIDIA의 Sim-to-Real 파이프라인 개념을 소비자 디바이스에 적용하여, 디지털 트윈 기반의 에이전트 시뮬레이션 → 실제 가정 배포의 표준 워크플로우를 확립한다.
+MCP/A2A 기반 디바이스 연결 표준을 구축하고, 주요 디바이스 카테고리별 MCP 서버를 오픈소스로 공개하여 개발자 에코시스템을 선점해야 한다. Anthropic이 MCP를 Linux Foundation에 기증한 것처럼, 디바이스-MCP 표준을 AAIF에 제안하여 표준 제정에 참여하는 것이 중요하다.
 
-경영진이 주목해야 할 시그널은 다음과 같다: (1) MCP 생태계에 IoT/디바이스 관련 서버가 급증하는 시점, (2) Google ADK가 Android 디바이스 API를 네이티브 도구로 통합하는 시점, (3) Apple이 HomeKit 기반 에이전트 프레임워크를 발표하는 시점. 이 세 가지 시그널 중 하나라도 발생하면 디바이스 하네스 경쟁이 본격화된 것이므로, 그 이전에 플랫폼 표준을 선점해야 한다.
+### 중기 전망 (1-2년): 디바이스-네이티브 하네스 플랫폼 구축
+
+각 디바이스 카테고리에 최적화된 하네스를 개발하고, 크로스디바이스 오케스트레이션 레이어를 구축해야 한다. OpenAI의 App Server처럼 동일한 에이전트 루프를 모바일, TV, 가전에서 구동할 수 있는 이식 가능한 하네스 서버가 핵심이다. 디바이스별 스킬 증류(skill distillation)를 통해 에이전트가 각 디바이스의 고유한 제약과 기능을 효율적으로 활용하도록 해야 한다.
+
+### 장기 전망 (3년+): Physical AI 플랫폼 리더십
+
+디지털 에이전트를 Physical World로 완전히 확장하는 플랫폼을 완성한다. Microsoft Magma와 같은 VLA 모델을 자사 디바이스에 통합하고, NVIDIA의 시뮬레이션-추론 파이프라인을 활용하여 물리 세계에서의 에이전트 행동을 안전하게 배포한다. 궁극적으로 '디바이스 포트폴리오 + 사용자 데이터 + 하네스 기술'의 삼위일체가 경쟁사가 모방할 수 없는 해자가 된다.
+
+### 주목해야 할 변곡점
+
+1. **MCP 물리 디바이스 확장 표준화**: AAIF에서 물리 디바이스용 MCP 프리미티브가 표준화되는 시점
+2. **에지 VLA 모델 상용화**: Magma급 VLA 모델이 소비자 디바이스에서 실시간 구동 가능해지는 시점
+3. **A2A 크로스디바이스 채택**: A2A 프로토콜이 IoT/가전 생태계에서 광범위하게 채택되는 시점
 
 ---
 
 ## 6. 리스크 및 고려사항 (Risks & Considerations)
 
-**기술적 리스크**
-- **엣지 컴퓨팅 제약**: 소형 디바이스(워치, 이어버드)에서 SLM 실행 시 성능과 배터리 소모 간의 트레이드오프가 크다. 대응 방안으로 작업 유형별 연산 분배 전략(즉시 응답은 온디바이스, 복잡 추론은 클라우드 에스컬레이션)을 설계하고, 디바이스별 최적 모델 크기를 실험적으로 확정한다.
-- **토큰 비용**: 멀티 에이전트 아키텍처에서 디바이스당 에이전트를 운영하면 토큰 소비가 급증한다. 대응 방안으로 디바이스 에이전트 간 공유 컨텍스트 풀(shared context pool)을 설계하여 중복 호출을 최소화한다.
-- **레이턴시**: 물리 세계의 행동은 실시간 반응을 요구하므로, 클라우드 LLM 의존 시 지연이 사용자 경험을 저해할 수 있다. 대응 방안으로 엣지-클라우드 하이브리드에서 엣지 우선(edge-first) 정책을 적용하고, 클라우드는 비동기적 학습/업데이트에만 활용한다.
+### 기술적 리스크
 
-**규제/법률 리스크**
-- **프라이버시**: 가정 내 다수 디바이스가 센서 데이터를 수집하면 프라이버시 우려가 증폭된다. CES 2026에서도 "항상 듣고, 보고, 사용자에 대해 모든 것을 아는" 웨어러블 AI에 대한 우려가 제기되었다([Android Central, 2026](https://www.androidcentral.com/wearables/ces-2026-laid-out-black-mirror-future-of-wearable-ai-thats-always-listening-and-knows-everything-about-you)). 대응 방안으로 온디바이스 처리 원칙을 명확히 하고, 센서 데이터의 클라우드 전송 최소화, 사용자 동의 기반의 투명한 데이터 처리 정책을 수립한다.
-- **디바이스 안전**: 에이전트가 가전(오븐, 세탁기)을 자율 제어할 때 오작동 시 물리적 위험이 발생할 수 있다. 대응 방안으로 Harness Engineering의 가드레일 원칙을 물리 디바이스에 적용하여, 안전 임계값 초과 시 에이전트 권한을 자동 박탈하는 결정론적 규칙을 설정한다.
+- **컨텍스트 로트(Context Rot)**: 트랜스포머의 n^2 쌍별 관계로 인해 토큰이 증가하면 리콜이 저하된다. 멀티디바이스 에이전트는 다수의 디바이스 컨텍스트를 동시에 관리해야 하므로 이 문제가 더 심각해질 수 있다. **대응**: 서브에이전트 격리(각 디바이스별 독립 컨텍스트 윈도우) + 파일시스템-as-컨텍스트 패턴 적용. ([MorphLLM](https://www.morphllm.com/agent-engineering))
+- **에지-클라우드 레이턴시**: 물리 세계 에이전트는 실시간 반응이 필수이지만, 클라우드 추론은 지연이 불가피하다. 워치, 소형 가전 등 컴퓨팅 자원이 제한된 디바이스에서 에이전트 품질이 저하될 수 있다. **대응**: AWS IoT Greengrass식 로컬 추론 + 클라우드 하이브리드 아키텍처, 디바이스별 적응형 모델 경량화.
+- **에이전트 자기 평가 편향**: Anthropic이 발견한 바와 같이 에이전트가 자기 작업을 과대평가하는 경향이 있다. 물리 세계에서의 오류는 디지털보다 결과가 심각할 수 있다. **대응**: 생성-평가 분리 원칙 적용, 물리적 행동 전 시뮬레이션 검증 의무화.
 
-**시장 리스크**
-- **모델 종속**: Samsung이 Google Gemini에 의존하는 것처럼, 특정 모델 제공자에 종속될 경우 가격 인상이나 정책 변경에 취약해진다. 대응 방안으로 하네스 계층을 모델 비의존적(model-agnostic)으로 설계하여 모델 교체 비용을 최소화한다. Microsoft Agent Framework이 Foundry, Anthropic, OpenAI, Ollama 등 다양한 제공자를 지원하는 것이 참고 사례이다([Microsoft Learn, 2026](https://learn.microsoft.com/en-us/agent-framework/overview/)).
-- **프로토콜 파편화**: MCP와 A2A가 표준으로 수렴하고 있으나, 디바이스 영역에서의 확장은 아직 초기 단계이다. 대응 방안으로 표준 프로토콜을 우선 채택하되, 디바이스 특화 확장(Device MCP Extension)을 자체 정의하여 커뮤니티에 제안하는 선제적 표준화 전략을 취한다.
+### 시장 리스크
+
+- **표준 파편화**: MCP, A2A, 독자 프로토콜 간 호환성 문제가 발생할 수 있다. **대응**: MCP/A2A 양쪽 모두 지원하는 어댑터 레이어 구축, AAIF 표준 제정 과정에 적극 참여.
+- **하네스 기술의 빠른 진화**: Anthropic이 지적하듯 모델이 개선되면 하네스 구성요소가 불필요해질 수 있으며, 흥미로운 하네스 조합의 공간이 줄어들지 않고 이동한다. **대응**: 모듈식 하네스 아키텍처로 구성요소를 쉽게 교체/제거할 수 있도록 설계. "모델이 개선되면 하네스 구성요소를 과감히 제거하라"는 Anthropic의 원칙 적용.
+- **경쟁사 동질화**: Samsung, LG 등 경쟁사도 유사한 전략을 추진하고 있어 12-18개월 내에 차별화 창이 닫힐 수 있다. **대응**: 선제적으로 디바이스-MCP 표준을 공개하여 에코시스템 허브 포지션 확보.
+
+### 보안/개인정보 리스크
+
+- **멀티디바이스 에이전트 통신의 보안**: 디바이스 간 에이전트가 A2A로 통신할 때 인증/권한 관리가 복잡해진다. A2A 0.2의 OpenAPI 기반 인증 스키마를 활용하되, 디바이스 레벨에서의 추가 보안 레이어가 필요하다.
+- **개인 데이터 통합의 프라이버시**: 모바일 행동, 워치 건강, 가전 생활, TV 시청 데이터를 통합하면 강력한 개인화가 가능하지만 동시에 프라이버시 리스크가 증대된다. **대응**: 연합학습(Federated Learning) + 온디바이스 처리 원칙으로 데이터 외부 전송 최소화.
 
 ---
 
 ## 7. 결론 및 권고사항 (Conclusion & Recommendations)
 
 **핵심 메시지 3줄 압축**:
-1. Harness Engineering이 Agent Framework의 새로운 경쟁 축으로 부상했으며, 모델이 아닌 하네스 품질이 에이전트의 프로덕션 성능을 결정한다.
-2. 모바일-워치-TV-가전에 걸친 물리 디바이스 포트폴리오는 소프트웨어 기업이 절대 복제할 수 없는 Harness Engineering의 고유 자산이며, 이를 활용한 Device-Aware Harness, Cross-Device Context Handoff, Physical-Digital Feedback Loop가 핵심 차별화 전략이다.
-3. 디지털 에이전트를 물리 세계로 확장하는 비전은 MCP의 IoT 디바이스 확장, 엣지-클라우드 하이브리드 하네스, A2A 기반 디바이스 간 에이전트 협업을 통해 실현 가능하며, 2026년 하반기까지 플랫폼 표준을 선점해야 한다.
+1. 2026년 에이전트 시장의 차별화는 모델이 아닌 하네스에서 결정된다. Meta의 Manus $2B 인수가 이를 증명한다.
+2. 다양한 디바이스 포트폴리오(모바일, 워치, 가전, TV)는 Physical AI 시대의 전략적 자산으로, 소프트웨어 전용 에이전트 기업이 모방할 수 없는 해자이다.
+3. 디바이스-네이티브 하네스 + MCP/A2A 기반 크로스디바이스 오케스트레이션 + 관계적 지능이 경쟁사 동일 포지션에서의 차별화 공식이다.
 
 **경영진 권고 액션 아이템**:
-1. **하네스 엔지니어링 전담 조직 신설**: 기존 AI 플랫폼팀 내에 Harness Engineering 전담 파트를 구성하여, 디바이스 유형별 하네스 설계와 Cross-Device 프로토콜 개발을 전담한다.
-2. **Device MCP Server PoC 추진**: SmartThings 연동 디바이스 5종을 대상으로 MCP 서버 인터페이스를 구현하는 PoC를 3개월 내 완료한다.
-3. **엣지 SLM 벤치마킹**: 디바이스 유형별(모바일/워치/TV/가전) 최적 SLM 모델과 크기를 실험적으로 확정한다.
-4. **A2A 프로토콜 기반 Cross-Device 핸드오프 프로토타입**: 모바일-TV 간 에이전트 컨텍스트 핸드오프의 동작 프로토타입을 6개월 내 시연한다.
+
+| 우선순위 | 액션 | 기대 효과 | 기한 |
+|---------|------|----------|------|
+| **P0** | 디바이스-MCP 서버 프로토타입 개발 (모바일/가전 우선) | 표준 선점, 개발자 에코시스템 구축 | Q3 2026 |
+| **P0** | AAIF(Agentic AI Foundation) 참여 및 물리 디바이스 MCP 표준 제안 | 표준 제정 영향력 확보 | Q2 2026 |
+| **P1** | 디바이스별 스킬 증류(Skill Distillation) 파일럿 | 에이전트 신뢰성 향상, 토큰 비용 절감 | Q4 2026 |
+| **P1** | 크로스디바이스 에이전트 오케스트레이션 PoC (A2A 기반) | 통합 에이전트 경험 검증 | Q4 2026 |
+| **P2** | 에지-클라우드 하이브리드 추론 아키텍처 설계 | 디바이스별 에이전트 품질 균일화 | H1 2027 |
+| **P2** | 사용자 컨텍스트 통합 플랫폼 설계 (연합학습 기반) | 관계적 지능 구축, 프라이버시 보장 | H1 2027 |
 
 ### 행동 요청 (CTA)
-- **의사결정 필요 사항**: Harness Engineering 전담 조직 신설 여부와 규모에 대한 결정이 필요하다. 판단 기준은 2026년 하반기 MCP IoT 통합 본격화 이전에 선점이 가능한 최소 규모이다.
-- **다음 단계**: Device MCP Server PoC 착수 | 책임자: AI 플랫폼팀 | 일정: 2026년 Q2 내
-- **후속 보고 시점**: PoC 중간 결과 보고 2026년 6월, 최종 보고 2026년 7월
+
+- **의사결정 필요 사항**: 디바이스-MCP 표준을 자체 구축할 것인지, AAIF와 공동 개발할 것인지 결정이 필요하다. 자체 구축 시 속도 우위가 있으나 에코시스템 폐쇄 리스크가 있고, 공동 개발 시 표준 영향력은 확보하지만 경쟁사도 동일 표준에 접근할 수 있다. 권고: AAIF 공동 개발 + 자체 디바이스 특화 확장의 이중 전략
+- **다음 단계**: 디바이스-MCP 서버 프로토타입 개발 태스크포스 구성 | 책임자: CTO 직속 | 일정: 2026년 4월 내 TF 구성, Q3 프로토타입 완성
+- **후속 보고 시점**: 2026년 5월 중순 (프로토타입 1차 진행 상황 보고)
 
 ---
 
 ## 출처
 
-1. Anthropic, "Effective Harnesses for Long-Running Agents" (2026) - https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents
-2. Anthropic, "Harness Design for Long-Running Application Development" (2026) - https://www.anthropic.com/engineering/harness-design-long-running-apps
-3. OpenAI, "Harness Engineering: Leveraging Codex in an Agent-First World" (2026) - https://openai.com/index/harness-engineering/
-4. NxCode, "What Is Harness Engineering? Complete Guide for AI Agent Development" (2026) - https://www.nxcode.io/resources/news/what-is-harness-engineering-complete-guide-2026
-5. Microsoft, "Microsoft Agent Framework Overview" (2026) - https://learn.microsoft.com/en-us/agent-framework/overview/
-6. NVIDIA, "Into the Omniverse: Physical AI Open Models and Frameworks" (2026) - https://blogs.nvidia.com/blog/physical-ai-open-models-robot-autonomous-systems-omniverse/
-7. Samsung Newsroom, "Home Companion: Comprehension of Samsung Bespoke AI 2026" (2026) - https://news.samsung.com/global/connected-comprehension-inside-samsungs-2026-ai-home
-8. MorphLLM, "AI Agent Frameworks in 2026: 8 SDKs, ACP, and the Trade-offs" (2026) - https://www.morphllm.com/ai-agent-framework
-9. DEV Community, "MCP vs A2A: The Complete Guide to AI Agent Protocols in 2026" (2026) - https://dev.to/pockit_tools/mcp-vs-a2a-the-complete-guide-to-ai-agent-protocols-in-2026-30li
-10. Edge AI Vision Alliance, "2026: The Year Intelligence Gets Physical" (2026) - https://www.edge-ai-vision.com/2026/03/2026-the-year-intelligence-gets-physical/
-11. AWS, "On-device SLMs with Agentic Orchestration" (2026) - https://aws.amazon.com/blogs/industries/on-device-slms-with-agentic-orchestration-for-hyper-personalized-customer-experiences-in-telecom/
-12. Arm Newsroom, "Top 5 Trends for CES 2026" (2026) - https://newsroom.arm.com/blog/top-trends-for-ces-2026
-13. Anthropic, "2026 Agentic Coding Trends Report" (2026) - https://resources.anthropic.com/2026-agentic-coding-trends-report
-14. Gartner, "40% of Enterprise Apps Will Feature AI Agents by 2026" (2025) - https://www.gartner.com/en/newsroom/press-releases/2025-08-26-gartner-predicts-40-percent-of-enterprise-apps-will-feature-task-specific-ai-agents-by-2026-up-from-less-than-5-percent-in-2025
-15. CNBC, "Samsung's S26 gives an advance look at Google-powered AI" (2026) - https://www.cnbc.com/2026/02/25/samsung-s26-launch-gemini-ai-apple-siri.html
+1. [Anthropic - Effective Harnesses for Long-Running Agents](https://www.anthropic.com/engineering/effective-harnesses-for-long-running-agents)
+2. [Anthropic - Harness Design for Long-Running Application Development](https://www.anthropic.com/engineering/harness-design-long-running-apps)
+3. [OpenAI - Harness Engineering: Leveraging Codex in an Agent-First World](https://openai.com/index/harness-engineering/)
+4. [OpenAI - Unlocking the Codex Harness: How We Built the App Server](https://openai.com/index/unlocking-the-codex-harness/)
+5. [MorphLLM - Agent Engineering: Harness Patterns, IMPACT Framework & Coding Agent Architecture (2026)](https://www.morphllm.com/agent-engineering)
+6. [Microsoft Research - Magma: A Foundation Model for Multimodal AI Agents](https://www.microsoft.com/en-us/research/blog/magma-a-foundation-model-for-multimodal-ai-agents-across-digital-and-physical-worlds/)
+7. [Microsoft - Building Real-World AI Automation with Foundry Local](https://techcommunity.microsoft.com/blog/azuredevcommunityblog/building-real-world-ai-automation-with-foundry-local-and-the-microsoft-agent-fra/4501898)
+8. [AWS - Building Intelligent Physical AI: From Edge to Cloud](https://aws.amazon.com/blogs/opensource/building-intelligent-physical-ai-from-edge-to-cloud-with-strands-agents-bedrock-agentcore-claude-4-5-nvidia-gr00t-and-hugging-face-lerobot/)
+9. [NVIDIA - Jetson Thor Unlocks Real-Time Reasoning for Physical AI](https://blogs.nvidia.com/blog/jetson-thor-physical-ai-edge/)
+10. [Samsung - 'Your Companion to AI Living' at CES 2026](https://news.samsung.com/global/samsung-presents-your-companion-to-ai-living-at-the-first-look-during-ces-2026)
+11. [LG Electronics - 'AI in Action' at CES 2026](https://www.lg.com/global/mobility/media-center/press-release/20260105-event-lg-ai-in-action-ces2026)
+12. [Google ADK - A2A Protocol](https://google.github.io/adk-docs/a2a/)
+13. [Anthropic - Introducing the Model Context Protocol](https://www.anthropic.com/news/model-context-protocol)
+14. [Arm - Embedded World 2026](https://newsroom.arm.com/blog/arm-embedded-world-2026)
+15. [BCG - How Agents Are Accelerating the Next Wave of AI Value Creation](https://www.bcg.com/publications/2025/agents-accelerate-next-wave-of-ai-value-creation)
+16. [AIMultiple - 10+ Agentic AI Trends and Examples for 2026](https://research.aimultiple.com/agentic-ai-trends/)
+17. [arXiv - Skilled AI Agents for Embedded and IoT Systems Development](https://arxiv.org/html/2603.19583v1)
+18. [Hugging Face - Agentic Task Delegation](https://huggingface.co/blog/adarshxs/agentic-task-delegation)
+19. [Medium - 2025 Was Agents. 2026 Is Agent Harnesses.](https://aakashgupta.medium.com/2025-was-agents-2026-is-agent-harnesses-heres-why-that-changes-everything-073e9877655e)
 
 ---
-*본 리포트는 어바웃코어랩 AI 리서치팀이 발행했다.*
+*본 리포트는 어바웃코어랩 AI 리서치팀이 작성했다.*
 *생성 날짜: 2026-04-08*

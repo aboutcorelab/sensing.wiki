@@ -41,6 +41,7 @@
 - [20260406-AI-심층분석-안드레-카파시andrej-karpathy-지식관리법](20260406-AI-심층분석-안드레-카파시andrej-karpathy-지식관리법)
 - [20260407-AI-심층분석-anthropic-secret-project-agent-conway](20260407-AI-심층분석-anthropic-secret-project-agent-conway)
 - [20260408-AI-심층분석-agent-framework-harness-engineering-차별화](20260408-AI-심층분석-agent-framework-harness-engineering-차별화)
+- [20260408-AI-심층분석-agent-framework-harness-engineering-차별화](20260408-AI-심층분석-agent-framework-harness-engineering-차별화)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
