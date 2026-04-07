@@ -39,6 +39,7 @@
 - [20260405-AI-심층분석-하네스-설계를-하는-방법-상세-리서치](20260405-AI-심층분석-하네스-설계를-하는-방법-상세-리서치)
 - [20260405-AI-심층분석-ai-agent-harness-engineering](20260405-AI-심층분석-ai-agent-harness-engineering)
 - [20260406-AI-심층분석-안드레-카파시andrej-karpathy-지식관리법](20260406-AI-심층분석-안드레-카파시andrej-karpathy-지식관리법)
+- [20260407-AI-심층분석-anthropic-secret-project-agent-conway](20260407-AI-심층분석-anthropic-secret-project-agent-conway)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
