@@ -46,6 +46,7 @@
 - [20260411-AI-심층분석-밀라요보비치-mempalace-심층분석](20260411-AI-심층분석-밀라요보비치-mempalace-심층분석)
 - [20260411-AI-심층분석-밀라요보비치-mempalace-심층분석](20260411-AI-심층분석-밀라요보비치-mempalace-심층분석)
 - [20260412-AI-심층분석-claude-managed-agents](20260412-AI-심층분석-claude-managed-agents)
+- [20260413-AI-심층분석-claude-code-best-practice-프로젝트-심층-분석](20260413-AI-심층분석-claude-code-best-practice-프로젝트-심층-분석)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
