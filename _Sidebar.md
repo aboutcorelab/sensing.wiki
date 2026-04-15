@@ -50,6 +50,7 @@
 - [20260412-AI-심층분석-claude-managed-agents](20260412-AI-심층분석-claude-managed-agents)
 - [20260413-AI-심층분석-claude-code-best-practice-프로젝트-심층-분석](20260413-AI-심층분석-claude-code-best-practice-프로젝트-심층-분석)
 - [20260414-AI-심층분석-hermes-agent-심층분석](20260414-AI-심층분석-hermes-agent-심층분석)
+- [20260416-AI-심층분석-claude-code를-활용한-업무개발-routine-구축](20260416-AI-심층분석-claude-code를-활용한-업무개발-routine-구축)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
