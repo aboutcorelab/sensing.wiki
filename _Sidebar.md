@@ -55,6 +55,7 @@
 - [20260416-AI-심층분석-claude-code를-활용한-업무개발-routine-구축](20260416-AI-심층분석-claude-code를-활용한-업무개발-routine-구축)
 - [20260418-AI-심층분석-claude-design](20260418-AI-심층분석-claude-design)
 - [20260418-AI-심층분석-claude-code-imessage-플러그인-셀프챗-중복-메시지-이슈와-해결-방법](20260418-AI-심층분석-claude-code-imessage-플러그인-셀프챗-중복-메시지-이슈와-해결-방법)
+- [20260419-AI-심층분석-claude-code-messaging-channels-architecture-ux](20260419-AI-심층분석-claude-code-messaging-channels-architecture-ux)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
