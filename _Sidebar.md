@@ -60,6 +60,7 @@
 - [20260419-AI-심층분석-claude-code-messaging-channels-architecture-ux](20260419-AI-심층분석-claude-code-messaging-channels-architecture-ux)
 - [20260419-AI-심층분석-claude-code-channel-integrations-comparison](20260419-AI-심층분석-claude-code-channel-integrations-comparison)
 - [20260420-AI-심층분석-harness-engineering](20260420-AI-심층분석-harness-engineering)
+- [20260420-AI-심층분석-claude-code-보강-오픈소스-7종-비교](20260420-AI-심층분석-claude-code-보강-오픈소스-7종-비교)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
