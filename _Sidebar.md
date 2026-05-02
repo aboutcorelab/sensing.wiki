@@ -76,6 +76,7 @@
 - [20260421-AI-심층분석-adobe-nvidia-openshell-enterprise-agent-runtime](20260421-AI-심층분석-adobe-nvidia-openshell-enterprise-agent-runtime)
 - [ChatGPT-Images-2-deep-research](ChatGPT-Images-2-deep-research)
 - [20260423-AI-심층분석-samsung-agent-identity](20260423-AI-심층분석-samsung-agent-identity)
+- [20260502-AI-심층분석-boris-cherny-claude-code-workflow](20260502-AI-심층분석-boris-cherny-claude-code-workflow)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
