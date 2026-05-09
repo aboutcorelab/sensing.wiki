@@ -86,6 +86,7 @@
 - [20260502-AI-심층분석-boris-cherny-claude-code-workflow](20260502-AI-심층분석-boris-cherny-claude-code-workflow)
 - [20260504-AI-심층분석-claude-code-dev-team-agentic-product](20260504-AI-심층분석-claude-code-dev-team-agentic-product)
 - [20260509-AI-심층분석-hermes-agent](20260509-AI-심층분석-hermes-agent)
+- [20260509-AI-심층분석-hermes-agent-seoul-meet](20260509-AI-심층분석-hermes-agent-seoul-meet)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
