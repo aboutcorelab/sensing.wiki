@@ -100,4 +100,5 @@
 - [20260403-AI-논문분석-agent-framework-differentiation](20260403-AI-논문분석-agent-framework-differentiation)
 - [20260416-AI-논문분석-structured-graph-harness](20260416-AI-논문분석-structured-graph-harness)
 - [20260420-AI-논문분석-harness-engineering](20260420-AI-논문분석-harness-engineering)
+- [20260513-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems](20260513-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems)
 <!-- paper-research-end -->
