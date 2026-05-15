@@ -94,6 +94,7 @@
 - [20260509-AI-심층분석-hermes-agent-seoul-meet](20260509-AI-심층분석-hermes-agent-seoul-meet)
 - [20260514-AI-심층분석-gemini-for-home](20260514-AI-심층분석-gemini-for-home)
 - [20260514-AI-심층분석-google-android-show-2026-gemini-home](20260514-AI-심층분석-google-android-show-2026-gemini-home)
+- [20260516-AI-심층분석-claude-code-agent-view](20260516-AI-심층분석-claude-code-agent-view)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
