@@ -95,6 +95,7 @@
 - [20260514-AI-심층분석-gemini-for-home](20260514-AI-심층분석-gemini-for-home)
 - [20260514-AI-심층분석-google-android-show-2026-gemini-home](20260514-AI-심층분석-google-android-show-2026-gemini-home)
 - [20260516-AI-심층분석-claude-code-agent-view](20260516-AI-심층분석-claude-code-agent-view)
+- [20260516-AI-심층분석-oh-my-claudecode-심층-분석-설치법-및-활용법](20260516-AI-심층분석-oh-my-claudecode-심층-분석-설치법-및-활용법)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
