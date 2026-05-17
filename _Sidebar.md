@@ -102,6 +102,7 @@
 - [20260516-AI-심층분석-oh-my-claudecode-심층-분석-설치법-및-활용법](20260516-AI-심층분석-oh-my-claudecode-심층-분석-설치법-및-활용법)
 - [20260516-AI-심층분석-codex-in-claude-code](20260516-AI-심층분석-codex-in-claude-code)
 - [20260517-AI-심층분석-claude-code-as-agent-os](20260517-AI-심층분석-claude-code-as-agent-os)
+- [20260517-Blog-Claude-Code-에이전트-OS로의-진화](20260517-Blog-Claude-Code-에이전트-OS로의-진화)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
