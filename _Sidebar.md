@@ -41,6 +41,7 @@
 - [20260515-AI-센싱-리포트](20260515-AI-센싱-리포트)
 - [20260516-AI-센싱-리포트](20260516-AI-센싱-리포트)
 - [20260517-AI-센싱-리포트](20260517-AI-센싱-리포트)
+- [agent-control-plane-war-2026-ciso-playbook](agent-control-plane-war-2026-ciso-playbook)
 <!-- sensing-end -->
 
 ## 마케팅 심층 분석
