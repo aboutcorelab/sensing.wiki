@@ -44,6 +44,7 @@
 - [agent-control-plane-war-2026-ciso-playbook](agent-control-plane-war-2026-ciso-playbook)
 - [[AI트렌드] 에이전트 컨트롤 플레인 락인과 Shadow AI]([AI트렌드] 에이전트 컨트롤 플레인 락인과 Shadow AI)
 - [20260518-AI-위클리-센싱-리포트](20260518-AI-위클리-센싱-리포트)
+- [20260519-AI-센싱-리포트](20260519-AI-센싱-리포트)
 <!-- sensing-end -->
 
 ## 마케팅 심층 분석
