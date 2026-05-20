@@ -108,6 +108,7 @@
 - [20260517-Blog-Claude-Code-에이전트-OS로의-진화](20260517-Blog-Claude-Code-에이전트-OS로의-진화)
 - [20260519-AI-심층분석-karpathy-vibe-to-agentic-engineering](20260519-AI-심층분석-karpathy-vibe-to-agentic-engineering)
 - [20260520-AI-심층분석-makinarocks-industrial-ai-korea](20260520-AI-심층분석-makinarocks-industrial-ai-korea)
+- [20260520-AI-심층분석-makinarocks-industrial-ai-korea](20260520-AI-심층분석-makinarocks-industrial-ai-korea)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
