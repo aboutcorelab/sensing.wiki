@@ -114,6 +114,7 @@
 - [20260520-AI-심층분석-makinarocks-industrial-ai-korea](20260520-AI-심층분석-makinarocks-industrial-ai-korea)
 - [20260520-AI-심층분석-makinarocks-industrial-ai-korea](20260520-AI-심층분석-makinarocks-industrial-ai-korea)
 - [20260523-AI-심층분석-google-io-2026-gemini](20260523-AI-심층분석-google-io-2026-gemini)
+- [20260523-AI-심층분석-google-io-2026-gemini](20260523-AI-심층분석-google-io-2026-gemini)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
