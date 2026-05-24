@@ -117,6 +117,7 @@
 - [20260523-AI-심층분석-google-io-2026-gemini](20260523-AI-심층분석-google-io-2026-gemini)
 - [20260523-AI-심층분석-google-io-2026-gemini](20260523-AI-심층분석-google-io-2026-gemini)
 - [20260524-AI-심층분석-google-io-2026-ai-features](20260524-AI-심층분석-google-io-2026-ai-features)
+- [20260524-AI-심층분석-gemini-spark](20260524-AI-심층분석-gemini-spark)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
