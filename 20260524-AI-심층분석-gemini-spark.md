@@ -10,7 +10,7 @@
 
 **상황**: 2026-05-19 Google이 I/O 2026에서 Spark를 공개했다 — Gemini 3.5 Flash + Antigravity 하니스 기반의 개인 AI 에이전트, 다음 주 미국 AI Ultra($100/월) 베타로 출시한다.
 **판단**: Spark는 화면 자동화가 아닌 **구조화 도구 호출**로 동작해 신뢰성·속도 우위를 점했고, MCP(Model Context Protocol) 채택으로 사실상의 산업 표준을 굳혔다.
-**액션**: Gmail·Docs 사용 비중이 높은 조직은 4주 내 Spark + MCP PoC를 1건 돌려 통과율·단가를 측정한다.
+**액션**: Gmail·Docs 사용 비중이 높은 조직은 4주 내 Spark + MCP PoC(Proof of Concept, 개념 검증)를 1건 돌려 통과율·단가를 측정한다.
 **신뢰도**: 높음 — Google·TechCrunch·Engadget·VentureBeat 1차/2차 출처 4건과 [Gartner 2026 Hype Cycle for Agentic AI](https://www.gartner.com/en/articles/hype-cycle-for-agentic-ai)로 교차 검증했다.
 
 ### 한눈에 보는 핵심 지표
