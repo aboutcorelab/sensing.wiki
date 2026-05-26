@@ -123,6 +123,7 @@
 - [20260524-AI-심층분석-google-io-2026-ai-features](20260524-AI-심층분석-google-io-2026-ai-features)
 - [20260524-AI-심층분석-gemini-spark](20260524-AI-심층분석-gemini-spark)
 - [20260524-AI-심층분석-gemini-spark](20260524-AI-심층분석-gemini-spark)
+- [20260526-AI-심층분석-multi-agent-subagent](20260526-AI-심층분석-multi-agent-subagent)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
