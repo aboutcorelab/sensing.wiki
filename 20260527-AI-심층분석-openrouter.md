@@ -17,11 +17,11 @@
 
 | 지표 | 수치 | 기준/출처 |
 |------|------|----------|
-| 월간 처리 토큰 | **100T (월), 25T (주)** — 6개월 만에 5배 성장 | 2026-05-26, [OpenRouter PR](https://finance.yahoo.com/sectors/technology/articles/openrouter-raises-113-million-capitalg-131500093.html) |
-| 글로벌 사용자 | **8M+** | 2026-05, [openrouter.ai](https://openrouter.ai/) |
-| 모델·프로바이더 | **400+ 모델 / 60+ 프로바이더** | 2026-05, [openrouter.ai](https://openrouter.ai/) |
-| 수수료·BYOK | pay-as-you-go **5.5%** 플랫폼 수수료 / BYOK **1M req/월 무료** (초과 5%) | 2026, [OpenRouter Pricing](https://openrouter.ai/pricing) |
-| 펀딩·매출 | Series B **$113M** (CapitalG 리드, 2026-05), ARR(Annual Recurring Revenue, 연간반복매출) 약 **$50M** (2025-10 $10M → 5배 성장) | 2026, [Sacra](https://sacra.com/c/openrouter/) |
+| 처리 규모 | **월 100T (주 25T)** · 연 약 1 quadrillion 토큰(annualized) · 6개월 5배 성장 | 2026-05, [Menlo VC](https://menlovc.com/perspective/openrouter-now-processes-more-than-a-quadrillion-tokens-a-year/) · [OpenRouter PR](https://finance.yahoo.com/sectors/technology/articles/openrouter-raises-113-million-capitalg-131500093.html) |
+| 사용자·카탈로그 | **8M+** 사용자 · **400+ 모델 / 60+ 프로바이더** · 단일 OpenAI 호환 API | 2026-05, [openrouter.ai](https://openrouter.ai/) |
+| 수수료·BYOK | pay-as-you-go **5.5%** / BYOK **1M req/월 무료** (초과 5%) · Free Tier 25+ 모델·50 req/일 | 2026, [OpenRouter Pricing](https://openrouter.ai/pricing) |
+| 펀딩 누계 | **Seed+A $40M** (2025-06, a16z·Menlo) → **Series B $113M** (2026-05-26, CapitalG 리드 + NVIDIA·MongoDB·Snowflake·Databricks Ventures) | 2026, [Yahoo](https://finance.yahoo.com/sectors/technology/articles/openrouter-raises-113-million-capitalg-131500093.html) · [NFTgators](https://www.nftgators.com/a16z-and-menlo-ventures-co-lead-40m-series-a-for-ai-startup-openrouter/) |
+| 매출·밸류 | ARR(Annual Recurring Revenue, 연간반복매출) **약 $50M** (25/10 $10M → 5배) · valuation **$1.3B** (1년 2배+) | 2026, [Sacra](https://sacra.com/c/openrouter/) · [TechCrunch](https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/) |
 
 ![[핵심 내용] Transparent pricing for OpenRouter. Pay only for what you use with access to 400+ AI models. Free tier, Pay-as-you-go, and Enterprise plans available.](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260527/20260527_marketing_key_content_01.webp)
 *[핵심 내용] Transparent pricing for OpenRouter. Pay only for what you use with access to 400+ AI models. Free tier, Pay-as-you-go, and Enterprise plans available.*
@@ -45,20 +45,40 @@
 
 ---
 
-## 2. 제품 구조 — 400+ 모델·60+ 프로바이더를 단일 OpenAI 호환 API에 묶었다
+## 2. 제품 구조 — 라우팅 정책이 단일 API의 진짜 가치다
 
 **성숙도**: 회복기(Slope of Enlightenment), 안정기까지 6~12개월(H1)
 
-**데이터 근거**: OpenRouter는 OpenAI SDK 호환 인터페이스 하나로 Anthropic·OpenAI·Google·Meta·Microsoft·DeepSeek·Mistral 등 60+ 프로바이더의 400+ 모델에 접근한다([openrouter.ai](https://openrouter.ai/)). 인프라는 엣지 분산형이고, **한 프로바이더가 다운되면 다른 프로바이더로 자동 폴백**한다. 데이터 정책으로 "프롬프트를 신뢰하는 프로바이더에만 보낸다" 같은 화이트리스트 설정이 가능하다. 핵심 수치는 [Key Metrics](#한눈에-보는-핵심-지표) 참조.
+**핵심 데이터**: OpenAI SDK 호환 인터페이스 하나로 60+ 프로바이더의 400+ 모델에 접근하되, 진짜 가치는 **요청 단위로 라우팅 정책을 선언**할 수 있다는 점이다([OpenRouter Docs — Provider Routing](https://openrouter.ai/docs/guides/routing/provider-selection)). 기본은 **가격 가중치 부하 분산**: 직전 30초간 안정한 프로바이더 중 저가 옵션을 **역제곱(1/3² = 1/9) 가중치**로 선택. 한 프로바이더 실패 시 다른 프로바이더로 자동 폴백한다. 카탈로그 수치는 [Key Metrics](#한눈에-보는-핵심-지표) 참조.
 
-**최근 5월 출시 (2026)**
-- **2026-05-08**: Agent SDK용 Human-in-the-Loop 도구 — 에이전트 흐름 안에 사람 승인 게이트 삽입
+### 2-1. 라우팅 컨트롤 매트릭스 — 코드 한 줄로 정책을 바꾼다
+
+| 컨트롤 | 동작 |
+|--------|------|
+| `sort: price / throughput / latency` | 부하 분산을 끄고 해당 기준 1위 프로바이더부터 시도 |
+| `:nitro` (모델명 접미) | `sort=throughput` 단축어 — tokens/sec 최대 우선 |
+| `:floor` (모델명 접미) | `sort=price` 단축어 — 최저가 우선 |
+| `preferred_min_throughput`, `preferred_max_latency` | 5분 롤링 윈도우 기반 p50/p75/p90/p99 임계. 미달은 deprioritize, 폴백으로만 유지 |
+| `order`, `allow_fallbacks` | 특정 프로바이더 시퀀스 강제. `allow_fallbacks=false`면 명시한 프로바이더만 시도 |
+| `only` / `ignore` | 화이트리스트·블랙리스트 (계정 설정 + 요청 설정 병합) |
+| `data_collection: "deny"`, `zdr: true` | 프롬프트 로깅·학습 활용 프로바이더 차단, Zero Data Retention 엔드포인트만 |
+| `require_parameters`, `enforce_distillable_text` | 요청 파라미터 미지원·증류 금지 모델 자동 제외 |
+| `quantizations: [int4/int8/fp8/fp16/bf16/fp32]` | 양자화 정밀도 필터 |
+| `max_price` | 백만 토큰당 상한 가격 (프롬프트/완료 분리) |
+
+### 2-2. 가격·성능 동시 필터링 — 진짜 차별점
+
+`partition: "none"` + 성능 임계를 조합하면 **여러 모델 fallback 체인 안에서 p90 처리량 ≥ 50 tokens/s를 만족하는 최저가 옵션**을 자동으로 찾는다. 사내 SLA(서비스 수준 협약)와 비용 동시 만족이 한 API 호출로 가능해진다.
+
+### 2-3. 최근 5월 출시 (2026)
+- **2026-05-08**: Agent SDK용 Human-in-the-Loop 도구 — 에이전트 흐름에 사람 승인 게이트
 - **2026-05-07**: 모든 모델에 일관된 웹 검색·Fetch 지원 — 모델별 도구 차이를 게이트웨이가 흡수
 - **2026-05-04**: GPT-5.5 가격 분석 공유
+- 추가: **Presets** — LLM 설정(라우팅·시스템 프롬프트·파라미터)을 코드에서 분리해 웹 콘솔에서 관리, 코드는 preset 이름만 참조
 
-**[함의]** 단일 API로 모델 스위칭 비용이 0에 수렴한다. 사내 워크플로의 "어느 모델·프로바이더에 의존하는가"가 코드 라인이 아니라 게이트웨이 설정으로 이동한다. 멀티 벤더 전략이 코드 변경 없이 가능해진다.
+**[함의]** "모델 스위칭 비용 0"보다 한 단계 깊다 — **라우팅 정책을 코드 라인이 아니라 데이터로 다룬다**. 비용·성능·데이터 정책이 한 객체로 선언되고, 모델·프로바이더는 그 안에서 자동 선택된다. 멀티 벤더·SLA·데이터 거버넌스를 동시에 묶을 수 있는 인터페이스다.
 
-**지켜볼 것**: Anthropic·OpenAI 신규 모델 게이트웨이 반영 속도(48h 내 가능한지). 한국 리전 엣지 노드 추가 여부.
+**지켜볼 것**: 한국 리전 엣지 노드 추가 여부, Anthropic·OpenAI 신규 모델 게이트웨이 반영 속도(48h 내), Presets 협업·승인 흐름 강화 여부.
 
 ---
 
