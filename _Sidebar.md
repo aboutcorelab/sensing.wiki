@@ -150,4 +150,5 @@
 ## 기술 리서치 리포트
 <!-- tech-research-start -->
 - [20260527-AI-기술리서치-distributed-orchestration-multi-agent](20260527-AI-기술리서치-distributed-orchestration-multi-agent)
+- [20260527-AI-기술리서치-automation-recommendation](20260527-AI-기술리서치-automation-recommendation)
 <!-- tech-research-end -->
