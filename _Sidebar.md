@@ -56,6 +56,7 @@
 - [20260525-AI-센싱-리포트](20260525-AI-센싱-리포트)
 - [20260526-AI-센싱-리포트](20260526-AI-센싱-리포트)
 - [20260527-AI-센싱-리포트](20260527-AI-센싱-리포트)
+- [20260527-AI-기술리서치-distributed-orchestration-multi-agent](20260527-AI-기술리서치-distributed-orchestration-multi-agent)
 <!-- sensing-end -->
 
 ## 마케팅 심층 분석
