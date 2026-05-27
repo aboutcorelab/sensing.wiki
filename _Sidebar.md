@@ -125,6 +125,7 @@
 - [20260524-AI-심층분석-gemini-spark](20260524-AI-심층분석-gemini-spark)
 - [20260524-AI-심층분석-gemini-spark](20260524-AI-심층분석-gemini-spark)
 - [20260526-AI-심층분석-multi-agent-subagent](20260526-AI-심층분석-multi-agent-subagent)
+- [20260527-AI-심층분석-openrouter](20260527-AI-심층분석-openrouter)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
