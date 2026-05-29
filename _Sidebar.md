@@ -129,6 +129,7 @@
 - [20260526-AI-심층분석-multi-agent-subagent](20260526-AI-심층분석-multi-agent-subagent)
 - [20260527-AI-심층분석-openrouter](20260527-AI-심층분석-openrouter)
 - [20260527-AI-심층분석-openrouter](20260527-AI-심층분석-openrouter)
+- [20260529-AI-심층분석-claude-opus-4-8](20260529-AI-심층분석-claude-opus-4-8)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
