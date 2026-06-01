@@ -136,6 +136,7 @@
 - [20260530-AI-심층분석-비개발자-풀스택-5분-셋업](20260530-AI-심층분석-비개발자-풀스택-5분-셋업)
 - [20260530-AI-심층분석-ai-구독-피로](20260530-AI-심층분석-ai-구독-피로)
 - [20260531-AI-심층분석-claude-opus-4-8-fast-ultracode](20260531-AI-심층분석-claude-opus-4-8-fast-ultracode)
+- [20260601-AI-심층분석-world-model-vs-llm](20260601-AI-심층분석-world-model-vs-llm)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
