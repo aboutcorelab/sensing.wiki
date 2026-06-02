@@ -138,6 +138,7 @@
 - [20260530-AI-심층분석-ai-구독-피로](20260530-AI-심층분석-ai-구독-피로)
 - [20260531-AI-심층분석-claude-opus-4-8-fast-ultracode](20260531-AI-심층분석-claude-opus-4-8-fast-ultracode)
 - [20260601-AI-심층분석-world-model-vs-llm](20260601-AI-심층분석-world-model-vs-llm)
+- [20260602-AI-심층분석-netflix-headroom-token-cost](20260602-AI-심층분석-netflix-headroom-token-cost)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
