@@ -163,4 +163,5 @@
 <!-- tech-research-start -->
 - [20260527-AI-기술리서치-distributed-orchestration-multi-agent](20260527-AI-기술리서치-distributed-orchestration-multi-agent)
 - [20260527-AI-기술리서치-automation-recommendation](20260527-AI-기술리서치-automation-recommendation)
+- [20260602-AI-기술리서치-mit-memo-knowledge-acquisition](20260602-AI-기술리서치-mit-memo-knowledge-acquisition)
 <!-- tech-research-end -->
