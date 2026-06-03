@@ -141,6 +141,7 @@
 - [20260601-AI-심층분석-world-model-vs-llm](20260601-AI-심층분석-world-model-vs-llm)
 - [20260602-AI-심층분석-netflix-headroom-token-cost](20260602-AI-심층분석-netflix-headroom-token-cost)
 - [20260602-AI-심층분석-chatgpt-vs-ai-agent](20260602-AI-심층분석-chatgpt-vs-ai-agent)
+- [20260603-AI-심층분석-hermes-desktop](20260603-AI-심층분석-hermes-desktop)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
