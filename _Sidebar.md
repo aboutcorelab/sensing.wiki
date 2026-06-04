@@ -169,4 +169,5 @@
 - [20260527-AI-기술리서치-automation-recommendation](20260527-AI-기술리서치-automation-recommendation)
 - [20260602-AI-기술리서치-mit-memo-knowledge-acquisition](20260602-AI-기술리서치-mit-memo-knowledge-acquisition)
 - [20260604-AI-기술리서치-perplexity-hybrid-local-cloud-inference](20260604-AI-기술리서치-perplexity-hybrid-local-cloud-inference)
+- [20260604-AI-기술리서치-distributed-ai-agent-orchestration](20260604-AI-기술리서치-distributed-ai-agent-orchestration)
 <!-- tech-research-end -->
