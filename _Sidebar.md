@@ -172,4 +172,5 @@
 - [20260604-AI-기술리서치-perplexity-hybrid-local-cloud-inference](20260604-AI-기술리서치-perplexity-hybrid-local-cloud-inference)
 - [20260604-AI-기술리서치-distributed-ai-agent-orchestration](20260604-AI-기술리서치-distributed-ai-agent-orchestration)
 - [20260605-AI-기술리서치-agent-builder](20260605-AI-기술리서치-agent-builder)
+- [20260605-AI-기술리서치-multi-agent-orchestration](20260605-AI-기술리서치-multi-agent-orchestration)
 <!-- tech-research-end -->
