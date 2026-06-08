@@ -179,4 +179,5 @@
 - [20260605-AI-기술리서치-claude-agent-teams](20260605-AI-기술리서치-claude-agent-teams)
 - [20260606-AI-기술리서치-agent-team-self-organizing-distributed-orchestration](20260606-AI-기술리서치-agent-team-self-organizing-distributed-orchestration)
 - [20260608-AI-기술리서치-claude-managed-agents](20260608-AI-기술리서치-claude-managed-agents)
+- [20260608-AI-기술리서치-microsoft-scout-mxc](20260608-AI-기술리서치-microsoft-scout-mxc)
 <!-- tech-research-end -->
