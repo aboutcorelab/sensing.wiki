@@ -149,6 +149,7 @@
 - [20260603-AI-심층분석-hermes-desktop](20260603-AI-심층분석-hermes-desktop)
 - [20260608-AI-심층분석-agentic-ai-software-engineering](20260608-AI-심층분석-agentic-ai-software-engineering)
 - [20260608-AI-심층분석-openai-super-app](20260608-AI-심층분석-openai-super-app)
+- [20260608-AI-심층분석-hermes-agent-desktop-local-privacy](20260608-AI-심층분석-hermes-agent-desktop-local-privacy)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
