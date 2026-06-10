@@ -154,6 +154,7 @@
 - [20260608-AI-심층분석-hermes-agent-desktop-local-privacy](20260608-AI-심층분석-hermes-agent-desktop-local-privacy)
 - [20260609-AI-심층분석-wwdc-2026](20260609-AI-심층분석-wwdc-2026)
 - [20260610-AI-심층분석-claude-fable-5-market](20260610-AI-심층분석-claude-fable-5-market)
+- [20260610-AI-심층분석-ai-future-of-work](20260610-AI-심층분석-ai-future-of-work)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
