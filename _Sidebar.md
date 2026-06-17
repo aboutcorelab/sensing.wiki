@@ -181,6 +181,7 @@
 - [20260521-AI-논문분석-agentic-ai-frameworks-memory-systems](20260521-AI-논문분석-agentic-ai-frameworks-memory-systems)
 - [20260522-AI-논문분석-agentic-ai-frameworks-memory-systems](20260522-AI-논문분석-agentic-ai-frameworks-memory-systems)
 - [20260613-AI-논문분석-prompting-claude-fable-5](20260613-AI-논문분석-prompting-claude-fable-5)
+- [20260617-AI-논문분석-small-language-models-future-agentic-ai](20260617-AI-논문분석-small-language-models-future-agentic-ai)
 <!-- paper-research-end -->
 
 ## 기술 리서치 리포트
