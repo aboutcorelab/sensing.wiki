@@ -179,7 +179,34 @@ OpenRouter의 채택은 산업 쪽에서 두드러진다. 주당 25조 토큰 �
 - 예측: 2026년 안에 멀티벤더 추론을 OpenRouter 같은 게이트웨이로 추상화하는 구성이 다수 채택 사례로 보고된다. 기각 조건 — 6개월 내 공개 채널에 그런 사례가 거의 없으면 본 판단은 과장이다.
 - 회고 포인트: 분기 말에 게이트웨이 도입 후 실제 지연 오버헤드와 비용(마진 포함)을 직접 통합 대비 측정해 손익을 점검한다.
 
-## 8. References
+## 8. 모델 라우터 심화 (Model Router Deep Dive)
+
+이 절은 모델 라우팅 계층만 더 깊게 들여다본다. Auto Router의 엔진(NotDiamond), 변형 슬러그 체계, 그리고 모델 라우팅의 학술적 정식화(RouteLLM)를 다룬다.
+
+### 8.1 NotDiamond — Auto Router의 선택 엔진
+
+Auto Router의 모델 선택 엔진은 NotDiamond다 [S-03]. NotDiamond는 "각 쿼리에 대해 후보 모델 중 최적 응답을 낼 모델을 예측"하는 라우터로, 입력으로 (1) 대화 메시지 (2) 후보 모델·제공자 목록 (3) 트레이드오프 파라미터를 받는다 [S-12]. 선택은 Pareto 최적화로 품질·비용·지연 세 축을 균형 잡으며 기본은 품질 우선이다 [S-12]. `cost_quality_tradeoff`(0~10, 기본 7)는 품질·비용 두 신호를 연속적으로 섞어, 중간값에서는 "값싼 중위 모델이 비싼 상위 모델을 앞지를" 수 있다 [S-12][S-15]. 라우터는 범용 사전학습 라우터와 사용자 평가셋으로 학습한 커스텀 라우터 두 종류이며 [S-12], 각 요청은 응답 `model` 필드와 session_id로 어떤 모델이 뽑혔는지 추적한다 [S-12][S-15].
+
+세션 stickiness가 중요하다. Auto Router는 한 대화 안에서 고른 모델과 제공자를 핀으로 고정해 일관성과 프롬프트 캐시 적중을 극대화한다 [S-15]. 고정은 implicit(메시지 해시) 또는 explicit(`session_id`) 방식이며 5분 비활성 시 만료된다(성공 요청마다 타이머 리셋) [S-15]. Auto Router는 추가 수수료가 없고 선택된 모델 정가만 과금된다 [S-15].
+
+### 8.2 변형 슬러그(model variants) 체계
+
+모델 슬러그 뒤 접미사로 동작을 바꾼다. 형식은 `vendor/model-name:variant`이며 두 갈래다 [S-14].
+
+- 정적(static, 특정 모델만): `:free`(항상 무료·낮은 레이트리밋), `:extended`(평소보다 긴 컨텍스트), `:thinking`(추론 기본 활성) [S-14].
+- 동적(dynamic, 모든 모델): `:nitro`(처리량 우선 정렬 = `provider.sort: throughput`), `:floor`(가격 우선 = `price`), `:online`(웹 검색 결과를 프롬프트에 첨부) [S-14].
+
+핵심 구분: `:nitro`·`:floor`는 모델 라우터가 아니라 **제공자 라우터**를 조정한다(어떤 모델인지가 아니라 그 모델을 어떻게 서빙할지). 변형 슬러그는 두 라우팅 계층에 각각 걸리며, 이 점을 알아야 슬러그 하나의 효과가 어느 계층에 작용하는지 정확히 판단한다 [S-14].
+
+### 8.3 학술적 맥락 — RouteLLM
+
+모델 라우팅은 학술적으로도 정식화돼 있다. UC Berkeley의 RouteLLM(arXiv 2406.18665)은 강한 모델과 약한 모델 사이를 쿼리별로 라우팅하는 문제를 다룬다 [S-13]. 네 가지 라우터 방법을 제안한다 — (1) Similarity-weighted(SW) ranking (2) Matrix factorization (3) BERT classifier (4) Causal LLM classifier [S-13]. Chatbot Arena의 인간 선호 데이터 + 데이터 증강으로 학습하며, 강/약 모델 쌍은 gpt-4-1106-preview와 Mixtral 8x7B다 [S-13].
+
+성능 결과가 구체적이다. MT-Bench에서 95% 품질을 유지하며 최대 3.66배 비용을 절감하고, CPT(80%) 기준 2.49배를 절감한다 [S-13]. 핵심은 전이성으로, 학습에 없던 모델 쌍(Claude 3 Opus vs Llama 3 8B)으로 바꿔도 성능이 유지된다 [S-13]. 이는 OpenRouter Auto Router가 모델 풀을 계속 갱신해도 라우팅 품질이 유지되는 근거와 맞닿는다.
+
+왜 진짜 중요한가: 모델 라우팅은 "쉬운 질문은 싼 모델, 어려운 질문은 비싼 모델"이라는 직관을 학습된 예측기로 자동화한다. RouteLLM이 보인 2~3.66배 절감은 앞선 SLM 경제성 리포트와 같은 맥락이며, 라우터는 그 분배를 쿼리 단위로 자동 수행한다 [S-13].
+
+## 9. References
 
 - [S-01] OpenRouter Docs — Quickstart (Tier 0, 공식) — https://openrouter.ai/docs/quickstart
 - [S-02] OpenRouter Docs — Provider Routing (Tier 0, 공식) — https://openrouter.ai/docs/guides/routing/provider-selection
@@ -191,6 +218,10 @@ OpenRouter의 채택은 산업 쪽에서 두드러진다. 주당 25조 토큰 �
 - [S-08] TechCrunch — OpenRouter more than doubles valuation to $1.3B (Tier 1, 메이저 매체, 2026-05-26) — https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
 - [S-09] Sacra — OpenRouter revenue, valuation & funding (Tier 2, 애널리스트) — https://sacra.com/c/openrouter/
 - [S-11] 제3자 기술 분석(Codecademy·markaicode 등, ~25ms 오버헤드·엣지 아키텍처 주장) (Tier 3, 보조) — https://www.codecademy.com/article/what-is-openrouter
+- [S-12] NotDiamond Docs — Key Concepts (Tier 1, 벤더 문서) — https://docs.notdiamond.ai/docs/key-concepts
+- [S-13] Ong et al., "RouteLLM: Learning to Route LLMs with Preference Data" (arXiv 2406.18665, UC Berkeley) (Tier 0, 학술) — https://arxiv.org/abs/2406.18665
+- [S-14] OpenRouter Docs — Model Variants (free/extended/thinking/nitro/floor/online) (Tier 0, 공식) — https://openrouter.ai/docs/guides/routing/model-variants/nitro
+- [S-15] OpenRouter Docs — Auto Router (Tier 0, 공식) — https://openrouter.ai/docs/guides/routing/routers/auto-router
 
 ### 부록 — 용어 풀이(Glossary)
 

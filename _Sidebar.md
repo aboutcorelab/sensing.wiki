@@ -201,4 +201,5 @@
 - [20260609-AI-기술리서치-loop-engineering](20260609-AI-기술리서치-loop-engineering)
 - [20260610-AI-기술리서치-claude-fable-5](20260610-AI-기술리서치-claude-fable-5)
 - [20260619-AI-기술리서치-openrouter-technical-architecture](20260619-AI-기술리서치-openrouter-technical-architecture)
+- [20260619-AI-기술리서치-openrouter-technical-architecture](20260619-AI-기술리서치-openrouter-technical-architecture)
 <!-- tech-research-end -->
