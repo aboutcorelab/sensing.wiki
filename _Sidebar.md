@@ -204,4 +204,5 @@
 - [20260610-AI-기술리서치-claude-fable-5](20260610-AI-기술리서치-claude-fable-5)
 - [20260619-AI-기술리서치-openrouter-technical-architecture](20260619-AI-기술리서치-openrouter-technical-architecture)
 - [20260619-AI-기술리서치-openrouter-technical-architecture](20260619-AI-기술리서치-openrouter-technical-architecture)
+- [20260620-AI-기술리서치-claude-code-multichannel-automation](20260620-AI-기술리서치-claude-code-multichannel-automation)
 <!-- tech-research-end -->
