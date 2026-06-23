@@ -210,4 +210,5 @@
 - [20260619-AI-기술리서치-openrouter-technical-architecture](20260619-AI-기술리서치-openrouter-technical-architecture)
 - [20260620-AI-기술리서치-claude-code-multichannel-automation](20260620-AI-기술리서치-claude-code-multichannel-automation)
 - [20260621-AI-기술리서치-ai-agent-security-defense-in-depth](20260621-AI-기술리서치-ai-agent-security-defense-in-depth)
+- [20260623-AI-기술리서치-claude-code-advanced-features](20260623-AI-기술리서치-claude-code-advanced-features)
 <!-- tech-research-end -->
