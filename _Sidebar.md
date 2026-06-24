@@ -170,6 +170,7 @@
 - [20260610-AI-심층분석-claude-fable-5-market](20260610-AI-심층분석-claude-fable-5-market)
 - [20260610-AI-심층분석-ai-future-of-work](20260610-AI-심층분석-ai-future-of-work)
 - [20260620-AI-심층분석-solo-ai-multichannel-automation](20260620-AI-심층분석-solo-ai-multichannel-automation)
+- [20260624-AI-심층분석-ms-build-2026-agent-발표-신기능](20260624-AI-심층분석-ms-build-2026-agent-발표-신기능)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
