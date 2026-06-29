@@ -220,4 +220,5 @@
 - [20260620-AI-기술리서치-claude-code-multichannel-automation](20260620-AI-기술리서치-claude-code-multichannel-automation)
 - [20260621-AI-기술리서치-ai-agent-security-defense-in-depth](20260621-AI-기술리서치-ai-agent-security-defense-in-depth)
 - [20260623-AI-기술리서치-claude-code-advanced-features](20260623-AI-기술리서치-claude-code-advanced-features)
+- [20260628-AI-기술리서치-ai-agent-3events-4axes](20260628-AI-기술리서치-ai-agent-3events-4axes)
 <!-- tech-research-end -->
