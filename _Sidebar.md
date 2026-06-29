@@ -177,6 +177,7 @@
 - [20260620-AI-심층분석-solo-ai-multichannel-automation](20260620-AI-심층분석-solo-ai-multichannel-automation)
 - [20260624-AI-심층분석-ms-build-2026-agent-발표-신기능](20260624-AI-심층분석-ms-build-2026-agent-발표-신기능)
 - [20260626-AI-심층분석-model-eats-the-harness](20260626-AI-심층분석-model-eats-the-harness)
+- [20260629-AI-심층분석-boris-cherny-5-archetypes](20260629-AI-심층분석-boris-cherny-5-archetypes)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
