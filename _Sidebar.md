@@ -225,3 +225,8 @@
 - [20260628-AI-기술리서치-ai-agent-3events-4axes](20260628-AI-기술리서치-ai-agent-3events-4axes)
 - [20260624-AI-기술리서치-meta-prompting](20260624-AI-기술리서치-meta-prompting)
 <!-- tech-research-end -->
+
+## 유튜브 다이제스트 리서치
+<!-- youtube-digest-start -->
+- [20260630-유튜브-다이제스트-리서치-TEST](20260630-유튜브-다이제스트-리서치-TEST)
+<!-- youtube-digest-end -->
