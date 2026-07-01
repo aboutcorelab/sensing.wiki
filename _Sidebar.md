@@ -225,6 +225,7 @@
 - [20260623-AI-기술리서치-claude-code-advanced-features](20260623-AI-기술리서치-claude-code-advanced-features)
 - [20260628-AI-기술리서치-ai-agent-3events-4axes](20260628-AI-기술리서치-ai-agent-3events-4axes)
 - [20260624-AI-기술리서치-meta-prompting](20260624-AI-기술리서치-meta-prompting)
+- [20260701-AI-기술리서치-claude-sonnet-5](20260701-AI-기술리서치-claude-sonnet-5)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
