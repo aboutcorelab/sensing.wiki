@@ -229,6 +229,7 @@
 - [20260628-AI-기술리서치-ai-agent-3events-4axes](20260628-AI-기술리서치-ai-agent-3events-4axes)
 - [20260624-AI-기술리서치-meta-prompting](20260624-AI-기술리서치-meta-prompting)
 - [20260701-AI-기술리서치-claude-sonnet-5](20260701-AI-기술리서치-claude-sonnet-5)
+- [20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture](20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
