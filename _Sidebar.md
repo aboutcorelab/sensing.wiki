@@ -185,6 +185,7 @@
 - [20260626-AI-심층분석-model-eats-the-harness](20260626-AI-심층분석-model-eats-the-harness)
 - [20260629-AI-심층분석-boris-cherny-5-archetypes](20260629-AI-심층분석-boris-cherny-5-archetypes)
 - [20260629-AI-심층분석-boris-cherny-5-archetypes](20260629-AI-심층분석-boris-cherny-5-archetypes)
+- [20260705-AI-심층분석-claude-fable-5-활용법-도입-전략](20260705-AI-심층분석-claude-fable-5-활용법-도입-전략)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
