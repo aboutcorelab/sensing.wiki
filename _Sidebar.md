@@ -191,6 +191,7 @@
 - [20260629-AI-심층분석-boris-cherny-5-archetypes](20260629-AI-심층분석-boris-cherny-5-archetypes)
 - [20260705-AI-심층분석-claude-fable-5-활용법-도입-전략](20260705-AI-심층분석-claude-fable-5-활용법-도입-전략)
 - [20260706-AI-심층분석-ai-pm-커리어-설계](20260706-AI-심층분석-ai-pm-커리어-설계)
+- [20260711-AI-심층분석-gpt-5-6](20260711-AI-심층분석-gpt-5-6)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
