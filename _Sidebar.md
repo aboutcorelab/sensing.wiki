@@ -241,6 +241,7 @@
 - [20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture](20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture)
 - [20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture](20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture)
 - [20260704-AI-기술리서치-claude-fable-5-프롬프팅-베스트프랙티스](20260704-AI-기술리서치-claude-fable-5-프롬프팅-베스트프랙티스)
+- [20260711-AI-기술리서치-gpt-5-6](20260711-AI-기술리서치-gpt-5-6)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
