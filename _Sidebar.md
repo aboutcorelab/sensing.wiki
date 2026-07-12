@@ -230,6 +230,7 @@
 - [20260711-AI-기술리서치-gpt-5-6](20260711-AI-기술리서치-gpt-5-6)
 - [20260711-AI-기술리서치-grok-4.5](20260711-AI-기술리서치-grok-4.5)
 - [20260712-AI-기술리서치-chatgpt-work](20260712-AI-기술리서치-chatgpt-work)
+- [20260712-AI-기술리서치-claude-j-space-evaluation-awareness](20260712-AI-기술리서치-claude-j-space-evaluation-awareness)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
