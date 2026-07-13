@@ -183,6 +183,7 @@
 - [20260711-AI-심층분석-gpt-5-6](20260711-AI-심층분석-gpt-5-6)
 - [20260711-AI-심층분석-grok-4-5](20260711-AI-심층분석-grok-4-5)
 - [20260712-AI-심층분석-chatgpt-work](20260712-AI-심층분석-chatgpt-work)
+- [20260713-AI-심층분석-orca-ade-agent-development-environment](20260713-AI-심층분석-orca-ade-agent-development-environment)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
