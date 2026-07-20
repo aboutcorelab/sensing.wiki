@@ -196,6 +196,7 @@
 - [20260715-AI-심층분석-mesh-llm-mesh-agent](20260715-AI-심층분석-mesh-llm-mesh-agent)
 - [20260717-AI-심층분석-claude-cowork-모바일웹-확장](20260717-AI-심층분석-claude-cowork-모바일웹-확장)
 - [20260718-AI-심층분석-claude-모바일-앱의-cowork-기능동작활용법](20260718-AI-심층분석-claude-모바일-앱의-cowork-기능동작활용법)
+- [20260720-AI-심층분석-ai-agent-utility-apps](20260720-AI-심층분석-ai-agent-utility-apps)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
