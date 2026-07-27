@@ -257,6 +257,7 @@
 - [20260712-AI-기술리서치-claude-j-space-evaluation-awareness](20260712-AI-기술리서치-claude-j-space-evaluation-awareness)
 - [20260716-AI-기술리서치-mesh-llm-mesh-agent](20260716-AI-기술리서치-mesh-llm-mesh-agent)
 - [20260725-리서치-voice-ramble-llm-workflow](20260725-리서치-voice-ramble-llm-workflow)
+- [20260727-AI-기술리서치-openworker](20260727-AI-기술리서치-openworker)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
