@@ -208,6 +208,7 @@
 - [20260720-AI-심층분석-ai-agent-utility-apps](20260720-AI-심층분석-ai-agent-utility-apps)
 - [20260724-AI-마케팅-apple-personal-context](20260724-AI-마케팅-apple-personal-context)
 - [20260727-AI-마케팅-openworker](20260727-AI-마케팅-openworker)
+- [20260729-AI-전략리서치-apple-smart-home](20260729-AI-전략리서치-apple-smart-home)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
