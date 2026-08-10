@@ -164,6 +164,16 @@ Ask Maps는 새로운 개념을 여는 사건이 아니라, 먼저 깔린 판 �
 - 애플은 차세대 Siri의 AI 기능에 구글 Gemini를 채택했다. [TechCrunch](https://techcrunch.com/2026/01/12/googles-gemini-to-power-apples-ai-features-like-siri/)
 - 국내 지도 3사는 대화형 탐색·리뷰·예약을 두고 이미 경쟁 중이다. [한국경제](https://www.hankyung.com/article/2026051175861)
 
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260810/20260810_marketing_key_content_02.webp" alt="카카오맵 AI 맛집추천 기능이 반년 만에 MAU 100만 명을 돌파했다는 전자신문 보도 화면" />
+<figcaption><em>카카오맵 AI 맛집추천 반년 만에 MAU 100만 돌파, 출처: 전자신문</em></figcaption>
+</figure>
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260810/20260810_marketing_key_content_01.webp" alt="구글 지도 진입에 맞서 네이버·카카오·티맵이 탐색 위주 플랫폼으로 재편한다는 한국경제 보도 화면" />
+<figcaption><em>구글 지도 진입에 맞선 K-맵 전략(네이버·카카오·티맵), 출처: 한국경제</em></figcaption>
+</figure>
+
 | 차원 | 구글 Ask Maps | 국내(네이버·카카오맵) |
 |---|---|---|
 | 대화형 장소 추천 | 2026년 3월 출시(미국·인도 우선) | 2025년부터 순차 도입, 국내 자연어 탐색 선점 |
