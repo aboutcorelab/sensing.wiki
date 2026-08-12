@@ -282,6 +282,7 @@
 - [20260725-리서치-voice-ramble-llm-workflow](20260725-리서치-voice-ramble-llm-workflow)
 - [20260727-AI-기술리서치-openworker](20260727-AI-기술리서치-openworker)
 - [20260809-AI-기술리서치-graph-engineering-에이전트-오케스트레이션](20260809-AI-기술리서치-graph-engineering-에이전트-오케스트레이션)
+- [20260813-AI-기술리서치-agentic-ai-기술-동향](20260813-AI-기술리서치-agentic-ai-기술-동향)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
