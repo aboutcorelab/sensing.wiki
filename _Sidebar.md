@@ -246,6 +246,7 @@
 - [20260810-AI-심층분석-google-maps-ask-maps](20260810-AI-심층분석-google-maps-ask-maps)
 - [20260810-AI-심층분석-google-maps-ask-maps](20260810-AI-심층분석-google-maps-ask-maps)
 - [20260815-AI-심층분석-ai-engineering-skills-map](20260815-AI-심층분석-ai-engineering-skills-map)
+- [20260828-AI-심층분석-ponytail-overengineering-guardrail](20260828-AI-심층분석-ponytail-overengineering-guardrail)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
