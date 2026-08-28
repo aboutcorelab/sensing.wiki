@@ -304,6 +304,7 @@
 - [20260813-AI-기술리서치-agentic-ai-기술-동향](20260813-AI-기술리서치-agentic-ai-기술-동향)
 - [20260828-AI-기술리서치-claude-managed-agents-멀티채널-메신저-연동-아키텍처-vercel-chat](20260828-AI-기술리서치-claude-managed-agents-멀티채널-메신저-연동-아키텍처-vercel-chat)
 - [20260828-AI-기술리서치-claude-managed-agents-멀티채널-메신저-연동-아키텍처-vercel-chat](20260828-AI-기술리서치-claude-managed-agents-멀티채널-메신저-연동-아키텍처-vercel-chat)
+- [20260828-AI-기술리서치-claude-managed-agents-멀티채널-메신저-연동-아키텍처-vercel-chat](20260828-AI-기술리서치-claude-managed-agents-멀티채널-메신저-연동-아키텍처-vercel-chat)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치

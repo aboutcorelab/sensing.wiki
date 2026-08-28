@@ -102,6 +102,17 @@ Chat SDK는 스키마 번역 위에 `onNewMention()` 라우팅과 JSX(JavaScript
 >
 > 컨텍스트: 실패가 전체로 전파되지 않게 실행 경계를 나눈 원칙이다 [S-04].
 
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260828/20260828_tech-research_architecture_01.webp" alt="[아키텍처] 하네스를 중심으로 세션·도구·샌드박스·오케스트레이션이 연결된 구성도. 실선은 호출, 점선은 반환 경로다" />
+<figcaption><em>[아키텍처] 하네스를 중심으로 세션·도구·샌드박스·오케스트레이션이 연결된 구성도. 실선은 호출, 점선은 반환 경로다</em><br /><em>출처: <a href="https://www.anthropic.com/engineering/managed-agents">Scaling Managed Agents: Decoupling the brain from the hands</a></em></figcaption>
+</figure>
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260828/20260828_tech-research_key_content_03.webp" alt="[핵심 내용] 컴포넌트별 인터페이스와 이를 만족하는 구현 후보. 세션은 append-only 로그, 샌드박스는 프로비저닝 가능한 실행기면 충족된다" />
+<figcaption><em>[핵심 내용] 컴포넌트별 인터페이스와 이를 만족하는 구현 후보. 세션은 append-only 로그, 샌드박스는 프로비저닝 가능한 실행기면 충족된다</em><br /><em>출처: <a href="https://www.anthropic.com/engineering/managed-agents">Scaling Managed Agents: Decoupling the brain from the hands</a></em></figcaption>
+</figure>
+
 ### 3-3. 구현 요구는 호스티드와 자체 호스팅에서 갈린다
 
 호스티드 경로는 베타 헤더로 접근하고 세션을 서버 측 로그에 두지만 상태 저장형이라 ZDR·HIPAA BAA에서 빠진다 [S-05][S-06]. 자체 호스팅은 Environment Worker와 MicroVM(유료 플랜)이 필요한 대신 데이터가 조직 경계에 남고, 세션은 JSONL과 스토어 어댑터로 저장한다 [S-02][S-04][S-06][S-14].
