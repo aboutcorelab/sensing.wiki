@@ -102,24 +102,6 @@ Chat SDK는 스키마 번역 위에 `onNewMention()` 라우팅과 JSX(JavaScript
 >
 > 컨텍스트: 실패가 전체로 전파되지 않게 실행 경계를 나눈 원칙이다 [S-04].
 
-<figure>
-<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260828/20260828_tech-research_key_content_03.webp" alt="Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems." />
-<figcaption><em>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems., 출처: https://www.anthropic.com/engineering/managed-agents</em></figcaption>
-</figure>
-
-
-<figure>
-<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260828/20260828_tech-research_key_content_02.webp" alt="Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems." />
-<figcaption><em>Anthropic is an AI safety and research company that's working to build reliable, interpretable, and steerable AI systems., 출처: https://www.anthropic.com/engineering/managed-agents</em></figcaption>
-</figure>
-
-
-<figure>
-<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260828/20260828_tech-research_key_content_01.webp" alt="Anthropic logo" />
-<figcaption><em>Anthropic logo, 출처: https://www.anthropic.com/engineering/managed-agents</em></figcaption>
-</figure>
-
-
 ### 3-3. 구현 요구는 호스티드와 자체 호스팅에서 갈린다
 
 호스티드 경로는 베타 헤더로 접근하고 세션을 서버 측 로그에 두지만 상태 저장형이라 ZDR·HIPAA BAA에서 빠진다 [S-05][S-06]. 자체 호스팅은 Environment Worker와 MicroVM(유료 플랜)이 필요한 대신 데이터가 조직 경계에 남고, 세션은 JSONL과 스토어 어댑터로 저장한다 [S-02][S-04][S-06][S-14].
