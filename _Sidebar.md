@@ -251,6 +251,7 @@
 - [20260810-AI-심층분석-google-maps-ask-maps](20260810-AI-심층분석-google-maps-ask-maps)
 - [20260815-AI-심층분석-ai-engineering-skills-map](20260815-AI-심층분석-ai-engineering-skills-map)
 - [20260828-AI-심층분석-ponytail-overengineering-guardrail](20260828-AI-심층분석-ponytail-overengineering-guardrail)
+- [20260831-AI-심층분석-perplexity-portable-computer-로컬퍼스트-ai-에이전트](20260831-AI-심층분석-perplexity-portable-computer-로컬퍼스트-ai-에이전트)
 <!-- marketing-end -->
 
 ## 논문 분석 리포트
