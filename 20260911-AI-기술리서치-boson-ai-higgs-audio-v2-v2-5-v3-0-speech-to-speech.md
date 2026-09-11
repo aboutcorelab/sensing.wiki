@@ -21,6 +21,12 @@
 | 통합 토크나이저 프레임레이트 | 25fps · 2kbps | Mimi 12.5Hz 대비 프레임 2배 | 4 | 모델카드 [S-12], 비교 [S-49] |
 | 첫 토큰 레이턴시 (v2.5) | 150ms | v2 약 200ms 대비 -25%, 측정 HW 미공개 | 2 | 벤더 블로그 2026-01-09 [S-44] |
 
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_person_02.webp" alt="Sesame web app interface" />
+<figcaption><em>Sesame web app interface, 출처: https://www.sesame.com/blog/crossing-the-uncanny-valley-of-voice</em></figcaption>
+</figure>
+
+
 IRL(Implementation Readiness Level)은 1~9 척도다. v2.5의 IRL 2는 공개 가중치가 확인되지 않아 보수 판정한 값이다 [S-44].
 
 ### 산업 채택 신호 (참고)
@@ -111,6 +117,12 @@ HF 저장소 ID가 `bosonai/higgs-tts-2-3b-base`로 바뀌어 v2는 "TTS 2"로 �
 2026-08 Higgs Realtime 공개, 지연 0.70초·언어 100+ ........... [S-56][S-57]
 ```
 
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_person_03.webp" alt="We’re on a journey to advance and democratize artificial intelligence through open source and open science." />
+<figcaption><em>We’re on a journey to advance and democratize artificial intelligence through open source and open science., 출처: https://huggingface.co/bosonai/higgs-audio-v3-stt</em></figcaption>
+</figure>
+
+
 같은 기간 Alibaba·Moonshot·NVIDIA도 종단형 오디오 모델을 냈다 [S-34][S-21][S-28]. Higgs는 이 흐름의 한 갈래다.
 
 **왜 진짜 중요한가**
@@ -199,6 +211,12 @@ LLM 출력 코드 → [Non-diffusion Decoder] → 24kHz 파형 ◄────�
 | Qwen3-TTS | 12.5Hz/12Hz 듀얼트랙 | 이중 토크나이저 | [S-24] |
 | CosyVoice 2 | 유한스칼라 양자화 | 코드북 활용도 향상, LLM 백본 직결 | [S-31] |
 | VoxCPM · VibeVoice | 이산 토큰 없음 / 80배 압축 | 토크나이저 제거·next-token diffusion | [S-32][S-42] |
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_key_content_04.webp" alt="Objective metric results for Homograph Disambiguation and Pronunciation Consistency tests" />
+<figcaption><em>Objective metric results for Homograph Disambiguation and Pronunciation Consistency tests, 출처: https://www.sesame.com/blog/crossing-the-uncanny-valley-of-voice</em></figcaption>
+</figure>
+
 
 ### 3-3. 세대 교체는 축소·정렬·과제 분리 순서로 진행됐다
 
@@ -320,6 +338,12 @@ WER 우위를 재현한 독립 결과는 없다 [S-45]. Whisper 원 논문에도
 | **ElevenLabs** | 캐스케이드 오케스트레이션 + 억양 분석 턴테이킹 + 저지연 RAG | Flash 모델 추론 약 75ms. TTFA는 네트워크·버퍼링 포함 별도 지표 | 공개 수치 없음 | 폐쇄형 API | 공개 수치 없음 | [S-50][S-55] |
 | **Kyutai Moshi** | 풀-듀플렉스 단일 LM, 병렬 스트림, Inner Monologue | 이론 160ms / 실측 200ms (논문, 2024-10) | 해당 없음 (오픈) | GitHub 공개, 라이선스 종류 Insufficient evidence | 공개 수치 없음 | [S-25] |
 | **Sesame CSM** | Llama 백본 + 오디오 디코더 2단계, Mimi split-RVQ | 공개 수치 없음 | 해당 없음 (오픈) | Apache 2.0, 2B, transformers 지원 | 공개 수치 없음 | [S-14][S-49] |
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_key_content_05.webp" alt="Getting started with the Realtime API | OpenAI API" />
+<figcaption><em>Getting started with the Realtime API | OpenAI API, 출처: https://developers.openai.com/api/docs/guides/realtime</em></figcaption>
+</figure>
+
 
 VAD(Voice Activity Detection, 음성 구간 검출)는 사용자 발화 시작을 감지해 인터럽션을 처리한다. RAG(Retrieval-Augmented Generation, 검색 증강 생성)는 응답 전 문서를 검색해 붙인다. TTFA는 네트워크 왕복과 버퍼링을 더한 값이다 [S-50].
 
@@ -534,6 +558,10 @@ TTS 2는 HF 다운로드 규모가 가장 크다(§1 산업 채택 신호) [S-11
 - **S-13** | Boson AI | bosonai/higgs-audio-v3-stt | Hugging Face, 2026-06 | https://huggingface.co/bosonai/higgs-audio-v3-stt | T1 · 재현
 - **S-14** | Hugging Face | sesame/csm-1b | Hugging Face, 날짜 미기재 | https://huggingface.co/sesame/csm-1b | T1 · 재현
 - **S-49** | Schalkwyk et al. | Crossing the uncanny valley of conversational voice | Sesame AI Blog, 2025-02 | https://www.sesame.com/blog/crossing-the-uncanny-valley-of-voice | T1
+
+
+
+
 
 ### 8-4. 기업 Engineering-grade (공식 개발 문서)
 
