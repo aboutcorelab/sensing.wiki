@@ -324,6 +324,7 @@
 - [20260911-AI-기술리서치-okf-agent-memory-persistent-memory](20260911-AI-기술리서치-okf-agent-memory-persistent-memory)
 - [20260911-AI-기술리서치-boson-ai-higgs-audio-v2-v2-5-v3-0-speech-to-speech](20260911-AI-기술리서치-boson-ai-higgs-audio-v2-v2-5-v3-0-speech-to-speech)
 - [20260911-AI-기술리서치-boson-ai-higgs-audio-v2-v2-5-v3-0-speech-to-speech](20260911-AI-기술리서치-boson-ai-higgs-audio-v2-v2-5-v3-0-speech-to-speech)
+- [REVIEW](REVIEW)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
