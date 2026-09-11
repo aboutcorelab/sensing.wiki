@@ -35,6 +35,12 @@
 - **벤더 벤치 불신은 분야 공통이다**: Zep LoCoMo 점수는 측정 주체별로 58.44~84%였다 [S-20][S-21].
 - **ripgrep 대비 우위는 미입증이다**: 수치 비교는 Insufficient evidence다 [S-17].
 
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_person_01.webp" alt="Hey Zep Team, I am Deshraj, Co-founder and CTO at Mem0. At Mem0, we believe that fair, reproducible benchmarking is the cornerstone of progress in ..." />
+<figcaption><em>Hey Zep Team, I am Deshraj, Co-founder and CTO at Mem0. At Mem0, we believe that fair, reproducible benchmarking is the cornerstone of progress in ..., 출처: https://github.com/getzep/zep-papers/issues/5</em></figcaption>
+</figure>
+
+
 ### Key Insights
 
 - **[연구]** 평가 단위는 레이턴시가 아니라 규모별 recall과 갱신 사실 처리여야 한다.
@@ -58,6 +64,12 @@
 | 2023~25 | MemGPT, LoCoMo·LongMemEval, Zep·Mem0 수치 공방 | [S-03][S-06][S-01][S-04][S-05] |
 | 2026-02~04 | Letta Git 메모리, 독립 측정·벤치 결함 분석 | [S-24][S-12][S-11] |
 | 2026-09 | OKF 공개, HN recall 반박 | [S-14][S-10][S-16] |
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_architecture_01.webp" alt="Why current AI memory benchmarks are broken, and a proposal to build one that isn't." />
+<figcaption><em>Why current AI memory benchmarks are broken, and a proposal to build one that isn't., 출처: https://penfieldlabs.substack.com/p/proposal-a-new-benchmark-for-long</em></figcaption>
+</figure>
+
 
 **왜 진짜 중요한가**
 메모리 평가는 "무엇을 잴지"부터 합의가 없다 [S-11]. OKF 논쟁은 이 미합의가 파일 메모리로 옮겨온 사례다.
@@ -103,6 +115,18 @@ Agent ─search 먼저─▶ 중복 확인 ─write─▶ index·log 갱신
 - **Letta/MemGPT**: 에이전트가 DB 메모리 블록을 도구로 고친다 [S-23]. RAG(검색 증강 생성)식 메모리는 컨텍스트를 오염시킨다고 본다 [S-22]. Git worktree 모드도 냈다 [S-24].
 - **Zep/Graphiti**: 사실을 TKG(시간 지식그래프)로 저장한다 [S-04]. 후속 연구는 영속·휘발 구분과 멀티홉 개선을 보고했다 [S-08][S-09].
 - **ripgrep + CLAUDE.md**: 인덱스 없이 로컬 Markdown을 검색한다 [S-17]. OKF는 이 방식과 벡터 DB의 중간에 있다 [S-14].
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_key_content_03.webp" alt="Although RAG provides a way to connect LLMs and agents to more data than what can fit into context, traditional RAG is insufficient for building ag..." />
+<figcaption><em>Although RAG provides a way to connect LLMs and agents to more data than what can fit into context, traditional RAG is insufficient for building ag..., 출처: https://letta.com/blog/rag-vs-agent-memory</em></figcaption>
+</figure>
+
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_architecture_03.webp" alt="Mem0 persistent memory architecture diagram." />
+<figcaption><em>Mem0 persistent memory architecture diagram., 출처: https://mem0.ai/research</em></figcaption>
+</figure>
+
 
 MOOSEDev는 수명주기·대체 링크형 온톨로지 메모리로 OKF와 설계가 겹치고 [S-02], TRUSTMEM은 메모리 갱신의 누락·손상을 검증한다 [S-07].
 
@@ -191,6 +215,12 @@ Zep  (독립)       ▓▓▓▓▓▓░░░░ 63.8
 
 LoCoMo 자체도 정답지 오류 6.4%와 LLM judge 오답 허용 63%가 지적됐다 [S-11]. The AI Engineer는 벤더가 이긴 벤치만 게시한다고 비판했다 [S-13].
 
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_architecture_02.webp" alt="Four architectures for agent memory, and how to choose the one that fits your stack" />
+<figcaption><em>Four architectures for agent memory, and how to choose the one that fits your stack, 출처: https://theaiengineer.substack.com/p/cognee-vs-zep-vs-mem0-vs-letta</em></figcaption>
+</figure>
+
+
 **왜 진짜 중요한가**
 OKF는 러너를 공개해 투명하지만 recall을 재지 않는다 [S-14]. mem0·Zep은 recall을 재도 설정 하나로 수십 점이 움직였다 [S-21]. 어느 벤더 수치도 도입 근거가 못 된다.
 
@@ -201,6 +231,12 @@ OKF는 러너를 공개해 투명하지만 recall을 재지 않는다 [S-14]. me
 ### 5-1. Git 파일 메모리가 새 흐름으로 떠올랐다
 
 LongMemEval(ICLR 2025)과 LoCoMo가 비교 기준이 됐고, MOOSEDev는 NeSy 2026에 실렸다 [S-01][S-06][S-02]. Letta와 OKF는 따로 Git 파일 메모리를 냈다 [S-24][S-14]. 국내 소개 글은 README 수치를 검증 없이 옮겼다 [S-15].
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_key_content_01.webp" alt="Git-native persistent memory for AI coding agents. Implements Google OKF v0.2 with sub-300µs in-memory BM25 search, embedded MCP server, and progre..." />
+<figcaption><em>Git-native persistent memory for AI coding agents. Implements Google OKF v0.2 with sub-300µs in-memory BM25 search, embedded MCP server, and progre..., 출처: https://github.com/okf-memory/okf-agent-memory</em></figcaption>
+</figure>
+
 
 ### 5-2. OKF는 태동기, 메모리 레이어 전반은 과열기다
 
@@ -308,6 +344,12 @@ memory_poc:
 - S-07 Yang et al., "TRUSTMEM," 2026 — https://arxiv.org/abs/2606.25161
 - S-08 Li et al., "RoMem," 2026 — https://arxiv.org/abs/2604.11544
 - S-09 Saifullah et al., "Narrative World Model," 2026 — https://arxiv.org/abs/2607.05577
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260911/20260911_tech-research_key_content_02.webp" alt="MOOSEDev: typed, auditable memory for coding agents, built on the MOOSE neurosymbolic engine" />
+<figcaption><em>MOOSEDev: typed, auditable memory for coding agents, built on the MOOSE neurosymbolic engine, 출처: https://github.com/Trivyn/moosedev</em></figcaption>
+</figure>
+
 
 ### 8-2. 기업
 
