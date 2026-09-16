@@ -39,7 +39,7 @@
 
 ### 3.1 구성요소와 설계 선택
 
-PDF extra의 의존성은 `pdfminer.six>=20251230`과 `pdfplumber>=0.11.9` 두 개뿐이다 [S-07]. 레이아웃 분석 모델도, 표 구조 인식 모델도, 로컬 OCR 엔진도 의존성에 없다. 이 사실 하나가 이후 모든 트레이드오프를 설명한다.
+PDF extra의 의존성은 `pdfminer.six>=20251230`과 `pdfplumber>=0.11.9` 두 개뿐이다 [S-07]. 레이아웃 분석 모델도, 표 구조 인식 모델도, 로컬 OCR 엔진도 의존성에 없다.
 
 로컬 OCR이 없으므로 스캔 PDF는 Azure Document Intelligence, Azure Content Understanding, LLM Vision을 쓰는 외부 플러그인 중 하나를 켜야 처리된다 [S-01]. 켜지 않으면 스캔 문서에서 출력이 비는데, 이를 보고한 열린 이슈가 남아 있다 [S-34].
 
@@ -114,7 +114,7 @@ Anthropic 대역 대비 절감폭을 계산하면 MarkItDown은 9페이지 문�
 
 ### 5.3 왜 MarkItDown이 더 많이 쓰는가
 
-산출물을 열어 보면 원인이 보인다. Docling TR 변환물에서 본문 산문이 표로 오탐되어 글자 단위로 쪼개진 구간이 355곳이었다.
+Docling TR 변환물에서 본문 산문이 표로 오탐되어 글자 단위로 쪼개진 구간이 355곳이었다.
 
 ```
 |     | o b j e c t d e t e c t i o n m   | o d e l s . W e a l s o d e m o n  | ...
