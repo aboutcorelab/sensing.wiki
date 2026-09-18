@@ -340,6 +340,7 @@
 - [20260916-AI-기술리서치-markitdown-문서변환-토큰절감](20260916-AI-기술리서치-markitdown-문서변환-토큰절감)
 - [20260916-AI-기술리서치-markitdown-문서변환-토큰절감](20260916-AI-기술리서치-markitdown-문서변환-토큰절감)
 - [20260919-AI-기술리서치-agent-skills-vs-multiagent](20260919-AI-기술리서치-agent-skills-vs-multiagent)
+- [20260919-AI-기술리서치-agent-skills-vs-multiagent](20260919-AI-기술리서치-agent-skills-vs-multiagent)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
