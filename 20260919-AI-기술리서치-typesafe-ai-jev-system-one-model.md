@@ -1,366 +1,243 @@
-# Jev의 193.6배는 회사 측정, 5~18배는 제3자 보고다: System One Model의 동작·RLCD·성능 주장 검증
+# Jev는 AI에게 서술형 답안 대신 객관식 답만 받는다: 무엇이고 기존 LLM과 무엇이 다른가
 
 *📅 2026-09-19*
 
 ---
 
-> 작성일: 2026-09-19 | 작성: AI 기술 리서치팀
+> 작성일: 2026-09-19 | 작성: AI 기술 리서치팀 | v2: 개념·차별점 중심으로 재구성
 
 ---
 
 ## 1. 30초 요약
 
-**TypeSafe AI의 Jev가 구조화된 결정을 빠르고 싸게 낸다는 주장은 두 층의 수치로 나뉜다. 회사 자체 평가의 193.6배·444.6배와 제3자가 보고한 5~18배다. 두 수치는 측정 주체와 조건이 달라 합칠 수 없고, 독립 재현은 아직 한 건도 없다.**
+**Jev는 글을 쓰지 않고 객관식 답 하나만 고르는 AI 모델이다. 대신 그 답을 얼마나 확신하는지 확률로 함께 알려 준다.**
 
-Jev는 긴 문장 대신 정해진 타입 안에서 결정 하나를 돌려주는 모델로 발표됐다 [S-32][S-48]. 맞는 작업은 분류·라우팅·실시간 선택처럼 답의 모양이 미리 정해진 일이다 [S-37].
+ChatGPT 같은 LLM은 서술형 시험을 보는 학생과 같다. 답이 "교환"이라는 한 단어여도 글자를 하나씩 써 내려가야 한다. Jev는 OMR 카드에 칸 하나를 칠하는 학생이다. 보기는 개발자가 미리 정해 주고, Jev는 그중 하나를 고른 뒤 "이 답이 맞을 확률 87%"처럼 확신도를 붙인다 [S-46][S-48].
 
-회사 수치는 GPT-6 Astra·Fable 5.1 평균과 비교한 자체 workflow evals 결과이고, 회사 스스로 실제 이득의 상한선이라고 밝혔다 [S-48]. 제3자 쪽에서는 Vercel의 Pranit Sharma가 안전 커맨드 분류기를 GPT-5.6 Luna에서 Jev로 바꿔 5~18배 빠른 결과를 얻었다고 보고했다. 측정 방법은 공개되지 않았다 [S-46].
+이 방식이 겨냥하는 곳은 소프트웨어 안에서 매일 수백만 번 일어나는 작은 판단이다. 이 문의가 환불인지 교환인지, 이 명령어가 위험한지 안전한지, 게임 캐릭터가 지금 왼쪽으로 갈지 오른쪽으로 갈지 같은 판단이다. 이런 일에 서술형 LLM을 쓰면 느리고 비싸다.
 
-가장 큰 한계는 공개 범위다. 아키텍처·파라미터 규모·학습 데이터·학습 레시피가 공개되지 않았다 [S-48]. 학습 방식 RLCD는 "Reinforcement Learning for Calibrated Decisions"의 약어다 [S-48][S-32]. 2023년 학계 RLCD(Reinforcement Learning from Contrastive Distillation)와 약어만 같고 전체 명칭과 목적이 다르다 [S-11].
-
-다음 행동은 자기 워크로드에서 소규모 비교를 돌리는 것이다. TypeSafe가 백엔드를 OpenAI·Anthropic API로 바꾸는 비교용 adapter를 공개해 뒀다 [S-40]. 속도·비용과 함께 정확도와 확률 보정을 같이 잰다.
+TypeSafe AI는 Jev가 기존 최상위 LLM보다 193.6배 빠르고 444.6배 싸다고 발표했다 [S-48]. 다만 이 수치는 회사가 직접 잰 값이다. 외부 개발자는 5~18배 빨라졌다고 보고했다 [S-46]. 아직 독립 재현은 없다. 모델 구조와 학습 데이터도 공개되지 않았다 [S-48].
 
 ---
 
-## 2. Jev는 어떤 문제를 풀려는가
+## 2. Jev는 무엇인가: 서술형 답안과 OMR 카드
 
-LLM 호출 상당수는 긴 글이 아니라 도구 호출 인자, JSON, 분류 라벨처럼 정해진 형식의 답을 요구한다. 형식 준수는 정확도와 직결된다. TOOLDEC은 FSM으로 구문을 강제해 Mistral-Instruct의 도구 사용 정확도를 0%에서 52%로 올렸다 [S-22]. 스키마 제약 정확도가 목표인 에이전틱 워크로드에서는 1~12B 소형 모델로 충분하다는 서베이도 있다 [S-45].
+### 만든 곳과 공개 시점
 
-### 지금의 표준 해법: 문법 제약 디코딩
+Jev는 TypeSafe AI가 2026년 9월 15일에 공개한 첫 모델이다 [S-32][S-48]. CEO Diogo Almeida는 전 OpenAI 연구원이다. ChatGPT의 학습 방법인 RLHF(사람의 선호로 모델을 다듬는 강화학습)를 함께 만든 사람으로 알려져 있다 [S-34][S-46]. 회사는 4천만 달러 시드 투자를 받았다 [S-34].
 
-표준은 문법 제약 디코딩(grammar-constrained decoding, 이하 GCD)이다. GCD는 자기회귀 생성의 매 스텝에서 스키마에 어긋나는 토큰을 가린다.
+회사는 Jev를 "System One Model"이라는 새 분류로 소개했다 [S-48]. 심리학자 대니얼 카너먼이 말한 두 가지 생각 방식에서 따온 이름이다. 시스템 1은 빠르고 직관적인 판단이고, 시스템 2는 느리고 따져 보는 사고다. 긴 추론을 하는 LLM이 시스템 2라면, Jev는 즉각적인 판단을 맡는 시스템 1을 자처한다. 다만 이번 조사에서 이 명칭과 카너먼 이론을 기술적으로 연결한 자료는 찾지 못했다. 마케팅 용어로 보는 편이 정확하다.
 
-Outlines 논문은 이 과정을 유한 상태 기계(FSM) 상태 전이로 재정식화했다 [S-26]. XGrammar는 문맥자유문법(CFG)에서 문맥과 무관한 토큰을 미리 컴파일하고 나머지만 런타임에 검사한다 [S-03]. XGrammar는 vLLM·SGLang·TensorRT-LLM·MLC-LLM의 기본 구조화 생성 백엔드다 [S-42].
+### 비유로 이해하기
+
+이 리포트는 끝까지 한 가지 비유를 쓴다. **서술형 답안지와 OMR 카드**다.
+
+지금의 LLM은 서술형 답안지를 받는다. 질문이 "이 고객 문의는 환불, 교환, 배송문의, 상담원연결 중 무엇인가?"여도 LLM은 답을 글로 쓴다. 개발자가 프로그램에서 쓰려고 `{"intent": "교환"}` 같은 JSON 형식을 요구하면, LLM은 중괄호, 따옴표, 단어를 한 조각(토큰)씩 차례로 적는다. 조각 하나를 적을 때마다 모델 전체를 한 번씩 돌린다. 간혹 형식을 틀리기도 한다.
+
+Jev는 OMR 카드를 받는다. 개발자가 "보기는 네 개다"라고 카드를 미리 인쇄해 주면, Jev는 칸 하나를 칠하고 끝난다. 글을 쓰지 않으니 빠르다. 보기 밖의 답을 적을 수 없으니 형식이 틀릴 일도 없다. 여기에 "이 칸이 맞을 확률"을 숫자로 함께 적어 낸다 [S-46][S-48].
+
+### 입력과 출력
+
+회사 발표 기준으로 입력은 두 가지다. 판단할 상황(앱의 현재 상태나 텍스트)과 미리 정한 질문·보기다. 출력은 정해진 타입의 값 하나다. 보기 중 하나, 점수, 예/아니요가 여기에 해당하고, 각각에 확률이 붙는다 [S-46][S-48].
+
+회사가 밝힌 제약도 있다. 자유로운 문장은 만들지 않는다. 이미지는 아직 입력으로 받지 않는다. 보기는 최대 255개까지다 [S-48].
+
+---
+
+## 3. 왜 필요한가: 소프트웨어 안의 작은 판단들
+
+### AI 호출의 상당수는 사실 객관식이다
+
+LLM을 쓰는 서비스를 들여다보면 긴 글을 쓰게 하는 호출보다 짧은 판단을 시키는 호출이 많다. 문의를 분류하고, 요청을 어느 담당 모듈로 보낼지 정하고, 게시물이 규정을 어기는지 판정한다. 에이전트가 다음에 어떤 도구를 쓸지 고르는 것도 결국 보기 중 하나를 고르는 일이다. 스키마에 맞는 정확한 출력이 목표인 에이전트 작업에는 1~12B 규모의 작은 모델로 충분하다는 서베이도 있다 [S-45].
+
+이런 판단에 서술형 LLM을 쓰면 세 가지 문제가 생긴다.
+
+첫째는 속도다. 답 하나를 받는 데 보통 몇 초가 걸린다. 게임 캐릭터 조작처럼 실시간 판단이 필요한 곳에는 너무 느리다.
+
+둘째는 비용이다. 하루 수백만 건의 분류를 최상위 LLM으로 돌리면 비용이 쌓인다.
+
+셋째는 형식 오류다. JSON 괄호 하나만 빠져도 프로그램이 멈춘다. 형식만 맞춰도 정확도가 크게 오른다. 도구 호출 형식을 강제하자 Mistral-Instruct의 도구 사용 정확도가 0%에서 52%로 오른 연구가 있다 [S-22].
+
+### 지금까지의 해법: 서술형 답안지에 칸을 그어 주기
+
+업계는 셋째 문제를 "문법 제약 디코딩"으로 풀어 왔다. 영어로는 grammar-constrained decoding, 줄여서 GCD라고 부른다. 비유로 말하면 서술형 답안지에 칸을 미리 그어 두고, 학생이 한 글자 쓸 때마다 감독관이 "그 글자는 여기 못 들어간다"고 막는 방식이다 [S-26].
+
+Outlines와 XGrammar가 대표 도구다. XGrammar는 vLLM·SGLang 같은 주요 서빙 엔진에 기본으로 들어가 있다 [S-03][S-42]. 이 방식 덕분에 형식 오류는 거의 사라졌다.
 
 <figure>
 <img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260919/20260919_tech-research_key_content_05.webp" alt="Fast, Flexible and Portable Structured Generation. Contribute to mlc-ai/xgrammar development by creating an account on GitHub." />
-<figcaption><em>Fast, Flexible and Portable Structured Generation. Contribute to mlc-ai/xgrammar development by creating an account on GitHub., 출처: https://github.com/mlc-ai/xgrammar</em></figcaption>
+<figcaption><em>문법 제약 디코딩의 대표 엔진 XGrammar, 출처: https://github.com/mlc-ai/xgrammar</em></figcaption>
 </figure>
 
+하지만 이 해법은 여전히 서술형이다. 한 글자씩 쓰는 구조는 그대로라 속도와 비용 문제는 남는다. 감독관이 매 글자를 검사하는 비용까지 더해진다. 이 검사 비용을 줄이려는 연구가 지금도 계속 나온다 [S-12][S-30]. 칸을 억지로 맞추다 보면 답의 질이 떨어진다는 연구도 있다 [S-08][S-19].
 
-### 기존 해법의 병목
-
-첫째는 계산 비용이다. 출력 토큰마다 forward pass와 마스크 계산이 붙는다. 마스크를 줄이는 연구가 계속 나온다. 파서 스택 분류기는 마스크 계산을 최대 700배 [S-12], CFGzip은 전체 제약 생성 시간을 최대 7.5배 줄였다 [S-30].
-
-둘째는 품질이다. GCD는 LLM의 분포를 왜곡해 문법에는 맞지만 품질이 낮은 출력을 낼 수 있다 [S-08]. 형식 제약이 엄격할수록 추론 태스크 성능이 더 떨어진다 [S-19].
-
-셋째는 보안이다. GCD를 이용한 공격으로 10개 LLM·4개 벤치마크에서 악성 코드 생성 성공률이 30%p 이상 올랐다 [S-29].
-
-### Jev가 겨냥한 지점
-
-Jev는 결정 하나가 필요할 때 문장 생성을 거치지 않는 설계로 받아들여졌다. 공개 토론은 이를 범용 생성을 포기하고 빠른 타입 추론을 얻은 설계로 요약했다 [S-37]. 회사가 밝힌 응답 속도는 70~500ms다 [S-32].
-
-입력은 판단할 상황과 타입 정의, 출력은 그 타입의 값이다. 모델 내부 구조는 공개되지 않았다.
+Jev는 이 지점을 파고들었다. 서술형 답안지에 칸을 긋는 대신 처음부터 OMR 카드를 쓰자는 것이다.
 
 ---
 
-## 3. Jev는 어떻게 작동하는가: 공개된 것과 공개되지 않은 것
+## 4. 기존 LLM과 무엇이 다른가: 세 가지 차별점
 
-### 확인된 것
+### 차별점 1. 한 글자씩 쓰지 않고 한 번에 고른다
 
-"System One Model"은 TypeSafe가 붙인 제품 카테고리 이름이다 [S-48]. 이번 조사에서 이 용어를 쓴 학술 출처나 Kahneman System 1 이론과의 기술적 연결 자료는 찾지 못했다.
+가장 큰 차이는 답을 만드는 방식이다. 기존 LLM은 앞 조각을 보고 다음 조각을 쓰는 과정을 반복한다. 이를 자기회귀(autoregressive) 생성이라고 한다. `{"intent": "교환"}`을 받으려면 이 반복을 여러 번 거친다.
 
-공식 Python SDK README에 `system_one` 메서드 사용 예시가 있고 [S-38], TypeScript/JavaScript SDK도 있다 [S-39]. Vercel AI Gateway로도 호출할 수 있다 [S-47]. 회사가 밝힌 입력 가격은 백만 토큰당 0.042달러다 [S-32]. heise.de는 회사 수치를 검증 없이 재인용하면서 설명 부족을 투명성 문제로 지적했다 [S-32]. 공개 데모는 Jev가 게임 Doom의 행동을 결정하는 장면이다 [S-34].
+Jev는 이 반복을 건너뛰는 것으로 보인다. 개발자 Sean Goedecke는 Jev가 모델을 한 번만 통과시켜(single forward pass) 답을 낸다고 분석했다 [S-33]. 회사가 확인한 구조는 아니고 외부 필자의 해석이다. TechCrunch는 Jev가 트랜스포머 기반이며, 기존 오픈 웨이트 모델 위에 만들었다는 추측도 있다고 전했다 [S-46].
+
+이 해석이 맞다면 속도 차이의 이유가 설명된다. Jev의 응답 시간은 70~500ms라고 발표됐다 [S-32]. 서술형 LLM은 보통 몇 초가 걸린다. 여러 질문을 동시에 처리하기도 쉽다. 글을 순서대로 쓸 필요가 없기 때문이다 [S-33].
+
+### 차별점 2. 답의 모양을 개발자가 먼저 정한다
+
+OMR 카드는 개발자가 인쇄한다. 보기가 "환불·교환·배송문의·상담원연결" 네 개라면 Jev는 이 넷 밖의 답을 낼 수 없다. 그래서 회사는 형식 오류가 수학적으로 0이고, Jev는 환각을 일으킬 수 없다고 주장한다 [S-48].
+
+"형식 오류 0"은 설계상 맞는 말이다. "환각 없음"은 조심해서 읽어야 한다. Jev도 틀린 칸을 칠할 수 있다. 문의가 실제로는 환불인데 교환을 고를 수 있다. Goedecke는 이를 두고 틀린 선택을 환각이라고 부르지 않았을 뿐이라고 지적했다 [S-33]. 보기에 정답이 아예 없을 때도 Jev는 가장 가까운 칸을 칠한다.
+
+### 차별점 3. 확신도를 숫자로 함께 준다
+
+Jev는 칸을 칠하면서 "이 답이 맞을 확률"을 숫자로 적는다 [S-46][S-48]. 서술형 LLM도 "아마 교환일 것 같습니다"라고 말할 수는 있다. 하지만 그 "아마"가 몇 퍼센트인지는 알 수 없다.
+
+회사는 이 확률을 믿을 수 있게 만드는 데 학습의 초점을 맞췄다고 밝혔다. 학습 방법의 이름은 RLCD, 풀어 쓰면 Reinforcement Learning for Calibrated Decisions다 [S-48]. 여기서 보정(calibration)은 모델이 말한 확률과 실제 정답률이 맞아떨어지는 정도다. 잘 보정된 모델이 "80%"라고 한 답 100개를 모으면 실제로 80개쯤 맞아야 한다.
+
+이 숫자가 중요한 이유는 자동화 때문이다. 예를 들어 "확률 95% 이상이면 자동 처리, 그 아래면 사람에게 넘긴다"는 규칙을 짤 수 있다. Bryo AI의 CTO도 이 "진짜 확률"이 자동화에 딱 맞다고 평가했다 [S-46]. 다만 보정이 실제로 잘 되는지는 아직 아무도 공개적으로 재지 않았다.
+
+주의할 점이 하나 있다. 학계에도 RLCD라는 약어를 쓰는 2023년 논문이 있다. 풀네임은 Reinforcement Learning from Contrastive Distillation이고, 언어모델 정렬용 데이터를 만드는 기법이다 [S-11]. 약어만 같고 전혀 다른 기술이다. TypeSafe의 RLCD는 학습 방법이 공개되지 않았다 [S-48].
+
+### 예시 하나로 비교하기
+
+고객 문의 "지난주 주문한 신발 사이즈가 안 맞아서 바꾸고 싶어요"를 분류한다고 해 보자. 작성팀이 구성한 예시다.
+
+서술형 LLM에 문법 제약 디코딩을 붙이면 모델이 `{`, `"intent"`, `:`, `"교환"`, `}`을 차례로 쓴다. 조각마다 모델을 한 번씩 돌리고 감독관 검사를 거친다 [S-26]. 결과는 `{"intent": "교환"}`이고, 확신도는 따로 나오지 않는다.
+
+Jev는 문의와 보기 네 개를 받아 모델을 한 번 돌리고 "교환, 확률 0.92" 같은 값을 돌려준다고 해석된다 [S-33]. 확률 0.92는 설명을 위한 가상의 숫자다.
 
 <figure>
 <img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260919/20260919_tech-research_architecture_06.webp" alt="A dark software dashboard shows a Doom game window, code panels, and connected flowchart diagrams." />
-<figcaption><em>A dark software dashboard shows a Doom game window, code panels, and connected flowchart diagrams., 출처: https://www.theregister.com/ai-and-ml/2026/09/16/typesafe-ai-debuts-model-for-machines-that-plays-doom/5296711</em></figcaption>
+<figcaption><em>TypeSafe의 공개 데모: Jev가 게임 Doom의 다음 행동을 실시간으로 고른다, 출처: https://www.theregister.com/ai-and-ml/2026/09/16/typesafe-ai-debuts-model-for-machines-that-plays-doom/5296711</em></figcaption>
 </figure>
 
+TypeSafe의 대표 데모도 같은 구조다. Jev가 게임 Doom에서 매 순간 정해진 행동 가운데 다음 행동을 고른다 [S-34]. 서술형 LLM으로는 판단 한 번에 몇 초씩 걸려 게임이 되지 않는다.
 
-### 확인되지 않은 것
+### 한눈에 보는 차이
 
-공식 발표문은 코드·체크포인트·데이터셋·학습 레시피 공개도, 아키텍처·파라미터 규모도 언급하지 않는다 [S-48]. 학습 방식 이름의 "Calibrated Decisions"와 공개 토론의 보정된 확률 출력 관련 코멘트는 결정과 함께 확률이 나온다는 점을 시사한다 [S-32][S-37]. 확률 필드의 존재와 형식은 공식 스펙으로 확인하지 못했다.
-
-### 외부 관찰자의 해석: 단일 forward pass
-
-한 개인 블로그 필자는 Jev가 자기회귀 생성을 포기하고 단일 forward pass로 구조화 출력을 낸다고 분석했다(회사가 확인한 사실은 아닌 필자 개인의 해석) [S-33].
-
-생성 스텝을 줄이는 연구도 있다. Mask-Predict는 타깃 전체를 동시에 예측하고 확신 낮은 단어만 고친다 [S-02]. Control-DAG는 비자기회귀 모델에 유한 상태 오토마타로 어휘·길이 제약을 건다 [S-06]. 둘 다 Jev의 구조라는 근거는 아니며 배경일 뿐이다.
-
-### 작은 예시 하나 따라가기
-
-작성자가 구성한 예시다. 고객 문의 "지난주 주문한 신발 사이즈가 안 맞아서 바꾸고 싶다"를 `환불`·`교환`·`배송문의`·`상담원연결` 중 하나로 분류한다.
-
-```tex
-[A] 자기회귀 LLM + 문법 제약 디코딩   (공개 메커니즘: S-26, S-03)
-
- 문의 + JSON 스키마 ──> 스키마를 FSM/CFG로 컴파일
-                           │
-                           v
-   ┌──> forward pass ──> 로짓 ──> 허용 토큰 마스크 ──> 토큰 선택 ──┐
-   └────────────── 상태 전이 (종료 상태가 아니면 반복) <──────────┘
-                           │
-                           v
-                  {"intent": "교환"}
-
-[B] 결정 전용 출력   (외부 관찰자 해석: S-33, 실제 구조는 비공개)
-
- 문의 + 타입 정의 ──> forward pass 1회 ──> 타입 값 "교환" (+ 확률로 추정)
-```
-
-[A]에서 모델은 `{`, `"intent"`, `:`, 값, 닫는 괄호를 차례로 만든다. 스텝마다 forward pass와 마스크 계산이 한 번씩 든다 [S-26]. `{"intent": "`처럼 선택지가 하나뿐인 구간은 .txt의 Coalescence처럼 모델 호출을 건너뛸 수 있다 [S-44]. 그러면 판단은 네 값 중 하나를 고르는 지점에 남는다.
-
-[B]는 그 한 지점만 계산하는 구조로 해석된다 [S-33]. 여기서부터는 작성자의 추론이다. baseline이 답 앞에 긴 텍스트를 생성하면 속도 격차가 커지고, prefill로 답 위치만 읽으면 격차가 작아진다. 5장의 수치 차이를 읽을 때 이 점이 중요하다.
-
-### RLCD: 같은 약어, 다른 개념
-
-TypeSafe는 Jev의 학습 방식을 "Reinforcement Learning for Calibrated Decisions", 즉 RLCD로 정의한다 [S-48][S-32]. 학계에는 같은 약어의 선행 연구가 있다. Yang, Klein, Celikyilmaz, Peng, Tian의 ICLR 2024 논문 "Reinforcement Learning from Contrastive Distillation"이다 [S-11].
-
-| 항목 | TypeSafe RLCD | 학계 RLCD (Yang et al.) |
-|---|---|---|
-| 전체 명칭 | Reinforcement Learning for Calibrated Decisions [S-48] | Reinforcement Learning from Contrastive Distillation [S-11] |
-| 다루는 문제 | 명칭상 결정의 보정 | 언어모델 정렬용 선호 데이터 생성 [S-11] |
-| 방법 | 공개 자료 없음 [S-48] | 대조 프롬프트로 선호 쌍 생성, 보상모델 불필요 [S-11] |
-| 서로의 관계 | 발표문이 학계 RLCD를 언급하지 않음 [S-48] | 2023년 공개로 Jev보다 앞섬 [S-11] |
-
-TypeSafe의 명칭은 보정(calibration, 부록 B 참고)을 목표로 삼는다고 읽히지만 보상 설계와 데이터는 공개되지 않았다. 표준 RLHF와도 구조가 다르다. RLHF는 보상모델 학습 후 PPO·KL 페널티로 미세조정하는 3단계이며 대조 프롬프트 학습을 다루지 않는다 [S-16].
-
-따라서 학계 RLCD의 실험 결과를 Jev 학습의 근거로 옮기면 안 된다. TypeSafe가 학계 개념을 변형해 차용했는지, 우연히 같은 약어를 쓴 것인지도 현재 자료로는 판단할 수 없다.
-
----
-
-## 4. 문법 제약 디코딩·Structured Outputs·분류기 헤드와 무엇이 다른가
-
-같은 조건에서 측정한 수치가 없어 순위는 매기지 않고 설계 원리로 비교한다.
-
-| 접근 | 설계상 차이 | 유리한 조건 | 제약 | 근거 |
-|---|---|---|---|---|
-| 문법 제약 디코딩 (Outlines·XGrammar·guidance) | 자기회귀 생성을 유지하고 토큰마다 FSM·CFG 마스크 적용 | 임의 스키마, 자체 호스팅, 주요 서빙 스택 기본 탑재 | 마스크 오버헤드, 분포 왜곡, 추론 저하, 공격 표면 | [S-26][S-03][S-43][S-42] / [S-08][S-19][S-29] |
-| OpenAI Structured Outputs·JSON mode | API 레벨의 관리형 제약 기능 | 별도 서빙 없이 바로 사용 | 내부 메커니즘을 이번 조사에서 확인하지 못함 | [S-15] |
-| 판별형 분류기·reranker 헤드 | 생성 없이 forward pass 한 번으로 점수·라벨 산출 | 라벨이 고정된 대량 분류 | Jev와 직접 비교한 1차 자료 없음 | 배경 [S-02][S-06] |
-| 표준 RLHF | 보상모델 학습 후 PPO+KL 미세조정 | 범용 생성 모델의 선호 정렬 | 대조 프롬프트 학습을 다루지 않아 RLCD와 구조가 다름 | [S-16] |
-| Jev | 결정만 출력하는 전용 모델로 발표, 구조 비공개 | 분류·라우팅·실시간 결정 | 자유 형식 설명 없음, 독립 평가 없음 | [S-48][S-37][S-32] |
-
-### 문법 제약 디코딩과의 차이
-
-GCD의 강점은 범용성과 검증 가능성이다. 로짓에 접근할 수 있으면 모델 크기와 무관하게 붙일 수 있다 [S-01]. JSONSchemaBench는 실세계 JSON 스키마 1만 개로 Guidance·Outlines·Llamacpp·XGrammar·OpenAI·Gemini를 효율·커버리지·품질 3축으로 평가하고 코드·데이터를 공개했다 [S-15]. 가속 수치 대부분은 개발자 자체 측정이다. XGrammar 저자 그룹은 Llama-3-8B 엔드투엔드 기준 JSON 14배, CFG 80배를 보고했다 [S-36].
-
-<figure>
-<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260919/20260919_tech-research_key_content_06.webp" alt="Automata-based constraints for language model decoding" />
-<figcaption><em>Automata-based constraints for language model decoding, 출처: https://research.google/pubs/automata-based-constraints-for-language-model-decoding/</em></figcaption>
-</figure>
-
-
-<figure>
-<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260919/20260919_tech-research_architecture_05.webp" alt="MLC | Achieving Efficient, Flexible, and Portable Structured Generation with XGrammar" />
-<figcaption><em>MLC | Achieving Efficient, Flexible, and Portable Structured Generation with XGrammar, 출처: https://blog.mlc.ai/2024/11/22/achieving-efficient-flexible-portable-structured-generation-with-xgrammar</em></figcaption>
-</figure>
-
-
-Jev는 범용성을 버리고 출력 공간을 좁혔다. GCD의 분포 왜곡은 토큰 단위 마스킹에서 생기는데 [S-08], Jev는 토큰 단위 생성을 하지 않는 것으로 해석된다 [S-33]. 그 해석이 맞아도 틀린 선택지를 확신 있게 고르는 오류는 남는다. S-33 필자는 "환각 불가능"이라는 주장이 선택 오류를 의미론적으로 피해 간 표현이라고 비판했다 [S-33].
-
-### OpenAI Structured Outputs와의 차이
-
-OpenAI 공식 문서는 접근이 막혀(HTTP 403) 검증 자료에서 빠졌으므로 내부 메커니즘은 다루지 않는다. 확인되는 사실은 JSONSchemaBench가 OpenAI를 평가 대상에 포함했다는 점뿐이다 [S-15]. Jev와 같은 조건에서 비교한 공개 자료는 없다.
-
-### 판별형 분류기 헤드와의 차이
-
-forward pass 한 번으로 결정한다는 점에서 Jev는 전용 분류기와 닮았다. 전용 분류기는 보통 학습 시점에 라벨 집합을 고정한다. Jev가 호출 시점의 타입 정의를 그대로 처리하는지가 둘을 가르는 질문인데, 공개 자료로 확인하지 못했다. 도입 전 첫 확인 항목이다.
-
-### 선택 기준
-
-앞의 사실을 바탕으로 한 작성자의 기준이다. 출력이 긴 JSON이거나 자유 텍스트 필드가 섞이면 GCD가 맞다. Outlines·XGrammar는 Apache-2.0, guidance는 MIT다 [S-41][S-42][S-43]. 라벨이 고정되고 학습 데이터가 충분하면 전용 분류기도 후보다. 선택지가 짧고 지연이 중요한 결정이면 Jev를 파일럿할 이유가 있다.
-
----
-
-## 5. 193.6배와 5~18배, 어느 수치를 믿을 수 있는가
-
-### 평가 자료의 구성
-
-검증 출처 48건 중 34건은 개발 주체가 자기 방법을 스스로 평가한 자료다. Outlines·XGrammar 같은 학술 논문도 여기에 들어간다. 12건은 제3자가 측정하거나 보도한 자료, 2건은 커뮤니티 의견이다. 독립 재현은 0건이다.
-
-Jev를 직접 다룬 제3자 자료는 5건이다 [S-32][S-34][S-35][S-46][S-47]. 그중 TypeSafe 밖에서 나온 성능 관측은 TechCrunch가 전한 코멘트 두 개뿐이다 [S-46]. 나머지는 회사 수치의 재인용이거나 채택률이다.
-
-### 회사 자체 측정
-
-아래 수치는 모두 TypeSafe가 설계하고 실행한 평가에서 나왔다. 언론과 플랫폼이 인용해도 측정 주체는 바뀌지 않는다.
-
-| 수치 | 비교 대상 | 지표 | 워크로드·조건 | 출처 |
-|---|---|---|---|---|
-| 속도 193.6배 | GPT-6 Astra·Fable 5.1 평균 | 속도(지연인지 처리량인지 미공개) | 자체 workflow evals, 방법론 미공개, 상한선으로 자체 명시 | [S-48] |
-| 비용 444.6배 절감 | GPT-6 Astra·Fable 5.1 평균 | 비용 | 위와 같음 | [S-48] |
-| 0.114초 대 8.566초 | GPT-5.6 Terra | 응답 시간 | 자체 Doom 데모, 기사 제시 범위 40~200배 | [S-34] |
-| 비용 238배 절감 | Fable 5.1 | 비용 | 자체 Doom 데모 | [S-34] |
-| 70~500ms, 입력 백만 토큰당 0.042달러 | 없음(절대값) | 지연·가격 | 미공개 | [S-32] |
-
-Vercel 블로그와 체인지로그도 193.6배·444.6배를 인용했지만 "TypeSafe reports"라고 밝힌 재전달이다 [S-35][S-47]. 체인지로그는 비교 모델명·워크로드·방법론을 적지 않았다 [S-47]. The Register는 Doom 데모 수치가 TypeSafe 자체 데모에만 근거하며 독립 검증이 없다고 기사에 명시했다 [S-34]. Doom 데모의 두 시간 값은 단위가 같아 비율을 계산할 수 있다. 약 75배이며 기사의 범위 안에 있다.
-
-### 제3자 측정
-
-| 관측 | 주체 | 비교 대상 | 지표·워크로드 | 출처 |
-|---|---|---|---|---|
-| 5~18배 개선 | Vercel의 Pranit Sharma (안전 커맨드 분류기) | GPT-5.6 Luna | 속도, 측정 방법 미공개 | [S-46] |
-| 정확도는 Gemini가 앞서나 비용이 10~20배 | Bryo AI CTO | Gemini | 확인 불가 | [S-46] |
-| 출시 24시간 내 유료 팀 약 13% 채택 | Vercel 플랫폼 데이터 | GPT-5.6 대비 2배, Fable 5.1 대비 6배 이상 | 채택률, 성능 지표 아님 | [S-35] |
-
-5~18배는 TypeSafe 밖에서 나온 유일한 속도 관측이나, 전언이며 측정 방법은 공개되지 않았다 [S-46]. Bryo AI CTO는 Jev가 싸다면서도 정확도는 Gemini가 낫다고 말한다 [S-46]. 속도·비용 수치로 정확도를 판단할 수 없다.
-
-### 두 수치가 다른 이유
-
-193.6배와 5~18배는 한 자릿수 이상 차이 난다. 원인은 확정할 수 없고 가능한 설명만 있다. 회사 수치는 방법론이 비공개인 자체 workflow evals에서 나왔다 [S-48]. 5~18배가 실제 게이트웨이 트래픽에서 측정됐는지는 확인되지 않는다 [S-46]. baseline이 답 앞에 텍스트를 많이 생성할수록 격차가 커진다는 점은 3장의 작성자 추론이다. 평균, p95, 최대값 중 무엇으로 집계했는지도 두 자료 모두 밝히지 않았다.
-
-baseline 모델명도 확인 불가다. 공식 발표는 GPT-6 Astra를 [S-48], Doom 데모 기사는 GPT-5.6 Terra를 비교 대상으로 적었다 [S-34]. 같은 모델 표기 차이인지 다른 모델인지 확인되지 않는다.
-
-### 말할 수 있는 것과 없는 것
-
-회사가 자체 조건에서 두 자릿수 이상의 속도·비용 격차를 주장했고, 외부 개발자는 5~18배를 보고했다. 어느 수치가 일반 워크로드를 대표하는지, 정확도와 보정이 어떤지는 아무도 독립적으로 재지 않았다. 벤더 자체 평가이며 독립 재현은 확인하지 못했다.
-
----
-
-## 6. 직접 적용하거나 재현하는 방법
-
-작성팀은 Jev를 직접 실행하지 않았다. 아래 절차는 공개 문서에 기반한 제안이며 측정값·환경 기록은 없다.
-
-### 공개 자산
-
-| 저장소 | 내용 | 라이선스 | 출처 |
+| 구분 | 서술형 LLM | LLM + 문법 제약 디코딩 | Jev |
 |---|---|---|---|
-| [typesafe-ai/typesafe-sdk-python](https://github.com/typesafe-ai/typesafe-sdk-python) | 공식 Python SDK, README에 `system_one` 예시, 최근 커밋 2026-09-18 | MIT | [S-38] |
-| [typesafe-ai/typesafe-sdk-js](https://github.com/typesafe-ai/typesafe-sdk-js) | 공식 TypeScript/JavaScript SDK | MIT | [S-39] |
-| [typesafe-ai/system-one-adapter-python](https://github.com/typesafe-ai/system-one-adapter-python) | `system_one` 평가 API 백엔드를 OpenAI·Anthropic 등으로 바꾸는 비교용 adapter | MIT | [S-40] |
-| [dottxt-ai/outlines](https://github.com/dottxt-ai/outlines) | FSM 기반 제약 디코딩, S-26의 참조 구현 | Apache-2.0 | [S-41] |
-| [mlc-ai/xgrammar](https://github.com/mlc-ai/xgrammar) | CFG 기반 엔진, 최근 커밋 2026-09-15 | Apache-2.0 | [S-42] |
-| [guidance-ai/guidance](https://github.com/guidance-ai/guidance) | CFG 제약 생성과 LLM 제어 언어, llguidance 포함 | MIT | [S-43] |
-
-<figure>
-<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260919/20260919_tech-research_key_content_04.webp" alt="The official TypeScript/JavaScript library for the TypeSafe API - typesafe-ai/typesafe-sdk-js" />
-<figcaption><em>The official TypeScript/JavaScript library for the TypeSafe API - typesafe-ai/typesafe-sdk-js, 출처: https://github.com/typesafe-ai/typesafe-sdk-js</em></figcaption>
-</figure>
-
-
-TypeSafe 저장소 세 곳은 SDK와 비교 도구다. 193.6배·444.6배를 다시 계산하는 평가 스크립트나 데이터는 없다. adapter의 이슈 트래커는 비어 있고 이슈 작성이 제한돼 있어, 커뮤니티 재현 결과를 확인할 수 없다 [S-40]. 가중치 미공개로 자체 호스팅 재현도 불가하다 [S-48].
-
-대안 진영 세 저장소에서도 수집 시점에 평가 스크립트는 확인하지 못했다. 같은 조건의 벤치마크가 필요하면 코드·데이터가 공개된 JSONSchemaBench가 출발점이다 [S-15]. Jev는 이 벤치마크의 평가 대상에 없다.
-
-### 자체 파일럿 절차 (문서 기반 제안, 미실행)
-
-1. 선택지가 고정된 실제 결정 작업 하나를 고르고, 정답 라벨이 있는 샘플을 수백 건 준비한다.
-2. 공식 SDK의 `system_one` 경로로 Jev를 호출한다. 인자와 응답 형식은 README를 기준으로 삼는다 [S-38].
-3. 같은 입력을 adapter로 OpenAI·Anthropic 모델에 보낸다 [S-40]. 자체 호스팅 모델이 있으면 XGrammar나 Outlines 기반 GCD 스택도 돌린다.
-4. baseline에 prefill이나 짧은 출력 스키마를 줘서 답만 생성하는 설정을 반드시 포함한다. 이 설정이 빠지면 격차가 부풀 수 있다 [S-33].
-5. 같은 샘플에서 아래 항목을 기록한다.
-
-| 측정 항목 | 방법 | 대조할 주장 |
-|---|---|---|
-| 지연 p50·p95 | 같은 리전·동시성에서 호출별 벽시계 시간 | 70~500ms [S-32], 5~18배 [S-46] |
-| 결정당 비용 | 입출력 토큰 수와 공개 단가 | 444.6배 [S-48] |
-| 정확도 | 라벨 일치율과 오답 유형 | Gemini 정확도 우위 발언 [S-46] |
-| 보정 | 확률 구간별 실제 정답률(확률이 반환될 때만) | RLCD의 명칭상 목표 [S-48] |
-| 타입 밖 입력 | 정답이 선택지에 없는 샘플 투입 | 선택 오류 비판 [S-33] |
+| 비유 | 서술형 답안지 | 칸이 그어진 서술형 답안지 | OMR 카드 |
+| 답을 만드는 방식 | 한 조각씩 쓴다 | 한 조각씩 쓰되 매번 검사 | 한 번에 고른다(외부 해석) [S-33] |
+| 형식 오류 | 생길 수 있다 | 거의 없다 [S-03] | 설계상 없다 [S-48] |
+| 확신도 | 알 수 없다 | 알 수 없다 | 확률로 준다 [S-46] |
+| 긴 설명 | 가능 | 가능 | 불가 [S-48] |
+| 잘 맞는 일 | 글쓰기·추론 | 긴 JSON·복잡한 스키마 | 짧은 보기 중 고르기 |
 
 ---
 
-## 7. 한계와 도입 전 확인사항
+## 5. 얼마나 빠르고 싼가: 회사 수치와 외부 수치
 
-### 출처가 밝힌 한계
+### 회사가 밝힌 수치
 
-| 실패 조건 | 원인 | 영향 | 확인·완화 |
-|---|---|---|---|
-| 발표 수치가 실제 워크로드에서 나오지 않음 | 회사가 상한선으로 명시, 방법론 미공개 [S-48] | 비용·용량 계획 오류 | 6장 파일럿으로 자기 트래픽 측정 |
-| 데모 결과의 일반화 실패 | Doom 데모는 자체 데모이며 독립 검증 없음 [S-34] | 다른 도메인 성능 미지수 | 도메인별 라벨 샘플로 확인 |
-| 결정 근거를 설명할 수 없음 | 상세한 언어적 설명을 내지 않음 [S-32] | 감사 대응과 디버깅이 어려움 | 설명이 필요한 경로는 LLM 병행 |
-| 정확도 열세 | Gemini의 정확도 우위 발언 [S-46] | 비용 절감이 오답 비용에 상쇄 | 오답 1건의 업무 비용을 먼저 산정 |
-| 대안 GCD의 품질·보안 문제 | 분포 왜곡 [S-08], 공격 표면 [S-29] | 대안을 써도 위험 존재 | ASAp류 보정과 CodeShield류 방어 검토 [S-08][S-29] |
+TypeSafe는 자체 평가에서 Jev가 GPT-6 Astra·Fable 5.1 평균보다 193.6배 빠르고 444.6배 싸다고 발표했다 [S-48]. 회사도 이 수치가 실제 이득의 상한선이라고 밝혔다. 평가 방법과 데이터는 공개하지 않았다 [S-48].
 
-GCD 쪽 가속 수치에도 같은 주의가 필요하다. Coalescence의 5배 가속은 9토큰 중 7개 상태가 단일 전이인 toy 예제에서만 확인됐다고 저자가 밝혔다 [S-44].
+가격은 입력 100만 토큰당 0.042달러이고, 출력 토큰은 받지 않는다 [S-32][S-48]. Doom 데모에서는 Jev가 0.114초, GPT-5.6 Terra가 8.566초 걸렸다 [S-34]. 약 75배 차이다. The Register는 이 수치가 TypeSafe 자체 데모에서만 나왔다고 명시했다 [S-34].
 
-### 작성자가 추론한 한계
+### 외부에서 나온 수치
 
-- **타입 밖 입력**: 답이 선택지에 없으면 가장 가까운 값을 확신 있게 고를 수 있다. 타입에 "기타"나 보류 값을 넣고, 확률이 오면 임계값 아래는 사람에게 넘긴다.
-- **보정 미검증**: 확률 보정은 이름에 담긴 목표일 뿐 공개 측정이 없다. 확률을 자동 승인 기준으로 쓰기 전에 자체 데이터로 확인한다.
-- **공급자 종속**: 가중치 공개 언급이 없어 API 의존이 불가피하다 [S-48]. 데이터 반출이 제한된 환경에서는 도입이 막힐 수 있다.
+TypeSafe 밖에서 나온 속도 수치는 하나뿐이다. Vercel의 Pranit Sharma가 위험 명령어를 걸러내는 분류기를 GPT-5.6 Luna에서 Jev로 바꿨더니 5~18배 빨라졌다고 TechCrunch에 전했다 [S-46]. 측정 방법은 공개되지 않았다.
 
-### 시장 배경은 기술 근거가 아니다
+정확도에 대한 외부 발언도 하나 있다. Bryo AI의 CTO는 Jev가 훨씬 싸지만 정확도는 Gemini가 조금 더 높았다고 말했다 [S-46]. 빠르고 싸다는 것과 정확하다는 것은 별개라는 뜻이다.
 
-TypeSafe는 4천만 달러 시드 투자를 받았고 [S-34], 창업자 Diogo Almeida는 전 OpenAI 연구자로 RLHF 공동 발명자다 [S-34]. Vercel에서는 출시 24시간 만에 유료 팀 약 13%가 채택했다 [S-35]. 이 사실은 AI Gateway로 쉽게 써 볼 수 있다는 도입 경로 정보다 [S-47]. 정확도나 속도의 근거는 아니다.
+### 왜 193.6배와 5~18배가 이렇게 다른가
+
+두 수치는 열 배 넘게 차이 나지만 원인은 확정할 수 없다. 가능한 설명은 비교 조건이다. 비교 대상 LLM이 답 앞에 긴 설명이나 추론을 쓰게 하면 서술형 쪽이 훨씬 느려지고 격차가 커진다. 반대로 LLM에게도 답만 짧게 쓰게 하면 격차는 줄어든다 [S-33]. 이는 작성팀의 추론이다. 실제 도입 효과는 5~18배 쪽에 가까울 가능성이 높지만, 이 역시 독립 측정으로 확인해야 한다.
+
+---
+
+## 6. 어디에 쓰면 좋고, 어디에 안 맞는가
+
+### 잘 맞는 일
+
+- **대량 분류**: 고객 문의 분류, 스팸·유해 게시물 판정, 리뷰 감정 분석
+- **라우팅**: 요청을 어느 모델·부서·도구로 보낼지 정하기
+- **자동화의 관문**: 확신도가 높으면 자동 처리하고 낮으면 사람에게 넘기기
+- **실시간 판단**: 게임 캐릭터 조작, 로봇의 즉각 반응처럼 몇 초를 기다릴 수 없는 곳
+- **LLM 앞단 필터**: 비싼 LLM을 부르기 전에 "이 요청은 LLM이 필요한가"를 먼저 가르기
+
+### 안 맞는 일
+
+- **글쓰기와 설명**: Jev는 문장을 만들지 않는다 [S-48]
+- **긴 추론**: 단계적으로 따져 봐야 하는 문제는 최상위 LLM만큼 풀기 어렵다. 답 전에 생각할 시간(추론)을 쓰지 않기 때문이다 [S-33]
+- **근거 설명이 필요한 판단**: 왜 그 답을 골랐는지 말하지 않는다 [S-32]. 감사나 규제 대응이 필요한 곳에서는 LLM을 함께 써야 한다
+- **이미지 판단**: 아직 이미지를 입력으로 받지 않는다 [S-48]
+
+### 써 보는 방법
+
+Jev는 얼리 액세스 중이며 공식 Python·TypeScript SDK로 호출한다 [S-38][S-39]. Vercel AI Gateway에서도 쓸 수 있다 [S-47]. Vercel에서는 출시 24시간 만에 유료 팀 약 13%가 써 봤다 [S-35]. 이 수치는 관심도를 보여 줄 뿐 성능 근거는 아니다.
+
+TypeSafe는 같은 질문을 OpenAI·Anthropic 모델에도 보내 결과를 비교하는 도구(adapter)를 공개했다 [S-40]. 도입을 검토한다면 자기 데이터 수백 건으로 속도·비용·정확도를 함께 재 보는 것이 가장 확실하다. 작성팀은 Jev를 직접 실행하지 않았다.
+
+---
+
+## 7. 한계와 아직 모르는 것
+
+**구조가 공개되지 않았다.** 모델 크기, 아키텍처, 학습 데이터, RLCD의 구체 방법이 모두 비공개다 [S-48]. 가중치도 공개되지 않아 API로만 쓸 수 있다. 데이터를 외부로 보낼 수 없는 환경에서는 도입이 어렵다.
+
+**성능 수치를 아무도 독립 재현하지 않았다.** 회사 수치는 방법이 비공개인 자체 평가이고, 외부 수치는 측정 방법이 없는 전언이다 [S-46][S-48]. heise도 회사 수치를 전하면서 설명이 부족하다고 지적했다 [S-32].
+
+**확률이 정말 믿을 만한지 모른다.** 보정은 Jev의 핵심 약속이지만 공개 측정이 없다 [S-48]. 확률을 자동 승인 기준으로 쓰기 전에 자기 데이터로 먼저 확인해야 한다.
+
+**기술적 해자가 약할 수 있다.** Goedecke는 기존 LLM에서도 답 앞부분을 미리 채워 두고(prefill) 한 조각만 뽑으면 비슷한 효과를 낼 수 있다고 봤다 [S-33]. 그렇다면 다른 회사가 비슷한 서비스를 빠르게 따라올 수 있다.
+
+**보기 밖의 답은 여전히 문제다.** 정답이 보기에 없으면 Jev는 가장 가까운 칸을 확신 있게 고를 수 있다. 보기에 "기타"나 "판단 보류"를 넣어 두는 것이 안전하다.
 
 ---
 
 ## 8. 출처와 조사 범위
 
 - **기준일**: 2026-09-19. 수집 연도 2024~2026, 계보 확인용 이전 논문(2019·2022·2023) 포함.
-- **검색 범위**: arXiv 논문, 기업 기술 블로그, 기술 매체, 공식 GitHub 저장소.
-- **제외 조건**: 투자·밸류에이션·인수 기사, Kahneman 이론의 비 AI 맥락 자료.
+- **검색 범위**: arXiv 논문, 기업 기술 블로그, 기술 매체, 공식 GitHub 저장소. 검증 출처 48건.
+- **제외 조건**: 투자·밸류에이션·인수 기사, 카너먼 이론의 비 AI 맥락 자료.
 - **드롭 자료**: OpenAI 공식 문서 3건은 HTTP 403으로 원문을 확인하지 못해 제외했다.
 - **재현 여부**: 직접 재현은 수행하지 않았다.
-- **개인 블로그·커뮤니티 자료**: S-33·S-37은 해석 보조로만 인용했고 성능 수치나 RLCD 정의의 단독 근거로 쓰지 않았다.
+- **개인 블로그·커뮤니티 자료**: S-33·S-37은 해석 보조로만 인용했고 성능 수치의 단독 근거로 쓰지 않았다.
+- **v2 변경**: v1은 성능 수치 검증 중심이었다. v2는 같은 출처로 개념·필요성·차별점을 먼저 설명하도록 재구성했다. v1은 같은 폴더 `_v1_verification-focused.md`에 보존했다.
 
 ### References
 
 S-01. Automata-based Constraints for Language Model Decoding — Terry Koo, Frederick Liu, Luheng He, COLM 2024 (First Conference on Language Modeling). [원문](https://research.google/pubs/automata-based-constraints-for-language-model-decoding/)
 S-02. Mask-Predict: Parallel Decoding of Conditional Masked Language Models — Marjan Ghazvininejad, Omer Levy, Yinhan Liu 외, EMNLP 2019, 2019-11-02. [원문](https://ai.meta.com/research/publications/mask-predict-parallel-decoding-of-conditional-masked-language-models/)
 S-03. XGrammar: Flexible and Efficient Structured Generation Engine for Large Language Models — Yixin Dong, Charlie F. Ruan, Yaxing Cai 외, MLSys 2025, 2025-05-12. [원문](http://arxiv.org/abs/2411.15100v3)
-S-04. Grammar-Constrained Decoding for Structured NLP Tasks without Finetuning — Saibo Geng, Martin Josifoski, Maxime Peyrard 외, EMNLP 2023 (Main Conference). [원문](http://arxiv.org/abs/2305.13971v6)
-S-05. XGrammar-2: Dynamic and Efficient Structured Generation Engine for Agentic LLMs — Linzhang Li, Yixin Dong, Guanjie Wang 외, ACM CAIS 2026. [원문](http://arxiv.org/abs/2601.04426v4)
-S-06. Control-DAG: Constrained Decoding for Non-Autoregressive Directed Acyclic T5 using Weighted Finite State Automata — Jinghong Chen, Weizhe Lin, Jingbiao Mei 외, NAACL 2024. [원문](http://arxiv.org/abs/2404.06854v1)
-S-07. Earley-Driven Dynamic Pruning for Efficient Structured Decoding — Xintong Sun, Chi Wei, Minghao Tian 외, ICML 2025 (poster). [원문](http://arxiv.org/abs/2506.01151v1)
 S-08. Grammar-Aligned Decoding — Kanghee Park, Jiayu Wang, Taylor Berg-Kirkpatrick 외, NeurIPS 2024. [원문](http://arxiv.org/abs/2405.21047v4)
-S-09. Correctness-Guaranteed Code Generation via Constrained Decoding — Lingxiao Li, Salar Rahili, Yiwei Zhao, COLM 2025, 2025-08-20. [원문](http://arxiv.org/abs/2508.15866v1)
-S-10. Stay Within Your Bounds: Distance-Guided Decoding for Guaranteed Context-Free Grammar Compliance — Vincenzo Collura, Karim Tit, Eleonora Giunchiglia 외, EMNLP 2026 Findings. [원문](http://arxiv.org/abs/2608.28229v1)
 S-11. RLCD: Reinforcement Learning from Contrastive Distillation for Language Model Alignment — Kevin Yang, Dan Klein, Asli Celikyilmaz 외, ICLR 2024. [원문](http://arxiv.org/abs/2307.12950v3)
 S-12. Efficient Grammar-Constrained Decoding via Parser Stack Classification — Yongmin Li, Yihong Dong, Jia Li 외, ISSTA 2026. [원문](http://arxiv.org/abs/2608.03065v1)
-S-13. Automata-Based Steering of Large Language Models for Diverse Structured Generation — Xiaokun Luan, Zeming Wei, Yihao Zhang 외, ICFEM 2025 (Best Paper Award). [원문](http://arxiv.org/abs/2511.11018v1)
-S-14. Thinking Before Constraining: A Unified Decoding Framework for Large Language Models — Ngoc Trinh Hung Nguyen, Alonso Silva, Laith Zumot 외, EMNLP (v2 학회본). [원문](http://arxiv.org/abs/2601.07525v2)
-S-15. JSONSchemaBench: A Rigorous Benchmark of Structured Outputs for Language Models — Saibo Geng, Hudson Cooper, Michał Moskal 외, preprint. [원문](http://arxiv.org/abs/2501.10868v3)
-S-16. Illustrating Reinforcement Learning from Human Feedback (RLHF) — Nathan Lambert, Louis Castricato, Leandro von Werra 외 / Hugging Face, 2022-12-09. [원문](https://huggingface.co/blog/rlhf)
-S-17. Attention Meets Reachability: Structural Equivalence and Efficiency in Grammar-Constrained LLM Decoding — Faruk Alpay, Bilge Senturk, preprint, 2026-03-04. [원문](http://arxiv.org/abs/2603.05540v1)
-S-18. Parser States Already Know: Structure-Conditioned KV Persistence for Structured Generation — Linze Wu, Xinrui Chen, preprint (work in progress). [원문](http://arxiv.org/abs/2608.28276v1)
 S-19. Let Me Speak Freely? A Study on the Impact of Format Restrictions on Performance of Large Language Models — Zhi Rui Tam, Cheng-Kuang Wu, Yi-Lin Tsai 외, preprint, 2024-10-14. [원문](http://arxiv.org/abs/2408.02442v3)
-S-20. Token-Oriented Object Notation vs JSON: A Benchmark of Plain and Constrained Decoding Generation — Ivan Matveev, preprint. [원문](http://arxiv.org/abs/2603.03306v1)
-S-21. Learning Context-Free Grammars for Grammar-Constrained Decoding via Declarative Agentic Programming with Guarantees — Kevin Cheang, Geoff Hulette, Rahul Kumar 외, preprint. [원문](http://arxiv.org/abs/2608.05493v1)
 S-22. Don't Fine-Tune, Decode: Syntax Error-Free Tool Use via Constrained Decoding — Kexun Zhang, Hongqiao Chen, Lei Li 외, preprint. [원문](http://arxiv.org/abs/2310.07075v3)
-S-23. Future Validity is the Missing Statistic: From Impossibility to Φ-Estimation for Grammar-Faithful Speculative Decoding — Wenhua Nie, Zijie Meng, Kun Zou 외, preprint, 2026-05-08. [원문](http://arxiv.org/abs/2605.07698v1)
-S-24. Flexible and Efficient Grammar-Constrained Decoding — Kanghee Park, Timothy Zhou, Loris D'Antoni, preprint. [원문](http://arxiv.org/abs/2502.05111v2)
-S-25. XML Prompting as Grammar-Constrained Interaction: Fixed-Point Semantics, Convergence Guarantees, and Human-AI Protocols — Faruk Alpay, Taylan Alpay, preprint, 2025-09-09. [원문](http://arxiv.org/abs/2509.08182v1)
 S-26. Efficient Guided Generation for Large Language Models — Brandon T. Willard, Rémi Louf, preprint, 2023-08-19. [원문](http://arxiv.org/abs/2307.09702v4)
-S-27. Empirical Study for Structured Output Control in LLMs for Software Engineering — Yewei Song, Prateek Rajput, Tiezhu Sun 외, preprint. [원문](http://arxiv.org/abs/2606.09395v1)
-S-28. Constrained Decoding of Diffusion LLMs with Context-Free Grammars — Niels Mündler, Jasper Dekoninck, Martin Vechev, preprint, 2025-08-13. [원문](http://arxiv.org/abs/2508.10111v1)
-S-29. Grammar-Constrained Decoding Can Jailbreak LLMs into Generating Malicious Code — Yitong Zhang, Shiteng Lu, Jia Li, preprint. [원문](http://arxiv.org/abs/2606.11817v1)
 S-30. Accelerating Constrained Decoding with Token Space Compression — Michael Sullivan, Alexander Koller, preprint (EMNLP 2026 심사 중). [원문](http://arxiv.org/abs/2605.29986v1)
-S-31. Lookahead-then-Verify: Reliable Constrained Decoding for Diffusion LLMs under Context-Free Grammars — Yitong Zhang, Yongmin Li, Yuetong Liu 외, preprint. [원문](http://arxiv.org/abs/2602.00612v3)
 S-32. AI model Jev to make machines decide faster — heise.de 편집부 / Heise Online, 2026-09-16. [원문](https://www.heise.de/en/news/AI-model-Jev-to-make-machines-decide-faster-11457071.html)
 S-33. Jev means structured output is interesting again — Sean Goedecke / 개인 블로그 (seangoedecke.com), 2026-09-16. [원문](https://www.seangoedecke.com/jev-means-structured-output-is-interesting-again/)
 S-34. TypeSafe AI debuts model for machines that plays Doom — Thomas Claburn / The Register, 2026-09-16. [원문](https://www.theregister.com/ai-and-ml/2026/09/16/typesafe-ai-debuts-model-for-machines-that-plays-doom/5296711)
 S-35. Jev is the fastest-adopted model in AI Gateway history — Amelia Charles, Harpreet Arora, Eric Dodds / Vercel, 2026-09-18. [원문](https://vercel.com/blog/ai-gateway-jev-model-launch)
-S-36. Achieving Efficient, Flexible, and Portable Structured Generation with XGrammar — MLC Community (mlc-ai), 2024-11-22. [원문](https://blog.mlc.ai/2024/11/22/achieving-efficient-flexible-portable-structured-generation-with-xgrammar)
-S-37. Introducing System One Models and Jev (Hacker News 토론) — Hacker News 커뮤니티, 날짜 미기재. [원문](https://news.ycombinator.com/item?id=49717558)
 S-38. typesafe-ai/typesafe-sdk-python — github.com, 날짜 미기재. [원문](https://github.com/typesafe-ai/typesafe-sdk-python)
 S-39. typesafe-ai/typesafe-sdk-js — github.com, 날짜 미기재. [원문](https://github.com/typesafe-ai/typesafe-sdk-js)
 S-40. typesafe-ai/system-one-adapter-python — github.com, 날짜 미기재. [원문](https://github.com/typesafe-ai/system-one-adapter-python)
-S-41. dottxt-ai/outlines — github.com, 날짜 미기재. [원문](https://github.com/dottxt-ai/outlines)
 S-42. mlc-ai/xgrammar — github.com, 날짜 미기재. [원문](https://github.com/mlc-ai/xgrammar)
-S-43. guidance-ai/guidance — github.com, 날짜 미기재. [원문](https://github.com/guidance-ai/guidance)
-S-44. Coalescence: making LLM inference 5x faster — Will Kurt / .txt (dottxt-ai), 날짜 미기재. [원문](https://blog.dottxt.ai/coalescence.html)
 S-45. Small Language Models for Agentic Systems: A Survey of Architectures, Capabilities, and Deployment Trade offs — Raghav Sharma, Manan Mehta, preprint, 2025-10-04. [원문](http://arxiv.org/abs/2510.03847v1)
 S-46. A new kind of AI model from a ChatGPT inventor is thrilling developers — Tim Fernholz / TechCrunch, 2026-09-18. [원문](https://techcrunch.com/2026/09/18/a-new-kind-of-ai-model-from-a-chatgpt-inventor-is-thrilling-developers/)
 S-47. TypeSafe AI's Jev now available on AI Gateway — Rohan Taneja, Zachary Chen, Jerilyn Zheng / Vercel (Changelog), 2026-09-16. [원문](https://vercel.com/changelog/typesafe-ai-jev-now-available-on-ai-gateway)
 S-48. Introducing System One Models & Jev — Diogo Almeida / TypeSafe AI, TypeSafe AI Blog (1차 출처), 2026-09-18. [원문](https://typesafe.ai/blog/introducing-system-one-models-and-jev)
 
+본문에서 인용하지 않은 나머지 검증 출처 26건은 `verified_sources.json`과 v1 리포트에 남아 있다.
+
 ---
 
-## 부록 A. 관련 기술의 시간선
-
-| 시점 | 사건 | 출처 |
-|---|---|---|
-| 2019-11 | Mask-Predict, 비자기회귀 병렬 디코딩 제안 | [S-02] |
-| 2022-12 | Hugging Face, 표준 RLHF 3단계 정리 | [S-16] |
-| 2023 | Yang et al., 학계 RLCD(Contrastive Distillation) 제안 | [S-11] |
-| 2023-08 | Outlines 논문, FSM 기반 유도 생성 | [S-26] |
-| 2024-11 | XGrammar 공개와 저자 그룹 벤치마크 | [S-03][S-36] |
-| 2026-09-16 | Jev 공개 보도, Vercel AI Gateway 통합 | [S-32][S-34][S-47] |
-| 2026-09-18 | Vercel 채택률 발표, 5~18배 보고 기사, TypeSafe 공식 블로그 게시 | [S-35][S-46][S-48] |
-
-## 부록 B. 용어
+## 부록. 용어
 
 | 용어 | 설명 |
 |---|---|
-| 자기회귀 생성 | 앞 토큰을 조건으로 다음 토큰을 하나씩 생성하는 방식 |
-| 문법 제약 디코딩(GCD) | 매 생성 스텝에서 문법에 어긋나는 토큰을 가리는 디코딩 |
-| FSM·CFG | 유한 상태 기계·문맥자유문법. 허용 출력 규칙을 표현하는 형식 |
-| forward pass | 입력을 모델에 한 번 통과시켜 출력 점수를 얻는 계산 |
-| 로짓 | 토큰 후보별 정규화 전 점수 |
-| prefill | 출력 앞부분을 미리 채워 나머지만 생성하게 하는 기법 |
-| 보정(calibration) | 모델이 말한 확률과 실제 정답률이 일치하는 정도 |
-| RLHF | 사람 선호로 보상모델을 학습하고 강화학습으로 미세조정하는 방법 |
-| p95 | 측정값의 95%가 그 아래에 있는 값 |
+| LLM | 대규모 언어모델. ChatGPT·Claude·Gemini처럼 글을 생성하는 AI |
+| 토큰 | 모델이 글을 쓰는 최소 조각. 단어나 글자 일부 |
+| 자기회귀 생성 | 앞 조각을 보고 다음 조각을 하나씩 쓰는 방식 |
+| forward pass | 입력을 모델에 한 번 통과시켜 결과를 얻는 계산 |
+| 문법 제약 디코딩(GCD) | 모델이 한 조각 쓸 때마다 형식에 어긋나는 조각을 막는 기법 |
+| JSON | 프로그램끼리 데이터를 주고받는 표준 텍스트 형식 |
+| 보정(calibration) | 모델이 말한 확률과 실제 정답률이 맞아떨어지는 정도 |
+| RLHF | 사람의 선호로 보상 기준을 만들고 강화학습으로 모델을 다듬는 방법 |
+| prefill | 답의 앞부분을 미리 채워 두고 나머지만 생성하게 하는 기법 |
+| 오픈 웨이트 | 학습된 모델 파일(가중치)을 공개해 누구나 내려받아 쓸 수 있는 모델 |
