@@ -347,6 +347,7 @@
 - [20260919-AI-기술리서치-typesafe-ai-jev-system-one-model](20260919-AI-기술리서치-typesafe-ai-jev-system-one-model)
 - [20260919-AI-기술리서치-typesafe-ai-jev-system-one-model](20260919-AI-기술리서치-typesafe-ai-jev-system-one-model)
 - [20260919-AI-기술리서치-typesafe-ai-jev-system-one-model](20260919-AI-기술리서치-typesafe-ai-jev-system-one-model)
+- [20260919-AI-기술리서치-typesafe-ai-jev-system-one-model](20260919-AI-기술리서치-typesafe-ai-jev-system-one-model)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
