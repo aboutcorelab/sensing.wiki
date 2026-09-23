@@ -357,6 +357,7 @@
 - [20260919-AI-기술리서치-typesafe-ai-jev-system-one-model](20260919-AI-기술리서치-typesafe-ai-jev-system-one-model)
 - [20260922-AI-기술리서치-meta-muse-agent-architecture](20260922-AI-기술리서치-meta-muse-agent-architecture)
 - [20260922-AI-기술리서치-meta-muse-agent-architecture](20260922-AI-기술리서치-meta-muse-agent-architecture)
+- [20260923-AI-기술리서치-메타-muse-기술구조-차별점](20260923-AI-기술리서치-메타-muse-기술구조-차별점)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
