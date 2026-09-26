@@ -366,6 +366,7 @@
 - [20260923-AI-기술리서치-메타-muse-기술구조-차별점](20260923-AI-기술리서치-메타-muse-기술구조-차별점)
 - [20260923-AI-기술리서치-메타-muse-기술구조-차별점](20260923-AI-기술리서치-메타-muse-기술구조-차별점)
 - [20260926-AI-기술리서치-meta-muse-spark-agent](20260926-AI-기술리서치-meta-muse-spark-agent)
+- [20260926-AI-기술리서치-meta-muse-spark-agent-r2](20260926-AI-기술리서치-meta-muse-spark-agent-r2)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
