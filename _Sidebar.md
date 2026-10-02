@@ -384,6 +384,7 @@
 - [20260926-AI-기술리서치-meta-muse-spark-agent](20260926-AI-기술리서치-meta-muse-spark-agent)
 - [20260925-AI-기술리서치-muse-v3-pilot](20260925-AI-기술리서치-muse-v3-pilot)
 - [20260926-AI-기술리서치-meta-muse-spark-agent-r2](20260926-AI-기술리서치-meta-muse-spark-agent-r2)
+- [20261002-AI-기술리서치-thursday-agent](20261002-AI-기술리서치-thursday-agent)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
