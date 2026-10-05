@@ -393,6 +393,7 @@
 - [20261002-AI-기술리서치-thursday-agent](20261002-AI-기술리서치-thursday-agent)
 - [20261002-AI-기술리서치-thursday-agent](20261002-AI-기술리서치-thursday-agent)
 - [20261005-AI-기술리서치-claude-code-boris-cherny-talk](20261005-AI-기술리서치-claude-code-boris-cherny-talk)
+- [20261005-AI-기술리서치-claude-code-boris-cherny-talk](20261005-AI-기술리서치-claude-code-boris-cherny-talk)
 <!-- tech-research-end -->
 
 ## 유튜브 다이제스트 리서치
