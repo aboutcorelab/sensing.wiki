@@ -198,3 +198,9 @@ Nous Research는 공식 페이지에서 "모든 데이터가 기기에 남고 �
 12. [Run Private AI Locally 2026 — Ollama vs LM Studio vs Jan (NextPj)](https://nextpj.net/blog/run-private-ai-locally-2026-guide)
 13. [Nous Research Ships Hermes Desktop Across Mac, Windows, Linux (AI Weekly)](https://aiweekly.co/alerts/nous-research-ships-hermes-desktop-across-mac-windows-linux)
 14. [OpenClaw vs Hermes Agent: Why Nous Research's Self-Improving Agent Now Leads OpenRouter's Global Rankings (MarkTechPost)](https://www.marktechpost.com/2026/05/10/openclaw-vs-hermes-agent-why-nous-researchs-self-improving-agent-now-leads-openrouters-global-rankings/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-08](<20260608-AI-심층분석-agentic-ai-software-engineering>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-08](<20260608-AI-심층분석-openai-super-app>) →
+<!-- nav-end -->

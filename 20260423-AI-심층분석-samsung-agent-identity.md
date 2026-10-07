@@ -1,13 +1,8 @@
----
-title: "AI 심층분석 — 삼성전자 AI 에이전트 정체성(Agent Identity)"
-date: 2026-04-23
-type: marketing
-topic: samsung-agent-identity
-audience: 한국 대기업 전략기획·제품기획 임원
-status: draft
----
-
 # AI 심층분석 — 삼성전자 AI 에이전트 정체성(Agent Identity)
+
+*📅 2026-04-23*
+
+---
 
 ## Executive Summary
 
@@ -371,3 +366,9 @@ Samsung의 5축 정체성을 **증폭**하고 **수익화**할 5대 추천 액�
 ---
 
 *본 리포트는 2026-04-23 기준 공개 자료를 바탕으로 작성했다. 이후 발표·루머는 재검증이 필요하다. Samsung의 내부 로드맵·미공개 계획은 본 리포트 범위에 포함되지 않는다.*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-22](<ChatGPT-Images-2-deep-research>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-02](<20260502-AI-심층분석-boris-cherny-claude-code-workflow>) →
+<!-- nav-end -->

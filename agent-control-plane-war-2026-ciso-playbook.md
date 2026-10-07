@@ -1,32 +1,8 @@
----
-title: "The Agent Control Plane War: Why B2B Leaders Must Stop Picking Models in 2026"
-slug: agent-control-plane-war-2026-ciso-playbook
-date: 2026-05-17
-author: aboutcorelab
-category: AI Infrastructure
-tags:
-  - agent control plane
-  - shadow ai
-  - microsoft agent 365
-  - nvidia nemoclaw
-  - anthropic claude cowork
-  - enterprise ai
-  - ciso
-  - ai governance
-description: "Microsoft Agent 365, NVIDIA NemoClaw, and Anthropic Claude Cowork converged on one battlefield in May 2026. The enterprise lock-in is no longer the model. It is the control plane. A 30-day playbook for CEOs, CTOs, and CISOs."
-keywords:
-  - agent control plane
-  - shadow AI security
-  - enterprise AI lock-in
-  - Microsoft Agent 365 GA
-  - NVIDIA NemoClaw security
-  - Anthropic Managed Agents
-  - AI governance 2026
-reading_time: 11
-canonical_url: https://aboutcorelab.blogspot.com/2026/05/agent-control-plane-war-2026-ciso-playbook
----
-
 # The Agent Control Plane War: Why B2B Leaders Must Stop Picking Models in 2026
+
+*📅 2026-05-17 · 🏷️ AI Infrastructure · 🔖 agent control plane, shadow ai, microsoft agent 365, nvidia nemoclaw, anthropic claude cowork, enterprise ai, ciso, ai governance*
+
+---
 
 In May 2026, three of the largest vendors in enterprise AI shipped products on the same battlefield within four weeks. Microsoft moved Agent 365 to general availability. NVIDIA expanded NemoClaw enterprise adoption. Anthropic completed the Claude Cowork plus Managed Agents plus Dreaming stack at its Code with Claude conference. The convergence is not a coincidence. It is the start of a different war.
 
@@ -200,3 +176,9 @@ Run the PoC. Inventory the Shadow AI. Stand up the token-ROI report. Do those th
 - TechCrunch. *NVIDIA's version of OpenClaw could solve its biggest problem: security*. [Read](https://techcrunch.com/2026/03/16/nvidias-version-of-openclaw-could-solve-its-biggest-problem-security/)
 - The New Stack. *Anthropic Managed Agents, Dreaming, Outcomes*. [Read](https://thenewstack.io/anthropic-managed-agents-dreaming-outcomes/)
 - Repello AI. *NemoClaw security analysis*. [Read](https://repello.ai/blog/nvidia-nemoclaw)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-17](<20260517-Blog-Claude-Code-에이전트-OS로의-진화>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-19](<20260519-AI-심층분석-karpathy-vibe-to-agentic-engineering>) →
+<!-- nav-end -->

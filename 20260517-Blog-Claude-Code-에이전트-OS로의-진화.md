@@ -1,24 +1,8 @@
----
-title: "Claude Code, 에이전트 OS로의 진화"
-date: 2026-05-17
-type: blog
-category: AI
-slug: claude-code-as-agent-os
-source_report: marketing_result/20260517_claude-code-as-agent-os/20260517-AI-심층분석-claude-code-as-agent-os.md
-tags:
-  - claude-code
-  - anthropic
-  - agent-os
-  - 운영표면
-  - 거버넌스
-  - vscode
-  - jetbrains
-  - github-actions
-  - 결정권자
-description: "Claude Code가 IDE를 넘어 6개 표면의 운영 표면으로 진화한 의미와 락인·생산성·거버넌스 3축 트레이드오프를 결정권자 관점에서 정리합니다."
----
-
 # Claude Code, 에이전트 OS로의 진화
+
+*📅 2026-05-17 · 🏷️ AI · 🔖 claude-code, anthropic, agent-os, 운영표면, 거버넌스, vscode, jetbrains, github-actions, 결정권자*
+
+---
 
 당신의 조직이 Claude Code를 "VS Code 확장 하나" 정도로 평가하고 있다면, 이미 의사결정의 프레임이 잘못 잡혔습니다. Anthropic이 15개월 만에 만들어낸 것은 단일 IDE 도구가 아니라 **6개 표면을 동시에 갖춘 운영 표면(operational surface)**입니다. 그리고 이 차이가 향후 1~2년 사이 당신 조직의 엔지니어링 생산성 격차를 만듭니다.
 
@@ -164,3 +148,9 @@ Microsoft의 사례가 보여주듯, 도입 후 비용 부담이 커지는 시�
 - [Anthropic Plugins](https://claude.com/plugins)
 - [Anthropic Agent Skills 개요](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
 - [Claude Code Plugins README](https://github.com/anthropics/claude-code/blob/main/plugins/README.md)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-17](<20260517-AI-심층분석-claude-code-as-agent-os>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-17](<agent-control-plane-war-2026-ciso-playbook>) →
+<!-- nav-end -->

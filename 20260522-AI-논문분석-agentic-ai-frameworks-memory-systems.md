@@ -1,13 +1,8 @@
----
-title: "[2026-05-22][AI 논문분석] Agentic AI 에이전트 프레임워크와 메모리 시스템"
-date: 2026-05-22
-type: paper-research
-topic: "Agentic AI Agent Frameworks and Memory Systems"
-papers_analyzed: 8
-tags: [AI, LLM-Agent, Memory-System, Agentic-AI, Framework, paper-research]
----
-
 # Agentic AI 에이전트 프레임워크와 메모리 시스템: 메모리가 연구 토픽에서 프로덕션 인프라로 이동했다
+
+*📅 2026-05-22 · 🔖 AI, LLM-Agent, Memory-System, Agentic-AI, Framework, paper-research*
+
+---
 
 ## 1. Executive Summary
 
@@ -81,7 +76,7 @@ LLM 에이전트는 단일 컨텍스트 윈도만으로는 "무슨 일이 있었
 
 **연구 배경**: 기존 메모리 시스템은 단순 저장·검색만 가능하고 정교한 조직화가 부재했다. 사전 정의된 접근 패턴에 고정돼 다양한 시나리오 적응성이 떨어졌다.
 
-![A-MEM 전통적 메모리와 동적 메모리 연산 비교](data/images/20260522/papers/2502.12110_concept.png)
+![A-MEM 전통적 메모리와 동적 메모리 연산 비교](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260522/2502.12110_concept.png)
 *Figure 1 — 사전 정의된 고정 접근 패턴에 의존하는 전통적 메모리와, 동적 메모리 연산을 허용하는 A-MEM의 차이를 대비한다.*
 
 **핵심 기여**:
@@ -90,7 +85,7 @@ LLM 에이전트는 단일 컨텍스트 윈도만으로는 "무슨 일이 있었
 3. **메모리 진화(memory evolution)**: 신규 메모리 통합 시 기존 메모리의 속성·맥락 표현을 갱신
 4. 6개 파운데이션 모델에서 baseline 대비 개선 실증
 
-![A-MEM 시스템 아키텍처](data/images/20260522/papers/2502.12110_arch.png)
+![A-MEM 시스템 아키텍처](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260522/2502.12110_arch.png)
 *Figure 2 — 신규 상호작용을 속성(키워드·태그·맥락 설명)을 가진 노트로 저장(note construction)하고, 관련 과거 메모리를 검색해 연결을 자동 생성(link generation)하는 3단계 구조.*
 
 **방법론**: 신규 상호작용을 구조화 노트로 변환하고(note construction), 관련 과거 메모리를 검색해 연결 생성 여부를 결정하며(link generation), 신규 정보 도착 시 기존 메모리 속성을 갱신하는 진화 메커니즘을 결합한다.
@@ -338,3 +333,9 @@ LoCoMo가 사실상 공통 벤치마크로 자리잡았다. 다만 측정 지표
 8. Memory for Autonomous LLM Agents: Mechanisms, Evaluation, and Emerging Frontiers — https://arxiv.org/abs/2603.07670
 9. State of AI Agent Memory 2026: Benchmarks, Architectures & Production Gaps — https://mem0.ai/blog/state-of-ai-agent-memory-2026
 10. mem0 GitHub — https://github.com/mem0ai/mem0
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-21](<20260521-AI-논문분석-agentic-ai-frameworks-memory-systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-06-13](<20260613-AI-논문분석-prompting-claude-fable-5>) →
+<!-- nav-end -->

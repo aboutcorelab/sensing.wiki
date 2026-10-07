@@ -300,3 +300,9 @@ Anthropic은 이 전환을 다음과 같이 접근한다:
 10. [36kr - Anthropic's Overnight Shocking Upgrade: Claude Goes 'Permanent Online'](https://eu.36kr.com/en/p/3749600504660739)
 11. [AI매터스 - 대화형 아닌 24시간 스스로 일하는 AI... 앤트로픽, 자율 에이전트 '콘웨이' 비밀 테스트 중](https://aimatters.co.kr/news-report/ai-news/39750/)
 12. [Layer5 - The Claude Code Source Leak: 512,000 Lines](https://layer5.io/blog/engineering/the-claude-code-source-leak-512000-lines-a-missing-npmignore-and-the-fastest-growing-repo-in-github-history/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-06](<20260406-AI-심층분석-안드레-카파시andrej-karpathy-지식관리법>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-08](<20260408-AI-심층분석-agent-framework-harness-engineering-차별화>) →
+<!-- nav-end -->

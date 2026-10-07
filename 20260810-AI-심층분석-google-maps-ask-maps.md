@@ -255,3 +255,9 @@ Ask Maps는 새로운 개념을 여는 사건이 아니라, 먼저 깔린 판 �
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 레이아웃: insight-report-style-guide v0.1 (trend-report-style-guide v3.1 상속). 8섹션 인사이트 카드 구조 + 이모지 0 + 평서체.*
 *원본: 20260810-AI-심층분석-google-maps-ask-maps.md (레이아웃만 재배치, 사실·수치·출처 동결) · 생성: 2026-08-10*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-08-09](<20260809-AI-심층분석-graph-engineering-에이전트-오케스트레이션>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-08-15](<20260815-AI-심층분석-ai-engineering-skills-map>) →
+<!-- nav-end -->

@@ -239,3 +239,9 @@ Discord로 "리서치 해줘 …" 같은 메시지가 오면, 라우터 서브�
 - Claude Code as an Autonomous Agent: Advanced Workflows 2026(SitePoint) — https://www.sitepoint.com/claude-code-as-an-autonomous-agent-advanced-workflows-2026/
 - Claude Code in CI/CD and Headless Automation(Konishi) — https://hidekazu-konishi.com/entry/claude_code_cicd_and_headless_automation.html
 - 실운영 사례: 본 워크스페이스 aboutcorelab 자동화 셋업(launchd·헤드리스·Discord 채널·Threads API·블로그·SNS)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-19](<20260619-AI-기술리서치-openrouter-technical-architecture>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-21](<20260621-AI-기술리서치-ai-agent-security-defense-in-depth>) →
+<!-- nav-end -->

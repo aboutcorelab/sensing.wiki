@@ -248,3 +248,9 @@ GeekNews(hada.io) 글의 원문(Anthropic announcement)을 앵커로, System Car
 - SWE-bench / Terminal-Bench / OSWorld / BrowseComp: 코딩·터미널·컴퓨터사용·에이전트검색 벤치마크 [S-02]
 - GDPval-AA: 경제적 가치 작업의 Elo 기반 평가 [S-02]
 - IRL(Implementation Readiness Level): 도입 성숙도 1~9 라벨
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-28](<20260628-AI-기술리서치-ai-agent-3events-4axes>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-07-04](<20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture>) →
+<!-- nav-end -->

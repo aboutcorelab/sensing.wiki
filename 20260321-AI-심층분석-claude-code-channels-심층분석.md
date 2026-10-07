@@ -580,3 +580,9 @@ Claude Code Channels는 AI 코딩 에이전트의 "가용성" 문제를 해결�
 | 10 | DEV Community - Telegram Setup | Tier 3 | [dev.to](https://dev.to/czmilo/claude-code-telegram-plugin-complete-setup-guide-2026-3j0p) |
 | 11 | MacStories - Hands-On Review | Tier 1 | [macstories.net](https://www.macstories.net/stories/first-look-hands-on-with-claude-codes-new-telegram-and-discord-integrations/) |
 | 12 | Blockchain News - Market Analysis | Tier 3 | [blockchain.news](https://blockchain.news/ainews/claude-code-channels-launch-control-coding-sessions-via-telegram-and-discord-latest-2026-analysis) |
+
+<!-- nav-start -->
+---
+
+← [이전 2026-03-21](<20260321-AI-심층분석-claude-code-channel-vs-openclaw>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-03-23](<20260323-AI-심층분석-openclaw-claw-models-analysis>) →
+<!-- nav-end -->

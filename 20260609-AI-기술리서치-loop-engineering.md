@@ -358,3 +358,9 @@ Tier 0 절대 수 7개·비율 43.75%로 ≥40% 및 ≥5 게이트 충족. Tier 
 - MCP (Model Context Protocol, 에이전트-외부도구 연결 표준).
 - SDD (Spec-Driven Development, executable spec를 source of truth로 두는 개발 방식).
 - LLM judge: 산출물(diff·prompt)을 평가해 통과/veto하는 LLM 검증 계층.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-08](<20260608-AI-기술리서치-microsoft-scout-mxc>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-10](<20260610-AI-기술리서치-claude-fable-5>) →
+<!-- nav-end -->

@@ -359,3 +359,9 @@ S-53. obra/superpowers — MIT, 최종 커밋 2026-09-18. [원문](https://githu
 S-54. wshobson/agents — MIT, 최종 커밋 2026-09-14. [원문](https://github.com/wshobson/agents)
 S-55. mgechev/skills-best-practices — 최종 커밋 2026-07-27. [원문](https://github.com/mgechev/skills-best-practices)
 S-56. humanlayer/12-factor-agents — 최종 커밋 2025-09-21. [원문](https://github.com/humanlayer/12-factor-agents)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-16](<20260916-AI-기술리서치-markitdown-문서변환-토큰절감>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-09-19](<20260919-AI-기술리서치-typesafe-ai-jev-system-one-model>) →
+<!-- nav-end -->

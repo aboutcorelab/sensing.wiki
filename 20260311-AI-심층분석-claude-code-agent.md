@@ -910,3 +910,9 @@ Claude Code의 Agent Framework는 4계층 구조(CLAUDE.md → Skills → Subage
 10. [Understanding Claude Code Full Stack: MCP, Skills, Subagents, and Hooks](https://alexop.dev/posts/understanding-claude-code-full-stack/) (alexop.dev, Tier 3)
 11. [How to Use Claude Code: Skills, Slash Commands, Agents, and Plugins](https://www.producttalk.org/how-to-use-claude-code-features/) (producttalk.org, Tier 3)
 12. [Understanding Claude Code: Skills vs Commands vs Subagents vs Plugins](https://www.youngleaders.tech/p/claude-skills-commands-subagents-plugins) (youngleaders.tech, Tier 3)
+
+<!-- nav-start -->
+---
+
+[심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-03-11](<20260311-AI-심층분석-멀티에이전트-프레임워크-심층분석>) →
+<!-- nav-end -->

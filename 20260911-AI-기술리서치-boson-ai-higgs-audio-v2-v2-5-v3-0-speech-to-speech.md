@@ -651,3 +651,9 @@ TTS 2는 HF 다운로드 규모가 가장 크다(§1 산업 채택 신호) [S-11
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: tech-research-style-guide v1.1 (deep-tech, 특징·설명·차이점 3축). H2 8개 권장 + IRL 1~9 + [S-NN] 인용 마커 강제 + T15 차이점 매트릭스 + T16 시장 분리.*
 *생성: 2026-09-11*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-08-28](<20260828-AI-기술리서치-claude-managed-agents-멀티채널-메신저-연동-아키텍처-vercel-chat>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-09-11](<20260911-AI-기술리서치-okf-agent-memory-persistent-memory>) →
+<!-- nav-end -->

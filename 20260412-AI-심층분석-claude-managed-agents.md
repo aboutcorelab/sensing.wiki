@@ -1,13 +1,8 @@
----
-title: "AI 심층분석 - Claude Managed Agents: 브레인-핸즈 분리가 열어젖힌 관리형 에이전트 인프라의 의미"
-date: 2026-04-12
-category: marketing
-topic: Claude Managed Agents
-tags: [AI, Anthropic, Claude, AgentInfrastructure, ManagedAgents, MCP, EnterpriseAI]
-report_type: marketing
----
-
 # AI 심층분석 — Claude Managed Agents: 브레인-핸즈 분리가 열어젖힌 관리형 에이전트 인프라의 의미
+
+*📅 2026-04-12 · 🏷️ marketing · 🔖 AI, Anthropic, Claude, AgentInfrastructure, ManagedAgents, MCP, EnterpriseAI*
+
+---
 
 ## Executive Summary
 
@@ -245,3 +240,9 @@ Claude Managed Agents는 **LLM 에이전트의 'K8s 모먼트'**에 비견할 �
 - [Anthropic develops managed 24/7 Agent for Claude mobile apps — Testing Catalog](https://www.testingcatalog.com/anthropic-develops-managed-24-7-agent-for-claude-mobile-apps/)
 - [The Agent Framework Landscape: LangChain Deep Agents vs Claude Agent SDK — Medium](https://medium.com/@richardhightower/the-agent-framework-landscape-langchain-deep-agents-vs-claude-agent-sdk-1dfed14bb311)
 - [Claude Managed Agents Just Dropped, And It Kills n8n — Nick Saraev, YouTube](https://youtu.be/Ob5Vu-gD3mo)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-11](<20260411-AI-심층분석-밀라요보비치-mempalace-심층분석>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-13](<20260413-AI-심층분석-claude-code-best-practice-프로젝트-심층-분석>) →
+<!-- nav-end -->

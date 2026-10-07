@@ -408,3 +408,9 @@ Anthropic은 자사 제품 Claude Code에 이 규범을 먼저 적용해 시스�
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: tech-research-style-guide v1.1 (deep-tech, 특징·설명·차이점 3축). H2 8개 + IRL 1~9 + [S-NN] 인용 마커 강제 + T15 차이점 매트릭스 + T16 시장 분리.*
 *생성: 2026-07-04*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-04](<20260704-AI-기술리서치-chatgpt-agent-openai-agentic-architecture>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-07-11](<20260711-AI-기술리서치-gpt-5-6>) →
+<!-- nav-end -->

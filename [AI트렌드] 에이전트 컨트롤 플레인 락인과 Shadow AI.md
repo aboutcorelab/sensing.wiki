@@ -1,14 +1,8 @@
----
-title: "에이전트 컨트롤 플레인 락인과 Shadow AI, 2026년 결정권자가 미룰 수 없는 두 의사결정"
-description: "Microsoft Agent 365 GA, NVIDIA NemoClaw, Anthropic Cowork가 같은 분기 수렴했습니다. 결정권자가 6월 안에 답해야 할 컨트롤 플레인 선택과 Shadow AI 대응을 정리합니다."
-keywords: ["에이전트 컨트롤 플레인", "Shadow AI", "Microsoft Agent 365", "NVIDIA NemoClaw", "Anthropic Cowork", "AI 거버넌스", "CISO"]
-date: 2026-05-17
-author: aboutcorelab
-category: "AI트렌드"
-tags: ["AI센싱", "결정권자 인사이트", "에이전트", "거버넌스"]
----
-
 # 에이전트 컨트롤 플레인 락인과 Shadow AI, 2026년 결정권자가 미룰 수 없는 두 의사결정
+
+*📅 2026-05-17 · 🏷️ AI트렌드 · 🔖 AI센싱, 결정권자 인사이트, 에이전트, 거버넌스*
+
+---
 
 당신은 지금 모델을 고르고 있지 않습니다. **컨트롤 플레인**을 고르고 있습니다.
 
@@ -99,3 +93,8 @@ Claude Cowork, Microsoft Agent 365, NVIDIA NemoClaw 중 자사 워크플로우�
 *[인물] Nuneybits Vector art of the iconic Microsoft Windows logo on a fa8c56b1-15d5-4e25-9044-a2beb94286fe*
 *출처: [Microsoft takes Agent 365 out of preview as shadow AI becomes an enterprise threat](https://venturebeat.com/technology/microsoft-takes-agent-365-out-of-preview-as-shadow-ai-becomes-an-enterprise-threat)*
 
+<!-- nav-start -->
+---
+
+[AI 트렌드 브리핑 아카이브](아카이브-AI트렌드) · [다음 2026-07-11](<20260711-AI-트렌드-브리핑>) →
+<!-- nav-end -->

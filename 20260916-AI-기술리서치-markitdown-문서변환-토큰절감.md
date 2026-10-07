@@ -285,3 +285,9 @@ S-35. pdfminer.six issue #1138 — 추출 문자 순서 역전 보고. [원문](
 ### 부록 — 재현 원자료
 
 `reproduction.json`에 실행 명령, 환경, 문서별 토큰 수, 관측된 변환 아티팩트 5종, 측정하지 않은 항목 4종을 기록했다. `verified_sources.json`의 `coverage_gaps` 9개 항목은 이번 조사에서 답을 찾지 못한 질문 목록이다.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-11](<20260911-AI-기술리서치-okf-agent-memory-persistent-memory>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-09-19](<20260919-AI-기술리서치-agent-skills-vs-multiagent>) →
+<!-- nav-end -->

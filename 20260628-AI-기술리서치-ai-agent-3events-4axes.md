@@ -216,3 +216,9 @@
 - Foundation Models 프레임워크: 앱이 온디바이스+Private Cloud Compute 모델을 쓰게 하는 Apple 개발자 프레임워크 [S-22]
 - App Intents: Siri가 앱 행동을 도구로 호출하게 하는 Apple 행동 계층(SiriKit 대체) [S-24]
 - IRL(Implementation Readiness Level): 도입 성숙도 1~9 라벨
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-24](<20260624-AI-기술리서치-meta-prompting>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-07-01](<20260701-AI-기술리서치-claude-sonnet-5>) →
+<!-- nav-end -->

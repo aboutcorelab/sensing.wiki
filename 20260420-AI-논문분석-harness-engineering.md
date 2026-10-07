@@ -1,13 +1,8 @@
----
-title: "Harness Engineering: LLM Agent 시대의 제3 패러다임 — arXiv 핵심 논문 10편 심층 분석"
-date: 2026-04-20
-author: 어바웃코어랩 AI 논문 분석 팀
-report_type: paper-research
-topic: Harness Engineering / Agent Harness / LLM Agent Scaffolding
-tags: [AI-Agent, Harness-Engineering, LLM-Scaffolding, Context-Engineering, SWE-bench]
----
-
 # Harness Engineering: LLM Agent 시대의 제3 패러다임
+
+*📅 2026-04-20 · 🏷️ paper-research · 🔖 AI-Agent, Harness-Engineering, LLM-Scaffolding, Context-Engineering, SWE-bench*
+
+---
 
 ## arXiv 핵심 논문 10편 심층 분석 리포트
 
@@ -69,7 +64,7 @@ Context Engineering을 체계화한 서베이 논문(Vishnyakova, 2026-03-10)은
 
 ### 4-1. Natural-Language Agent Harnesses (NLAH) — 2603.25723
 
-![Harness 설계 7대 패턴](https://raw.githubusercontent.com/aboutcorelab/sensing-images/main/20260420/papers/2603_25723_fig1_harness_patterns.jpg)
+![Harness 설계 7대 패턴](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260420/2603_25723_fig1_harness_patterns.jpg)
 
 **저자**: Linyue Pan, Lexiao Zou, Shuo Guo, Jingchen Ni, Hai-Tao Zheng  
 **발표일**: 2026-03-26 · **링크**: [arXiv](https://arxiv.org/abs/2603.25723) · [PDF](https://arxiv.org/pdf/2603.25723) · [ar5iv](https://ar5iv.labs.arxiv.org/html/2603.25723)
@@ -81,7 +76,7 @@ Context Engineering을 체계화한 서베이 논문(Vishnyakova, 2026-03-10)은
 - **IHR (Intelligent Harness Runtime)**: 명시적 계약과 경량 어댑터로 공유 실행 환경 제공
 - Harness 설계의 통제된 평가·모듈 ablation·코드→텍스트 마이그레이션 연구 가능
 
-![NLAH 프레임워크 개요](https://raw.githubusercontent.com/aboutcorelab/sensing-images/main/20260420/papers/2603_25723_fig2_framework.png)
+![NLAH 프레임워크 개요](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260420/2603_25723_fig2_framework.png)
 
 **방법론**: IHR은 (a) in-loop LLM, (b) 도구 접근 및 child-agent 지원 백엔드, (c) 런타임 헌장(charter)의 3요소로 구성된다. NLAH 명세는 backend + runtime skill + harness skill(task-family logic)의 3계층으로 매핑되어 실행된다.
 
@@ -122,7 +117,7 @@ Context Engineering을 체계화한 서베이 논문(Vishnyakova, 2026-03-10)은
 
 ### 4-3. OPENDEV — Terminal-Native Coding Agent 통합 아키텍처 (2603.05344)
 
-![OPENDEV 시스템 개요](https://raw.githubusercontent.com/aboutcorelab/sensing-images/main/20260420/papers/2603_05344_fig1_opendev_overview.png)
+![OPENDEV 시스템 개요](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260420/2603_05344_fig1_opendev_overview.png)
 
 **저자**: Nghi D. Q. Bui · **발표일**: 2026-03-05 (v3: 2026-03-13)  
 **링크**: [arXiv](https://arxiv.org/abs/2603.05344) · [PDF](https://arxiv.org/pdf/2603.05344) · [ar5iv](https://ar5iv.labs.arxiv.org/html/2603.05344)
@@ -137,15 +132,15 @@ Context Engineering을 체계화한 서베이 논문(Vishnyakova, 2026-03-10)은
 - 자동 메모리 시스템으로 세션 간 프로젝트 지식 누적
 - Event-driven system reminders로 instruction drift 방지
 
-![OPENDEV 4계층 아키텍처](https://raw.githubusercontent.com/aboutcorelab/sensing-images/main/20260420/papers/2603_05344_fig2_layers.png)
+![OPENDEV 4계층 아키텍처](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260420/2603_05344_fig2_layers.png)
 
 **방법론**: 4계층 아키텍처(Entry & UI · Agent · Tool & Context · Persistence). Agent 계층은 ReAct 루프 중심에 7개 서브시스템(프롬프트 구성, 도구 레지스트리, 안전 집행, 컨텍스트 엔지니어링, 메모리 서비스, 서브 agent 오케스트레이션)이 지원한다.
 
-![Agent Harness 내부 구조](https://raw.githubusercontent.com/aboutcorelab/sensing-images/main/20260420/papers/2603_05344_fig3_harness_arch.png)
+![Agent Harness 내부 구조](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260420/2603_05344_fig3_harness_arch.png)
 
 **실험 결과**: Terminal-Bench·LongCLI-Bench 등 벤치마크 언급. Work-in-progress로 정량 수치는 지속 갱신 중이다.
 
-![Dual-Mode Plan/Execute 분리](https://raw.githubusercontent.com/aboutcorelab/sensing-images/main/20260420/papers/2603_05344_fig4_dual_mode.png)
+![Dual-Mode Plan/Execute 분리](https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20260420/2603_05344_fig4_dual_mode.png)
 
 **장점**: 실제 production 배포 경험 기반의 실무 lessons learned. Scaffolding·harness·context engineering을 통합적으로 다룬 드문 문헌. dual-agent 설계는 Anthropic Initializer-Coding 패턴과 원칙적으로 동일해 **업계 공통 패턴 부상**을 실증한다.
 
@@ -487,3 +482,9 @@ A. llvm-autofix는 범용 대비 **22%p 우위**를 확보했다. 경험칙: 도
 ---
 
 *본 리포트는 arXiv에 공개된 논문 원문 및 공식 엔지니어링 블로그를 1차 소스로 활용하여 어바웃코어랩 AI 논문 분석 팀이 작성했다. 분석 시점(2026-04-20) 이후 추가 갱신이 있을 수 있다.*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-16](<20260416-AI-논문분석-structured-graph-harness>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-13](<20260513-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems>) →
+<!-- nav-end -->

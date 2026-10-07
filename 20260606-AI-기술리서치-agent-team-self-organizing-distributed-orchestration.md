@@ -359,3 +359,9 @@ Round k:  수렴(consensus) 또는 분열(fragment/polarize)
 - **contract-net**: 공고-입찰-낙찰로 태스크를 분산 할당하는 협상 프로토콜.
 - **handoff**: 한 에이전트가 다른 에이전트에 제어권을 직접 넘기는 동작.
 - **IRL (Implementation Readiness Level)**: 구현 성숙도 1~9 척도.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-05](<20260605-AI-기술리서치-multi-agent-orchestration>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-08](<20260608-AI-기술리서치-claude-managed-agents>) →
+<!-- nav-end -->

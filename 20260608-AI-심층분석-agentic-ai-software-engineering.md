@@ -306,3 +306,9 @@ McKinsey는 고성과 조직이 인시던트를 human-in-the-loop·중앙 감독
 18. [The Next Two Years of Software Engineering — Addy Osmani](https://addyosmani.com/blog/next-two-years/)
 19. [How agentic AI will reshape engineering workflows in 2026 — CIO](https://www.cio.com/article/4134741/how-agentic-ai-will-reshape-engineering-workflows-in-2026.html)
 20. [Agentic coding at enterprise scale demands spec-driven development — VentureBeat](https://venturebeat.com/orchestration/agentic-coding-at-enterprise-scale-demands-spec-driven-development)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-03](<20260603-AI-심층분석-hermes-desktop>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-08](<20260608-AI-심층분석-hermes-agent-desktop-local-privacy>) →
+<!-- nav-end -->

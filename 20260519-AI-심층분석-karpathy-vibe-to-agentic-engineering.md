@@ -1,16 +1,8 @@
----
-title: "[2026-05-19][AI 심층분석] Karpathy의 'Vibe Coding에서 Agentic Engineering으로' — B2B 결정권자가 읽어야 할 SW 개발 거버넌스 전환점"
-date: 2026-05-19
-type: marketing
-base_source: "https://youtu.be/96jN2OCOfLs"
-base_source_title: "Andrej Karpathy: From Vibe Coding to Agentic Engineering — Sequoia AI Ascent 2026"
-interviewer: "Stephanie Zhan (Sequoia Capital)"
-topic_slug: karpathy-vibe-to-agentic-engineering
-read_minutes: 14
-tags: [karpathy, software-3-0, agentic-engineering, vibe-coding, ciso, sw-거버넌스, 채용재설계]
----
-
 # Karpathy의 'Vibe Coding에서 Agentic Engineering으로' — B2B 결정권자가 읽어야 할 SW 개발 거버넌스 전환점
+
+*📅 2026-05-19 · 🔖 karpathy, software-3-0, agentic-engineering, vibe-coding, ciso, sw-거버넌스, 채용재설계*
+
+---
 
 ## Executive Summary
 
@@ -386,3 +378,9 @@ Karpathy의 30분 인터뷰는 "AI가 개발자를 대체한다"는 흔한 헤�
 **LLM Wiki 패턴**
 - [MindStudio — Karpathy LLM Wiki](https://www.mindstudio.ai/blog/andrej-karpathy-llm-wiki-knowledge-base-claude-code)
 - [Kunal Ganglani — LLM Wiki 2026 Guide](https://www.kunalganglani.com/blog/llm-wiki-karpathy-local-knowledge-base)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-17](<agent-control-plane-war-2026-ciso-playbook>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-20](<20260520-AI-심층분석-makinarocks-industrial-ai-korea>) →
+<!-- nav-end -->

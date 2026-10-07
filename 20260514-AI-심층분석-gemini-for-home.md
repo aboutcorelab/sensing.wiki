@@ -1,21 +1,8 @@
----
-title: "[2026-05-14][AI 심층분석] Gemini for Home — 스마트홈 어시스턴트 시장의 게임체인저"
-date: 2026-05-14
-type: marketing
-topic: "Gemini for Home"
-slug: gemini-for-home
-tone: tech
-audience: "마케팅·전략·프로덕트 리더"
-tags:
-  - gemini-for-home
-  - google-home
-  - smart-home
-  - voice-assistant
-  - ai-marketing
-  - competitive-analysis
----
-
 # [2026-05-14][AI 심층분석] Gemini for Home — 스마트홈 어시스턴트 시장의 게임체인저
+
+*📅 2026-05-14 · 🔖 gemini-for-home, google-home, smart-home, voice-assistant, ai-marketing, competitive-analysis*
+
+---
 
 ## Executive Summary
 
@@ -341,3 +328,9 @@ Gemini for Home은 **스마트홈 어시스턴트 시장의 LLM 전환을 가속
 
 *리포트 작성: AI Marketing Part Leader · 어바웃코어랩 AI 마케팅 준비 팀*
 *발행일: 2026-05-14*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-09](<20260509-AI-심층분석-hermes-agent-seoul-meet>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-14](<20260514-AI-심층분석-google-android-show-2026-gemini-home>) →
+<!-- nav-end -->

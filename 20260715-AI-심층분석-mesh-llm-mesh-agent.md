@@ -313,3 +313,9 @@ Bar는 상대 배수, 데이터: Parallax arXiv 2509.26182 (2025~2026)
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: trend-style-guide v3.1.0 (deep-research). 4개 H2 구조 + 이모지 0 + R1~R14 강제. field_methodology 서브프로파일.*
 *생성: 2026-07-15*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-13](<20260713-AI-심층분석-orca-ade-agent-development-environment>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-07-17](<20260717-AI-심층분석-claude-cowork-모바일웹-확장>) →
+<!-- nav-end -->

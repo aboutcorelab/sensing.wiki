@@ -1,25 +1,8 @@
----
-title: "[2026-05-16][AI 심층분석] oh-my-claudecode 심층 분석, 설치법 및 활용법"
-date: 2026-05-16
-type: marketing
-topic: "oh-my-claudecode 심층 분석, 설치법 및 활용법"
-report_template: marketing
-slug: oh-my-claudecode-심층-분석-설치법-및-활용법
-tags:
-  - AI심층분석
-  - ClaudeCode
-  - oh-my-claudecode
-  - 멀티에이전트
-  - 개발자도구
-  - Anthropic
-source_count: 16
-credibility_score:
-  tier_0: 6
-  tier_1: 2
-  tier_3: 8
----
-
 # [2026-05-16][AI 심층분석] oh-my-claudecode — Claude Code를 '팀'으로 쓰는 멀티 에이전트 오케스트레이션 레이어
+
+*📅 2026-05-16 · 🔖 AI심층분석, ClaudeCode, oh-my-claudecode, 멀티에이전트, 개발자도구, Anthropic*
+
+---
 
 ## Executive Summary
 
@@ -214,3 +197,9 @@ A. 플러그인 자체가 사용자 권한으로 임의 코드를 실행할 수 
 - 데이터 소스: 16건 (Tier 0 공식 6건, Tier 1 주요 미디어 2건, Tier 3 전문 미디어 8건)
 - 공신력: Tier 0~2 소스 50.0%, Tier 0 공식 6건 확보
 - 팩트체크 상태: pending → ai-fact-check-leader (clean 모드)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-16](<20260516-AI-심층분석-codex-in-claude-code>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-17](<20260517-AI-심층분석-claude-code-as-agent-os>) →
+<!-- nav-end -->

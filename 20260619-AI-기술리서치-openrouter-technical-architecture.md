@@ -231,3 +231,9 @@ Auto Router의 모델 선택 엔진은 NotDiamond다 [S-03]. NotDiamond는 "각 
 - ZDR(Zero Data Retention): 데이터를 보존하지 않는 엔드포인트로만 라우팅하는 설정 [S-02].
 - sticky routing: 캐시 적중을 위해 후속 요청을 같은 제공자로 고정하는 전략 [S-05].
 - IRL(Implementation Readiness Level): 구현 성숙도 1~9 척도. 9는 대규모 운영 검증.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-10](<20260610-AI-기술리서치-claude-fable-5>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-20](<20260620-AI-기술리서치-claude-code-multichannel-automation>) →
+<!-- nav-end -->

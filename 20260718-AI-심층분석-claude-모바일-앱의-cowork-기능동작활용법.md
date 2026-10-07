@@ -355,3 +355,9 @@ Cowork의 정의 자체가 "Claude Code의 에이전트 능력을 코딩 외 지
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: trend-style-guide v3.1.0 (deep-research, how_to 5-H2 변형). 이모지 0 + R1~R14 적용.*
 *생성: 2026-07-18*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-17](<20260717-AI-심층분석-claude-cowork-모바일웹-확장>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-07-20](<20260720-AI-심층분석-ai-agent-utility-apps>) →
+<!-- nav-end -->

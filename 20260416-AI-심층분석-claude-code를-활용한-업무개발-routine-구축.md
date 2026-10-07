@@ -331,3 +331,9 @@ McKinsey 연구가 증명하듯, AI 도구의 전사적 도입과 개발 프로�
 11. [Harness engineering: Structured workflows for AI-assisted development](https://developers.redhat.com/articles/2026/04/07/harness-engineering-structured-workflows-ai-assisted-development) - Red Hat Developer
 12. [A case study for using Claude Code to tackle tech debt](https://www.faros.ai/blog/claude-code-for-tech-debt) - Faros AI
 13. [Claude in the enterprise: case studies](https://www.datastudios.org/post/claude-in-the-enterprise-case-studies-of-ai-deployments-and-real-world-results-1) - datastudios.org
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-14](<20260414-AI-심층분석-hermes-agent-심층분석>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-18](<20260418-AI-심층분석-claude-code-imessage-플러그인-셀프챗-중복-메시지-이슈와-해결-방법>) →
+<!-- nav-end -->

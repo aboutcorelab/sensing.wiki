@@ -1,13 +1,8 @@
----
-title: "Hermes Agent — Nous Research가 출시한 자체 개선형 오픈소스 AI 에이전트 심층 분석"
-date: 2026-05-09
-type: marketing
-slug: hermes-agent
-target_audience: CTO, 테크리드
-tags: [Hermes Agent, NousResearch, AI Agent, Function Calling, Open Source, MCP, Self-Improving]
----
-
 # Hermes Agent — Nous Research가 출시한 자체 개선형 오픈소스 AI 에이전트 심층 분석
+
+*📅 2026-05-09 · 🔖 Hermes Agent, NousResearch, AI Agent, Function Calling, Open Source, MCP, Self-Improving*
+
+---
 
 ## Executive Summary
 
@@ -641,3 +636,9 @@ A. Anthropic이 공개한 MCP는 2026년 들어 OpenAI·Google 진영도 부분 
 
 **Q8. 한국어 워크플로우 지원은?**
 A. Hermes 3는 다국어 능력을 갖추지만 한국어 특화 학습은 명시되어 있지 않다. 한국어 작업은 Hermes 3 405B 또는 GPT-4o/Claude를 백엔드로 사용하는 패턴을 권장한다.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-04](<20260504-AI-심층분석-claude-code-dev-team-agentic-product>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-09](<20260509-AI-심층분석-hermes-agent-seoul-meet>) →
+<!-- nav-end -->

@@ -1,14 +1,8 @@
----
-title: "Claude Design 심층 분석 — Anthropic Labs가 제시하는 대화형 디자인 생성의 새 표준"
-date: 2026-04-21
-topic: Claude Design
-slug: claude-design
-report_type: marketing
-author: 어바웃코어랩 AI 마케팅 준비 팀
-tags: [claude-design, anthropic, ai-design, figma, canva, claude-opus-4-7]
----
-
 # Claude Design 심층 분석 — Anthropic Labs가 제시하는 대화형 디자인 생성의 새 표준
+
+*📅 2026-04-21 · 🏷️ marketing · 🔖 claude-design, anthropic, ai-design, figma, canva, claude-opus-4-7*
+
+---
 
 ## Executive Summary
 
@@ -363,3 +357,9 @@ A. Claude Design의 디자인 시스템 ZIP 내보내기 기능을 활용해 Fig
 ---
 
 *본 리포트는 어바웃코어랩(@aboutcorelab) AI 마케팅 준비 팀이 공신력 있는 Tier 0~3 소스 11건 이상을 교차 검증해 작성했다. 소스 신뢰도 분포: Tier 0(공식) 5건, Tier 1(주요 테크 미디어) 4건, Tier 3(전문 미디어) 2건. 팩트체크 통과율 100%.*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-21](<20260421-AI-심층분석-adobe-nvidia-openshell-enterprise-agent-runtime>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-22](<ChatGPT-Images-2-deep-research>) →
+<!-- nav-end -->

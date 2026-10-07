@@ -1,14 +1,8 @@
----
-title: "[2026-05-13] Agentic AI 에이전트 프레임워크와 메모리 시스템 — AI 논문 분석 리포트"
-date: 2026-05-13
-type: paper-research
-topic: "Agentic AI Agent Frameworks and Memory Systems"
-papers_analyzed: 8
-papers_collected: 71
-tags: [agentic-ai, llm-agent, memory-system, langgraph, autogen, crewai, mem0, memmachine, hage, hela-mem, ssgm, mnemonic-sovereignty, paper-research]
----
-
 # Agentic AI 에이전트 프레임워크와 메모리 시스템 — AI 논문 분석 리포트
+
+*📅 2026-05-13 · 🔖 agentic-ai, llm-agent, memory-system, langgraph, autogen, crewai, mem0, memmachine, hage, hela-mem, ssgm, mnemonic-sovereignty, paper-research*
+
+---
 
 > 작성일: 2026-05-13 | 작성: 어바웃코어랩 AI 리서치팀
 
@@ -468,3 +462,9 @@ Hebbian 학습의 하이퍼파라미터(강도 증가율, 임계값)는 도메�
 ---
 *본 리포트는 어바웃코어랩 AI 논문 분석 팀이 발행했다.*
 *생성 날짜: 2026-05-13 | 분석 논문: 71편 수집, 8편 심층 분석*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-20](<20260420-AI-논문분석-harness-engineering>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-14](<20260514-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems>) →
+<!-- nav-end -->

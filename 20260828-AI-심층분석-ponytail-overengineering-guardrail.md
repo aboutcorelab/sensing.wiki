@@ -396,3 +396,9 @@ Tier 0~2 합계 8건(50%), Tier 0 4건(25%)으로 품질 게이트를 통과했�
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: insight-report-style-guide v0.1(8섹션 레이아웃) + trend-report-style-guide v3.1(R1~R14 규칙 상속). 이모지 0 · 평서체 · 모든 수치 출처 링크.*
 *생성: 2026-08-28*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-08-15](<20260815-AI-심층분석-ai-engineering-skills-map>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-08-31](<20260831-AI-심층분석-perplexity-portable-computer-로컬퍼스트-ai-에이전트>) →
+<!-- nav-end -->

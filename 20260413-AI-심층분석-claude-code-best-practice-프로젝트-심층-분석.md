@@ -1,12 +1,8 @@
----
-title: "AI 심층분석 — Claude Code Best Practice 프로젝트 심층 분석"
-date: 2026-04-13
-type: marketing
-topic: claude-code-best-practice 프로젝트 심층 분석
-tags: [AI, ClaudeCode, AgenticCoding, Anthropic, DevTools, Enterprise]
----
-
 # Claude Code Best Practice 프로젝트 심층 분석
+
+*📅 2026-04-13 · 🔖 AI, ClaudeCode, AgenticCoding, Anthropic, DevTools, Enterprise*
+
+---
 
 ## Executive Summary
 
@@ -165,3 +161,9 @@ Claude Code best practice는 '도구 사용법'이 아니라 '조직 워크플�
 - [alexop.dev — Understanding Claude Code Full Stack](https://alexop.dev/posts/understanding-claude-code-full-stack/)
 - [alexop.dev — Forcing Claude Code to TDD](https://alexop.dev/posts/custom-tdd-workflow-claude-code-vue/)
 - [eesel AI — 7 Claude Code best practices for 2026](https://www.eesel.ai/blog/claude-code-best-practices)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-12](<20260412-AI-심층분석-claude-managed-agents>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-14](<20260414-AI-심층분석-hermes-agent-심층분석>) →
+<!-- nav-end -->

@@ -374,3 +374,9 @@ Andrew Ng는 공개 발표에서 제품 철학을 이렇게 요약했다.
 - **lethal trifecta**: private data 접근 + untrusted content 노출 + external 통신 능력이 동시에 성립할 때 인젝션 악용이 보장된다는 Simon Willison의 개념.
 - **STT (Speech-to-Text)**: 음성을 텍스트로 변환. OpenWorker는 Rust 사이드카로 구현.
 - **PKCE (Proof Key for Code Exchange)**: OAuth Authorization Code 흐름의 공개 클라이언트 보안 확장.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-25](<20260725-리서치-voice-ramble-llm-workflow>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-08-09](<20260809-AI-기술리서치-graph-engineering-에이전트-오케스트레이션>) →
+<!-- nav-end -->

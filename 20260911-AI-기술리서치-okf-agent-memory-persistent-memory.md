@@ -429,3 +429,9 @@ memory_poc:
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: tech-research-style-guide v1.1 (deep-tech, 특징·설명·차이점 3축). H2 8개 권장 + IRL 1~9 + [S-NN] 인용 마커 강제 + T15 차이점 매트릭스 + T16 시장 분리.*
 *생성: 2026-09-11*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-11](<20260911-AI-기술리서치-boson-ai-higgs-audio-v2-v2-5-v3-0-speech-to-speech>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-09-16](<20260916-AI-기술리서치-markitdown-문서변환-토큰절감>) →
+<!-- nav-end -->

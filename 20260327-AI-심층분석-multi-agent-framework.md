@@ -386,3 +386,9 @@ AWS는 이미 [Amazon Bedrock Agents에서 LangGraph와 CrewAI를 모두 통합]
 | 16 | arXiv | [MAS-ZERO: Zero Supervision MAS Design](https://arxiv.org/abs/2505.14996) | 2 |
 | 17 | arXiv | [LLM-based MAS Survey](https://arxiv.org/abs/2412.17481) | 2 |
 | 18 | Towards Data Science | [17x Error Trap of Bag of Agents](https://towardsdatascience.com/why-your-multi-agent-system-is-failing-escaping-the-17x-error-trap-of-the-bag-of-agents/) | 3 |
+
+<!-- nav-start -->
+---
+
+← [이전 2026-03-27](<20260327-AI-심층분석-ai-agent-작성-방법-가이드-원칙>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-03-31](<20260331-AI-심층분석-deepagent>) →
+<!-- nav-end -->

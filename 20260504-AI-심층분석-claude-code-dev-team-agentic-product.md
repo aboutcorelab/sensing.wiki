@@ -1,12 +1,8 @@
----
-title: "Claude Code 개발팀 운영 방식 및 Agentic 시대의 제품 개발 — Anthropic은 어떻게 6개월 사이클을 1일로 압축했는가"
-date: 2026-05-04
-type: marketing
-slug: claude-code-dev-team-agentic-product
-tags: [Anthropic, ClaudeCode, AgenticProductDevelopment, BorisCherny, CatWu, ProductManagement]
----
-
 # Claude Code 개발팀 운영 방식 및 Agentic 시대의 제품 개발 — Anthropic은 어떻게 6개월 사이클을 1일로 압축했는가
+
+*📅 2026-05-04 · 🔖 Anthropic, ClaudeCode, AgenticProductDevelopment, BorisCherny, CatWu, ProductManagement*
+
+---
 
 ## Executive Summary
 
@@ -547,3 +543,9 @@ Anthropic 모델의 강점은 명확하다(67% PR 증가, 16%→54% 리뷰 품�
 14. [Head of Claude Code: What happens after coding is solved | Boris Cherny](https://www.lennysnewsletter.com/p/head-of-claude-code-what-happens) — Lenny Rachitsky 팟캐스트 (2026-02)
 15. [How Anthropic's product team moves faster than anyone else | Cat Wu](https://www.lennysnewsletter.com/p/how-anthropics-product-team-moves) — Lenny Rachitsky 팟캐스트 (2026-04-23)
 16. [Lenny Rachitsky on X — Cat Wu 인터뷰 핵심 요약](https://x.com/lennysan/status/2047669259380383955)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-02](<20260502-AI-심층분석-boris-cherny-claude-code-workflow>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-09](<20260509-AI-심층분석-hermes-agent>) →
+<!-- nav-end -->

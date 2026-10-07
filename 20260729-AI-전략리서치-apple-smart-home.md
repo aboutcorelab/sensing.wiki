@@ -244,3 +244,9 @@ Alexa+는 연 약 $140, Google Home Premium은 월 $10 또는 연 $100으로 이
 19. [Smart Home Market Size, Trends & Forecast to 2040 — Roots Analysis (2026)](https://www.rootsanalysis.com/smart-home-market)
 20. [Inside the New Siri AI and the Privacy Paradox of Apple Intelligence — Scientific American (2026-06)](https://www.scientificamerican.com/article/inside-the-new-siri-ai-and-the-privacy-paradox-of-apple-intelligence/)
 21. [Apple's AI home plans could change Siri in 2026 — Automated Home (2026)](https://automatedhome.com/apples-ai-home-plans-could-change-siri-in-2026-and-impact-every-smart-device/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-27](<20260727-AI-마케팅-openworker>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-08-05](<20260805-AI-심층분석-paseo-코딩-에이전트-오케스트레이터>) →
+<!-- nav-end -->

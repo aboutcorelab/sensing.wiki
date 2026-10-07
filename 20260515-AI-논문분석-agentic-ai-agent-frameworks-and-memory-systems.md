@@ -1,22 +1,8 @@
----
-title: "[2026-05-15][AI-논문분석] Agentic AI Agent Frameworks and Memory Systems"
-date: 2026-05-15
-type: paper-research
-topic: "Agentic AI Agent Frameworks and Memory Systems"
-papers_analyzed: 9
-total_papers_collected: 44
-research_period: "2025-01-15 ~ 2026-05-13"
-tags:
-  - agentic-ai
-  - llm-agent
-  - agent-memory
-  - agent-framework
-  - multi-agent
-  - orchestration
-  - paper-research
----
-
 # Agentic AI 에이전트 프레임워크와 메모리 시스템 — AI 논문 분석 리포트
+
+*📅 2026-05-15 · 🔖 agentic-ai, llm-agent, agent-memory, agent-framework, multi-agent, orchestration, paper-research*
+
+---
 
 > 작성일: 2026-05-15 | 작성: 어바웃코어랩 AI 리서치팀
 
@@ -530,3 +516,9 @@ Mem0는 LLM-as-a-Judge 지표에서 OpenAI 대비 26% 상대 향상을 달성했
 
 *본 리포트는 어바웃코어랩 AI 논문 분석 팀이 발행했다.*
 *분석 대상: arXiv 수집 44편 중 핵심 9편 | 생성 날짜: 2026-05-15*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-14](<20260514-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-16](<20260516-AI-논문분석-agentic-ai-frameworks-memory-systems>) →
+<!-- nav-end -->

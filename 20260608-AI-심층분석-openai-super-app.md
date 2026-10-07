@@ -242,3 +242,9 @@ PM·전략 리더는 "OpenAI 슈퍼앱이 출시되면 우리 제품은 보완�
 - [TipRanks — OpenAI to Turn ChatGPT Into Revenue-Driving Super App](https://www.tipranks.com/news/private-companies/openai-to-turn-chatgpt-into-revenue-driving-super-app-as-ipo-prep-accelerates)
 - [CNBC — OpenAI to confidentially file for IPO](https://www.cnbc.com/2026/05/20/openai-ipo-filing.html)
 - [Fortune — Anthropic confidentially files IPO at $965B valuation](https://fortune.com/2026/06/01/anthropic-confidentially-files-ipo-965-billion-valuation/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-08](<20260608-AI-심층분석-hermes-agent-desktop-local-privacy>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-09](<20260609-AI-심층분석-wwdc-2026>) →
+<!-- nav-end -->

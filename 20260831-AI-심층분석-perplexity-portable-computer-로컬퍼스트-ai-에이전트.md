@@ -486,3 +486,9 @@ Perplexity가 제시한 모든 벤치마크는 자체 평가이고 제3자 재�
 - [한국전력공사 전기요금표](https://cyber.kepco.co.kr/ckepco/front/jsp/CY/E/E/CYEEHP00101.jsp)
 - [ZDNet Korea — 금융권 망분리 규제 완화](https://zdnet.co.kr/view/?no=20260420161504) — 2026-04-20
 - [Council of the EU — Digital Omnibus on AI](https://www.consilium.europa.eu/en/press/press-releases/2026/05/07/artificial-intelligence-council-and-parliament-agree-to-simplify-and-streamline-rules/) — 2026-05-07
+
+<!-- nav-start -->
+---
+
+← [이전 2026-08-28](<20260828-AI-심층분석-ponytail-overengineering-guardrail>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-09-02](<20260902-AI-심층분석-aside-ai-브라우저>) →
+<!-- nav-end -->

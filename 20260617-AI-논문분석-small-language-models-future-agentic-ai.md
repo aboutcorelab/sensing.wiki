@@ -158,3 +158,9 @@ Figure 1은 두 가지 에이전시 방식을 대비한다. 왼쪽은 언어모�
 - Small Language Models are the Future of Agentic AI (arXiv 2506.02153, NVIDIA Research) — https://arxiv.org/abs/2506.02153
 - ar5iv HTML 전문 — https://ar5iv.labs.arxiv.org/html/2506.02153
 - NVIDIA Research 공식 correspondence 페이지 — https://research.nvidia.com/labs/lpr/slm-agents/correspondence.html
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-13](<20260613-AI-논문분석-prompting-claude-fable-5>) · [논문 분석 아카이브](아카이브-논문분석)
+<!-- nav-end -->

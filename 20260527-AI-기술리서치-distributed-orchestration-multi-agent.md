@@ -446,3 +446,9 @@ Terrarium (blackboard 패턴 재방문) 논문은 safety·privacy·security 시�
 - **Supervisor pattern**: 단일 supervisor agent가 specialist subgraph를 라우팅하는 LangGraph 변형.
 - **Swarm pattern**: 명시적 supervisor 없이 agent 간 peer-to-peer handoff를 사용하는 패턴.
 - **Tracing**: agent 호출 chain을 end-to-end로 기록하는 observability 메커니즘.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-27](<20260527-AI-기술리서치-automation-recommendation>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-02](<20260602-AI-기술리서치-mit-memo-knowledge-acquisition>) →
+<!-- nav-end -->

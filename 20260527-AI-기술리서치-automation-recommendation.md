@@ -362,3 +362,9 @@ NES(Next Edit Suggestion)는 IDE에서 **사용자 지시 없이** historical ed
 
 *본 리포트는 AI 리서치팀이 발행했다.*
 *생성 날짜: 2026-05-27*
+
+<!-- nav-start -->
+---
+
+[기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-05-27](<20260527-AI-기술리서치-distributed-orchestration-multi-agent>) →
+<!-- nav-end -->

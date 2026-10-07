@@ -255,3 +255,9 @@ deep-research 방식(여러 갈래 웹 검색 → 1차 자료 교차검증 → �
 - APO(Automatic Prompt Optimization): 모델 파라미터 접근 없이 프롬프트 공간을 탐색하는 최적화 [S-08]
 - LLM-as-judge: 다른 LLM 출력을 루브릭으로 채점하는 평가 방식 [S-09]
 - IRL(Implementation Readiness Level): 도입 성숙도 1~9 라벨
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-23](<20260623-AI-기술리서치-claude-code-advanced-features>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-28](<20260628-AI-기술리서치-ai-agent-3events-4axes>) →
+<!-- nav-end -->

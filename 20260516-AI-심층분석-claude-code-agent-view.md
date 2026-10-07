@@ -1,17 +1,8 @@
----
-title: "[2026-05-16][AI 심층분석] Claude Code Agent View, 코딩 에이전트 관제탑의 등장"
-date: 2026-05-16
-type: marketing
-topic: claude code agent view
-tags:
-  - claude-code
-  - agent-view
-  - multi-agent
-  - anthropic
-  - developer-productivity
----
-
 # Claude Code Agent View, 코딩 에이전트 관제탑의 등장
+
+*📅 2026-05-16 · 🔖 claude-code, agent-view, multi-agent, anthropic, developer-productivity*
+
+---
 
 ## Executive Summary
 
@@ -178,3 +169,9 @@ Claude Code Agent View는 단일 기능이 아니라 멀티 에이전트 코딩 
 - [claudefa.st, Claude Code Agent View: Manage Every Session in One List](https://claudefa.st/blog/guide/agents/agent-view)
 - [Pasquale Pillitteri, Claude Code Agent View: the CLI Dashboard That Unifies All Sessions](https://pasqualepillitteri.it/en/news/2384/claude-code-agent-view-cli-dashboard-sessions-2026)
 - [explainx.ai, Claude Code 2.1: Anthropic Unveils Agent View and Autonomous /goal Command](https://explainx.ai/blog/anthropic-claude-code-agent-view-goal-command)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-14](<20260514-AI-심층분석-google-android-show-2026-gemini-home>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-16](<20260516-AI-심층분석-codex-in-claude-code>) →
+<!-- nav-end -->

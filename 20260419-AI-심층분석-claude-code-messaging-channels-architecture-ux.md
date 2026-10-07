@@ -1,14 +1,9 @@
----
-title: Claude Code를 Telegram, Discord, iMessage 채널로 사용하는 방식 — 기술적 아키텍처·컨셉·UX 비교 심층 분석
-date: 2026-04-19
-type: marketing-deep-analysis
-topic_slug: claude-code-messaging-channels-architecture-ux
-author: 어바웃코어랩 AI 마케팅 준비팀
-sources_total: 13
-credible_source_ratio: 84.6%
+# Claude Code를 Telegram, Discord, iMessage 채널로 사용하는 방식
+
+*📅 2026-04-19*
+
 ---
 
-# Claude Code를 Telegram, Discord, iMessage 채널로 사용하는 방식
 ## 기술적 아키텍처·컨셉·UX 비교 심층 분석 (2026-04-19)
 
 ---
@@ -445,3 +440,9 @@ Claude Code Channels는 **"터미널 고정성"이라는 에이전트 도구의 
 **Publication Date:** 2026-04-19  
 **Sources:** 13건 (공식 Tier 0: 8건 / 테크 미디어 Tier 1: 3건 / AI 전문 미디어 Tier 3: 2건)  
 **Credibility Score:** 84.6% (Tier 0~2 비율)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-19](<20260419-AI-심층분석-claude-code-channel-integrations-comparison>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-20](<20260420-AI-심층분석-claude-code-보강-오픈소스-7종-비교>) →
+<!-- nav-end -->

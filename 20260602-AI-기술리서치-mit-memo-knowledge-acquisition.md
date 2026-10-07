@@ -337,3 +337,9 @@ VentureBeat와 MarkTechPost가 MeMo를 "재학습 없이 LLM을 교체"하는 �
 - IRL: Implementation Readiness Level, 구현 성숙도 1~9.
 - multi-hop QA: 여러 문서를 연결해야 답할 수 있는 질의응답.
 - HippoRAG2: 지식 그래프와 Personalized PageRank를 결합한 RAG 변형, MeMo의 주 baseline.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-27](<20260527-AI-기술리서치-distributed-orchestration-multi-agent>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-04](<20260604-AI-기술리서치-distributed-ai-agent-orchestration>) →
+<!-- nav-end -->

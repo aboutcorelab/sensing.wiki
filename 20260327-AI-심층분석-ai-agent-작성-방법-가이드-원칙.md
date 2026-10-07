@@ -260,3 +260,9 @@ Google Cloud의 단계적 평가 접근([Production-Ready AI Agents](https://clo
 ---
 *본 리포트는 어바웃코어랩 AI 리서치팀이 발행했다.*
 *생성 날짜: 2026-03-27*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-03-27](<20260327-AI-심층분석-agent-design-patterns>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-03-27](<20260327-AI-심층분석-multi-agent-framework>) →
+<!-- nav-end -->

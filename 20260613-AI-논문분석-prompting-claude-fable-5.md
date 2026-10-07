@@ -184,3 +184,9 @@ Fable 5로 옮길 계획이라면 코드 한 줄 바꾸기 전에 "지금 쓰는
 - Prompting Claude Fable 5 — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/prompting-claude-fable-5
 - Introducing Claude Fable 5 and Claude Mythos 5 — https://platform.claude.com/docs/en/about-claude/models/introducing-claude-fable-5-and-claude-mythos-5
 - Prompting best practices (all current Claude models) — https://platform.claude.com/docs/en/build-with-claude/prompt-engineering/claude-prompting-best-practices
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-22](<20260522-AI-논문분석-agentic-ai-frameworks-memory-systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-06-17](<20260617-AI-논문분석-small-language-models-future-agentic-ai>) →
+<!-- nav-end -->

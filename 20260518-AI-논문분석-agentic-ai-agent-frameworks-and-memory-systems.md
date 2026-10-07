@@ -1,13 +1,8 @@
----
-title: "에이전틱 AI 프레임워크와 메모리 시스템 — AI 논문 분석 리포트"
-date: 2026-05-18
-type: paper-research
-topic: Agentic AI Agent Frameworks and Memory Systems
-papers_analyzed: 8
-source_collection: arXiv 136편 수집 → 8편 선별
----
-
 # 에이전틱 AI 프레임워크와 메모리 시스템 — AI 논문 분석 리포트
+
+*📅 2026-05-18*
+
+---
 
 > 작성일: 2026-05-18 | 작성: 어바웃코어랩 AI 리서치팀
 >
@@ -566,3 +561,9 @@ ROI 분석 예시(가정: 월 100만 회 호출, 호출당 평균 3,000 토큰, 
 13. Pooya Golchian — CrewAI vs LangGraph vs AutoGen 2026: [블로그](https://pooya.blog/blog/crewai-vs-langgraph-autogen-comparison-2026/)
 14. pecollective — AI Agent Frameworks Compared 2026: [블로그](https://pecollective.com/blog/ai-agent-frameworks-compared/)
 15. ByteRover — Benchmark AI Agent Memory in Real Production: [블로그](https://www.byterover.dev/blog/benchmark_ai_agent_memory_real_production_byterover_top_market_accuracy_longmemeval)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-16](<20260516-AI-논문분석-agentic-ai-frameworks-memory-systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-19](<20260519-AI-논문분석-Agentic-AI-Frameworks-Memory-Systems>) →
+<!-- nav-end -->

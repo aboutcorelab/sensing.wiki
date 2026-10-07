@@ -293,3 +293,9 @@ Claude Design은 AI 연구소가 애플리케이션 레이어로 직진하는 �
 ---
 
 *본 리포트는 어바웃코어랩 AI 마케팅 준비 팀이 2026년 4월 18일 작성했다. 팩트체크는 ai-fact-check-leader가 수행했다.*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-18](<20260418-AI-심층분석-claude-code-imessage-플러그인-셀프챗-중복-메시지-이슈와-해결-방법>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-19](<20260419-AI-심층분석-claude-code-channel-integrations-comparison>) →
+<!-- nav-end -->

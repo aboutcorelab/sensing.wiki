@@ -226,3 +226,9 @@ Personal Context 사례의 진짜 교훈은 Apple 개별 이슈가 아니다. �
 13. [The future of Siri, or: why private inference isn't private enough — A Few Thoughts on Cryptographic Engineering (2026-06-09)](https://blog.cryptographyengineering.com/2026/06/09/apples-siri-ai-or-more-shouting-into-the-void-about-private-agents/)
 14. [Apple Shows AI Siri and Investors Aren't Impressed — PYMNTS (2026-06)](https://www.pymnts.com/apple/2026/apple-siri-ai-extends-personal-context-across-devices-and-apps/)
 15. [Copilot vs Gemini 2026: Context Gap and Cost Divide — tech-insider (2026)](https://tech-insider.org/copilot-vs-gemini-2026/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-20](<20260720-AI-심층분석-ai-agent-utility-apps>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-07-27](<20260727-AI-마케팅-openworker>) →
+<!-- nav-end -->

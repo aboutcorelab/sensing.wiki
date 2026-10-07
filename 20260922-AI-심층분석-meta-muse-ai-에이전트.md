@@ -120,3 +120,9 @@ Meta는 프롬프트 인젝션을 "업계의 미해결 문제"로 인정했다. 
 - [Meta, Introducing Muse](https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/) · [Meta, Muse 보안 접근법](https://research.meta.ai/blog/security-and-safety-for-ai-agents-our-approach-with-muse)
 
 조사 기준일은 2026년 9월 22일이다. Meta 1차 자료에 경쟁사 가격 페이지, 매체 보도, 핸즈온 영상 2편을 대조했고 나머지 원문은 본문 링크에 있다. OpenAI 도움말 본문은 접근이 막혀 검색 결과로 확인했다. muse.ai 가격 페이지는 로그인이 필요해 유료 토큰 한도를 확인하지 못했다. Muse는 직접 시험하지 않았다.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-13](<20260913-AI-심층분석-fable-5-1-사용-방법>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-09-23](<20260923-AI-심층분석-메타-muse>) →
+<!-- nav-end -->

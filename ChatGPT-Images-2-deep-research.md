@@ -1,14 +1,8 @@
----
-title: "ChatGPT Images 2.0 (gpt-image-2) 심층 리서치 리포트"
-date: 2026-04-22
-type: marketing
-slug: chatgpt-images-2
-period: 2026-04-21 공개 기준
-status: draft
-target: 한국 크리에이티브/프로덕트 의사결정자
----
-
 # ChatGPT Images 2.0 (gpt-image-2) — 한국 크리에이티브·프로덕트 의사결정자용 심층 리서치 리포트
+
+*📅 2026-04-22*
+
+---
 
 ## Executive Summary
 
@@ -45,7 +39,7 @@ target: 한국 크리에이티브/프로덕트 의사결정자
 
 ### 1.2 출시 맥락 — "Codex × Images × Novo Nordisk" 엔터프라이즈 공세의 한 축
 
-같은 날(2026-04-21) OpenAI는 Codex 엔터프라이즈 확장(7개 GSI 파트너십, 주간 4M 개발자 돌파)과 Codex Labs를 함께 발표했고, fal은 **GPT Image 2 엔터프라이즈 API**를 동시에 개시했다. 사내 센싱 리포트에 따르면 이는 Anthropic Claude Opus 4.7(4/16)과 Google Nano Banana Pro(2026-Q1)에 맞선 "모델 → 개발자 생산성 → 엔터프라이즈 업무 자동화" 3단계 동시 공세로 해석된다 ([사내 센싱 리포트](/Users/jaelstory/Project/ai-sensing-team/sensing_result/20260422_센싱-리포트/20260422-AI-센싱-리포트.md)).
+같은 날(2026-04-21) OpenAI는 Codex 엔터프라이즈 확장(7개 GSI 파트너십, 주간 4M 개발자 돌파)과 Codex Labs를 함께 발표했고, fal은 **GPT Image 2 엔터프라이즈 API**를 동시에 개시했다. 사내 센싱 리포트에 따르면 이는 Anthropic Claude Opus 4.7(4/16)과 Google Nano Banana Pro(2026-Q1)에 맞선 "모델 → 개발자 생산성 → 엔터프라이즈 업무 자동화" 3단계 동시 공세로 해석된다 (사내 센싱 리포트).
 
 언론은 이번 공개를 "DALL·E 3 이후 2024~2025년간 누적된 텍스트 왜곡·다국어 붕괴·구성 오류를 **한 번에 정리하려는 시도**"로 규정한다. TechCrunch는 2024년 DALL·E 3의 멕시코 식당 메뉴 예시("enchuita", "churiros" 오타)와 2026년 Images 2.0의 메뉴를 대조하며 *"could immediately be used in a restaurant without customers noticing that something's off"*로 평가했다 ([TechCrunch](https://techcrunch.com/2026/04/21/chatgpts-new-images-2-0-model-is-surprisingly-good-at-generating-text/)).
 
@@ -325,7 +319,7 @@ Engadget·VentureBeat는 이를 "significant gains"로 평가하며, 다음 영�
 #### (5) 게임 스튜디오 — UI·HUD·버튼 목업
 - **문제**: 게임 퍼블리싱 피칭 덱의 UI 목업에 외주 UI 디자이너 투입.
 - **적용**: "FPS 게임 HUD, 한국어 메뉴(설정/인벤토리/저장), 다크 톤, 16:9" 생성 — 실제 소프트웨어처럼 보이는 수준 ([MindStudio](https://www.mindstudio.ai/blog/what-is-gpt-image-2)).
-- **추가**: GladeKit 같은 Unity 전용 에이전트와 결합하면 **에셋→코드** 파이프라인까지 ([센싱 리포트](/Users/jaelstory/Project/ai-sensing-team/sensing_result/20260422_센싱-리포트/20260422-AI-센싱-리포트.md)).
+- **추가**: GladeKit 같은 Unity 전용 에이전트와 결합하면 **에셋→코드** 파이프라인까지 (센싱 리포트).
 
 #### (6) K-뷰티·K-푸드 — 일본어·힌디어·벵골어 현지화
 - **문제**: 동남아·인도·일본 시장 진출 시 **현지 언어 크리에이티브 제작 비용 폭증**.
@@ -383,7 +377,7 @@ Engadget·VentureBeat는 이를 "significant gains"로 평가하며, 다음 영�
 
 ### 8.5 EU AI Act·규제 시계와의 상호작용
 
-- 사내 센싱 리포트 기준 **EU AI Act 전면 적용 2026-08-02 (D-100)** ([센싱 리포트](/Users/jaelstory/Project/ai-sensing-team/sensing_result/20260422_센싱-리포트/20260422-AI-센싱-리포트.md)).
+- 사내 센싱 리포트 기준 **EU AI Act 전면 적용 2026-08-02 (D-100)** (센싱 리포트).
 - 이미지 생성 시스템은 일반적으로 "Limited risk / Transparency obligations" 범주 — **AI 생성 고지(labelling)**, **딥페이크 인지 표시**, 상용 서비스의 경우 로그 유지 의무.
 - 한국 조직이 EU 시장에 이미지 기반 서비스를 제공하는 경우, **(a)** 생성물에 "AI 생성" 고지 **(b)** C2PA 보존 **(c)** 사용자 알림 UI 설계를 2026-Q2~Q3에 반영해야 한다.
 
@@ -444,7 +438,7 @@ gpt-image-2는 **한국어 텍스트 렌더링 품질**과 **추론·다중 이�
 - [fal.ai — GenAI API Pricing](https://fal.ai/pricing)
 
 ### 참고 내부 자료
-- [AI 센싱 통합 리포트 — 2026-04-22](/Users/jaelstory/Project/ai-sensing-team/sensing_result/20260422_센싱-리포트/20260422-AI-센싱-리포트.md) — Codex 엔터프라이즈 확장, EU AI Act D-100 맥락
+- AI 센싱 통합 리포트 — 2026-04-22 — Codex 엔터프라이즈 확장, EU AI Act D-100 맥락
 
 ---
 
@@ -452,3 +446,9 @@ gpt-image-2는 **한국어 텍스트 렌더링 품질**과 **추론·다중 이�
 **대상 독자**: 한국 크리에이티브·프로덕트 의사결정자  
 **데이터 기준**: 2026-04-21 공개 시점 ~ 2026-04-22 오전 수집  
 **신뢰도 주의**: "95%+ 텍스트 정확도", "2배 속도" 등 일부 수치는 OpenAI 공식 논문이 아닌 2차 리뷰에서 반복된 주장이다. 조직 내부 벤치마크로 확인하라.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-21](<20260421-AI-심층분석-claude-design>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-23](<20260423-AI-심층분석-samsung-agent-identity>) →
+<!-- nav-end -->

@@ -469,3 +469,9 @@ S-62. Instrumental Monitor Evasion Emerges Under Ordinary Task Pressure — Davi
 ```text
 어바웃코어랩 AI 리서치팀 (2026). "Muse는 모델을 덜 믿도록 설계됐고, Spark 1.3은 더 오래 일하도록 학습됐다 — 격리 셀·Sentinel·대체 토큰의 동작과 스코어카드의 조건". aboutcorelab 기술 리서치, 2026-09-26.
 ```
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-25](<20260925-AI-기술리서치-muse-v3-pilot>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-09-26](<20260926-AI-기술리서치-meta-muse-spark-agent-r2>) →
+<!-- nav-end -->

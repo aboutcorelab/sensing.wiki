@@ -1,14 +1,8 @@
----
-title: "Claude Code 안에서 OpenAI 공식 플러그인 codex-plugin-cc로 Codex를 통합 사용하는 방법·시그널"
-date: 2026-05-16
-type: marketing
-slug: codex-in-claude-code
-tags: [claude-code, codex, openai, anthropic, plugin, mcp, multi-agent]
-sources_total: 28
-sources_tier_0_2: 14
----
-
 # Claude Code 안에서 OpenAI 공식 플러그인 codex-plugin-cc로 Codex를 통합 사용하는 방법·시그널
+
+*📅 2026-05-16 · 🔖 claude-code, codex, openai, anthropic, plugin, mcp, multi-agent*
+
+---
 
 ## Executive Summary
 
@@ -286,3 +280,9 @@ OpenAI는 Codex를 만들었고 Anthropic은 Claude Code를 만들었다. 이제
 - [Subaud.io — Adversarial Coding](https://www.subaud.io/adversarial-coding-competing-models-reviewers/)
 - [Developers Digest — AI Agent Frameworks Compared](https://www.developersdigest.tech/guides/ai-agent-frameworks-compared)
 - [Implicator — OpenAI Ships Codex Plugin for Anthropic's Claude Code](https://www.implicator.ai/openai-ships-a-codex-plugin-for-claude-code-putting-its-agent-inside-a-rivals-tool/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-16](<20260516-AI-심층분석-claude-code-agent-view>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-16](<20260516-AI-심층분석-oh-my-claudecode-심층-분석-설치법-및-활용법>) →
+<!-- nav-end -->

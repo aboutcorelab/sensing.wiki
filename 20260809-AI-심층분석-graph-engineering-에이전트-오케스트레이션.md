@@ -308,3 +308,9 @@ LangGraph·CrewAI·OpenAI·Microsoft가 모두 그래프·상태·복구로 모�
 - [LLMCompiler (arXiv 2312.04511)](https://arxiv.org/abs/2312.04511)
 - [StateFlow (arXiv 2403.11322)](https://arxiv.org/abs/2403.11322)
 - [MAST: Why Do Multi-Agent LLM Systems Fail? (arXiv 2503.13657)](https://arxiv.org/abs/2503.13657)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-08-05](<20260805-AI-심층분석-paseo-코딩-에이전트-오케스트레이터>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-08-10](<20260810-AI-심층분석-google-maps-ask-maps>) →
+<!-- nav-end -->

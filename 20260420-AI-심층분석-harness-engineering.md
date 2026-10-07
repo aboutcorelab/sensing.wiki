@@ -1,13 +1,8 @@
----
-title: "Harness Engineering — AI 에이전트 시대를 가르는 숨은 레이어"
-date: 2026-04-20
-category: AI 심층분석 / 마케팅
-topic: Harness Engineering
-author: 어바웃코어랩 AI 마케팅 준비 팀
-version: 1.1
----
-
 # Harness Engineering — AI 에이전트 시대를 가르는 숨은 레이어
+
+*📅 2026-04-20 · 🏷️ AI 심층분석 / 마케팅*
+
+---
 
 ## Executive Summary
 
@@ -457,3 +452,9 @@ Google Gemini 3.1 Flash Live는 ComplexFuncBench Audio 다중 스텝 함수 호�
 - 검증: content-verifier (18개 소스, 100% 통과, Tier 0~2 공신력 72.2%)
 - 팩트체크: ai-marketing-part-leader 통합 실행 (clean mode, WebSearch 교차 검증)
 - 분량: 약 7,000자 (한국어 기준)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-20](<20260420-AI-심층분석-claude-code-보강-오픈소스-7종-비교>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-21](<20260421-AI-심층분석-adobe-nvidia-openshell-enterprise-agent-runtime>) →
+<!-- nav-end -->

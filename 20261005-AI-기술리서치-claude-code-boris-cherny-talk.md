@@ -386,3 +386,9 @@ S-33. Advanced setup — Anthropic. [원문](https://code.claude.com/docs/en/set
 ### C. 인용 방법
 
 어바웃코어랩 AI 리서치팀 (2026). "Claude Code는 인덱스 없이 모델이 직접 탐색한다 — Boris Cherny 발표 팁 25건의 2026년 10월 유효성 검증". aboutcorelab 기술 리서치, 2026-10-05.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-10-02](<20261002-AI-기술리서치-thursday-agent>) · [기술 리서치 아카이브](아카이브-기술리서치)
+<!-- nav-end -->

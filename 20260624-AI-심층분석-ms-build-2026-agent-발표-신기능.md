@@ -336,3 +336,9 @@ TechCrunch는 Microsoft가 오픈소스 Agent Control Specification(ACS)을 공�
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: trend-style-guide v3.1.0 (deep-research). 4개 H2 구조 + 이모지 0 + R1~R14 강제.*
 *생성: 2026-06-24*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-20](<20260620-AI-심층분석-solo-ai-multichannel-automation>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-26](<20260626-AI-심층분석-model-eats-the-harness>) →
+<!-- nav-end -->

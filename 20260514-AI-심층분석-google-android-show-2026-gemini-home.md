@@ -1,12 +1,8 @@
----
-title: "[심층분석] The Android Show: I/O Edition 2026 — Gemini for Home은 무대에 없었다"
-date: 2026-05-14
-type: marketing
-topic: "Google Android Show 2026 이벤트에서 발표·언급된 Gemini for Home 및 Home 관련 신규 기능·제품·통합 내용 일체"
-scope: "The Android Show: I/O Edition 2026 (2026-05-12) 이벤트 직접 발표·언급분 한정"
----
-
 # The Android Show: I/O Edition 2026 — Gemini for Home은 무대에 없었다
+
+*📅 2026-05-14*
+
+---
 
 ## Executive Summary
 
@@ -242,3 +238,8 @@ CEO 보고에서 한계를 명시하는 것은 신뢰의 문제다. 본 리포�
 *[인물] Ahead of the upcoming release of Google Home Speaker, a new “Google Home Display” has appeared in Google app code,...*
 *출처: ['Google Home Display' appears, hopefully as a potential Nest Hub replacement](https://9to5google.com/2026/05/13/google-home-display-appearance/)*
 
+<!-- nav-start -->
+---
+
+← [이전 2026-05-14](<20260514-AI-심층분석-gemini-for-home>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-16](<20260516-AI-심층분석-claude-code-agent-view>) →
+<!-- nav-end -->

@@ -1,17 +1,12 @@
----
-title: "Hermes Agent Community Meetup @ Seoul — 아시아 첫 커뮤니티 밋업, 어바웃코어랩 시니어 PM·개발자가 알아야 할 모든 것"
-date: 2026-05-09
-type: marketing
-slug: hermes-agent-seoul-meet
-target_audience: 시니어 PM, 시니어 개발자
-tags: [Hermes Agent, NousResearch, AI Agent, Seoul Meetup, Instruct.KR, Sionic AI, Hashed, Community Event]
----
-
 # Hermes Agent Community Meetup @ Seoul — 아시아 첫 커뮤니티 밋업, 어바웃코어랩 시니어 PM·개발자가 알아야 할 모든 것
+
+*📅 2026-05-09 · 🔖 Hermes Agent, NousResearch, AI Agent, Seoul Meetup, Instruct.KR, Sionic AI, Hashed, Community Event*
+
+---
 
 ## Executive Summary
 
-**목적 선언**: 본 리포트는 어바웃코어랩 시니어 PM과 시니어 개발자가 [Hermes Agent Community Meetup @ Seoul](https://luma.com/1cwwvh0p)의 참가 가치를 평가하고 사전 준비 또는 후속 콘텐츠화를 결정하는 데 필요한 정보를 정리한다. 본 행사는 NousResearch의 Hermes Agent 기술 본체를 다루는 자리이며, 기술 자체에 대한 심층 분석은 [어바웃코어랩이 동일 일자(2026-05-09) 작성한 별도 리포트](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md)와 [2026-04-14 작성 리포트](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260414_hermes-agent-심층분석/20260414-AI-심층분석-hermes-agent-심층분석.md)에서 이미 다뤘으므로 본 문서는 **행사 자체와 운영진·연사·후원사·청중·참가 가치**에 100% 집중한다.
+**목적 선언**: 본 리포트는 어바웃코어랩 시니어 PM과 시니어 개발자가 [Hermes Agent Community Meetup @ Seoul](https://luma.com/1cwwvh0p)의 참가 가치를 평가하고 사전 준비 또는 후속 콘텐츠화를 결정하는 데 필요한 정보를 정리한다. 본 행사는 NousResearch의 Hermes Agent 기술 본체를 다루는 자리이며, 기술 자체에 대한 심층 분석은 어바웃코어랩이 동일 일자(2026-05-09) 작성한 별도 리포트와 2026-04-14 작성 리포트에서 이미 다뤘으므로 본 문서는 **행사 자체와 운영진·연사·후원사·청중·참가 가치**에 100% 집중한다.
 
 ![[핵심 내용] Hermes Agent Meetup @ Seoul
 
@@ -205,7 +200,7 @@ Instruct.KR은 대한민국의 AI 연구자, 엔지니어, 프로덕트 팀을 �
 | **Profile Distributions** | 에이전트 전체(personality·skills·cron·MCP·config)를 git repo로 패키지화, 1-command 설치 | 커뮤니티 공유 핵심 메커니즘 |
 | **v0.12.0 통합 확장** | 4개 추론 프로바이더, 18번째 메시징 플랫폼, Spotify/Google Meet 네이티브, ComfyUI/TouchDesigner-MCP 번들 | 라이브 데모에서 시연 |
 
-**기술 본체 심층 분석은 본 리포트 범위 밖**이며, [어바웃코어랩 동일 일자 작성 Hermes Agent 본체 리포트](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md)를 참조한다(91% BFCL v3 함수 호출 정확도, GitHub 139k+ 스타, 자체 개선 학습 루프 메커니즘 등).
+**기술 본체 심층 분석은 본 리포트 범위 밖**이며, 어바웃코어랩 동일 일자 작성 Hermes Agent 본체 리포트를 참조한다(91% BFCL v3 함수 호출 정확도, GitHub 139k+ 스타, 자체 개선 학습 루프 메커니즘 등).
 
 ---
 
@@ -318,7 +313,7 @@ Instruct.KR은 대한민국의 AI 연구자, 엔지니어, 프로덕트 팀을 �
 
 | 리스크 | 가능성 | 영향 | 대응 |
 |--------|-------|------|------|
-| Hermes Agent v0.x 단계 API 불안정 | 높음 | 프로덕션 도입 시 마이너 버전 호환성 이슈 | [동일 일자 본체 리포트의 v1.0 도달까지 대기 권장](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md) 따름 |
+| Hermes Agent v0.x 단계 API 불안정 | 높음 | 프로덕션 도입 시 마이너 버전 호환성 이슈 | 동일 일자 본체 리포트의 v1.0 도달까지 대기 권장 따름 |
 | 한국 운영진의 다음 시리즈 일정 불확실 | 중간 | 발표·후원 기회 타이밍 놓침 | 1주 내 컨택 + 분기별 정기 follow-up |
 | 글로벌 커뮤니티 시리즈에서 Seoul 비중 축소 | 낮음 | 해외 노출 채널 약화 | NousResearch 본사 직접 컨택(GitHub Discussions·Discord) 병행 |
 | OpenClaw 진영 반발(시장 양분) | 낮음 | Hermes 단독 베팅 시 대안 부족 | 본 행사의 "Hermes vs OpenClaw" 라이트닝 토크 내용을 균형 있게 정리 |
@@ -359,7 +354,7 @@ Instruct.KR은 대한민국의 AI 연구자, 엔지니어, 프로덕트 팀을 �
 
 **Hermes Agent Community Meetup @ Seoul은 어바웃코어랩이 한국 AI 에이전트 실무자 커뮤니티의 핵심 라인(Instruct.KR + Sionic AI + Hashed)에 진입하는 첫 관문이다.** 오프라인 참가가 어렵더라도 YouTube 라이브 + 24시간 콘텐츠화 + 1주 내 컨택의 3단계 액션 시퀀스만 실행하면, 단일 행사로 향후 2~3개월의 한국 마켓 포지셔닝 모멘텀을 확보할 수 있다. 본 리포트의 권장 액션 6가지를 D+30까지 실행하면 차기 시리즈 발표 슬롯 확보 가능성이 의미 있게 높아진다.
 
-기술 본체에 대한 깊이 있는 분석은 [동일 일자 작성된 Hermes Agent 본체 심층 분석 리포트](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md)와 [2026-04-14 작성 리포트](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260414_hermes-agent-심층분석/20260414-AI-심층분석-hermes-agent-심층분석.md)를 본 문서와 함께 사용한다. 본 리포트는 그 두 리포트의 **이벤트 측면 보강**으로 작동한다.
+기술 본체에 대한 깊이 있는 분석은 동일 일자 작성된 Hermes Agent 본체 심층 분석 리포트와 2026-04-14 작성 리포트를 본 문서와 함께 사용한다. 본 리포트는 그 두 리포트의 **이벤트 측면 보강**으로 작동한다.
 
 ---
 
@@ -369,7 +364,7 @@ Instruct.KR은 대한민국의 AI 연구자, 엔지니어, 프로덕트 팀을 �
 - [ ] [@unclejobs.ai Threads](https://www.threads.com/@unclejobs.ai/post/DYGxK_kCYrC), [@supernovajunn X](https://x.com/supernovajunn/status/2052637995606708635), [@realsigridjin X](https://x.com/realsigridjin/status/2050103936821170562) 3개 계정의 행사 직전 게시물 모니터링 — YouTube 라이브 URL이 여기서 확정
 - [ ] 노트북·외부 모니터·메모 도구 준비 — 발표 슬라이드 캡처 + 코드 스니펫 기록
 - [ ] [Hermes Agent v0.12.0 릴리즈 노트](https://github.com/NousResearch/hermes-agent/blob/main/RELEASE_v0.12.0.md) + [Hermes Agent 공식 문서](https://hermes-agent.nousresearch.com/docs/) 사전 일독 — 데모 흐름 따라가기 용이
-- [ ] [동일 일자 본체 리포트](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md) 사전 일독 — 기술적 맥락 파악
+- [ ] 동일 일자 본체 리포트 사전 일독 — 기술적 맥락 파악
 - [ ] 행사 후 24시간 콘텐츠화 일정을 캘린더에 사전 블록(블로그 4시간 + Threads 1시간)
 
 ---
@@ -416,5 +411,11 @@ Instruct.KR은 대한민국의 AI 연구자, 엔지니어, 프로덕트 팀을 �
 - [Maily — Hermes vs OpenClaw VC 분석(Korean)](https://maily.so/josh/posts/92zek9mdzep)
 - [AWS Summit Seoul 2026 공식](https://aws.amazon.com/ko/events/summits/seoul/) + [디지털투데이 한국어 보도](https://www.digitaltoday.co.kr/en/view/51370/aws-to-hold-aws-summit-seoul-2026-in-may-outline-next-20-year-vision-led-by-agentic-ai)
 - [NextRise 2026, Seoul Press Release](https://www.morningstar.com/news/pr-newswire/20260506cn46370/korea-international-trade-association-and-korea-development-bank-to-host-asias-largest-startup-fair-nextrise-2026-seoul)
-- 어바웃코어랩 직전 본체 리포트: [/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md)
-- 어바웃코어랩 이전 리포트: [/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260414_hermes-agent-심층분석/20260414-AI-심층분석-hermes-agent-심층분석.md](/Users/jaelstory/Project/ai-sensing-team/marketing_result/20260414_hermes-agent-심층분석/20260414-AI-심층분석-hermes-agent-심층분석.md)
+- 어바웃코어랩 직전 본체 리포트: /Users/jaelstory/Project/ai-sensing-team/marketing_result/20260509_hermes-agent/20260509-AI-심층분석-hermes-agent.md
+- 어바웃코어랩 이전 리포트: /Users/jaelstory/Project/ai-sensing-team/marketing_result/20260414_hermes-agent-심층분석/20260414-AI-심층분석-hermes-agent-심층분석.md
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-09](<20260509-AI-심층분석-hermes-agent>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-14](<20260514-AI-심층분석-gemini-for-home>) →
+<!-- nav-end -->

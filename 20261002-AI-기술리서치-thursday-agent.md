@@ -431,3 +431,9 @@ Gemini Live 3.1은 지연 4.25초로 가장 빨랐지만 턴테이크 비율은 
 ```text
 어바웃코어랩 AI 리서치팀 (2026). "Thursday는 말하는 모델과 일하는 봇을 떼어 놓았다 — GPT-Live 위임·백그라운드 봇·playwright-cli로 짠 로컬 음성 에이전트의 구조와 한계". aboutcorelab 기술 리서치, 2026-10-02.
 ```
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-26](<20260926-AI-기술리서치-meta-muse-spark-agent-r2>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-10-05](<20261005-AI-기술리서치-claude-code-boris-cherny-talk>) →
+<!-- nav-end -->

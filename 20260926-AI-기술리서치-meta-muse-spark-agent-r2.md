@@ -470,3 +470,9 @@ S-71. Muse Spark 1.3 Evaluation Methodology — Meta Superintelligence Labs / re
 ```text
 어바웃코어랩 AI 리서치팀 (2026). "Muse는 모델을 믿지 않도록 설계됐다 — Sentinel·대체 토큰·격리 셀의 작동 원리와 Muse Spark 1.3 성능 주장의 조건". aboutcorelab 기술 리서치, 2026-09-26.
 ```
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-26](<20260926-AI-기술리서치-meta-muse-spark-agent>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-10-02](<20261002-AI-기술리서치-thursday-agent>) →
+<!-- nav-end -->

@@ -132,3 +132,9 @@ Hermes Agent의 등장은 AI 업계에 세 가지 거시적 시그널을 던진�
 8. [OpenClaw vs. Hermes Agent (The New Stack)](https://thenewstack.io/persistent-ai-agents-compared/)
 9. [Unveiling the Hermes Agent (Frank's World of Data Science & AI)](https://www.franksworld.com/2026/04/02/unveiling-the-hermes-agent-a-revolution-in-ai-model-training-and-integration/)
 10. [Hermes AI Agent Framework Review (OpenAIToolsHub)](https://www.openaitoolshub.org/en/blog/hermes-agent-ai-review)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-13](<20260413-AI-심층분석-claude-code-best-practice-프로젝트-심층-분석>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-16](<20260416-AI-심층분석-claude-code를-활용한-업무개발-routine-구축>) →
+<!-- nav-end -->

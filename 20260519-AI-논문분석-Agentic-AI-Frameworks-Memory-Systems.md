@@ -1,16 +1,8 @@
----
-title: "[2026-05-19][AI논문분석] Agentic AI 에이전트 프레임워크와 메모리 시스템 — Storage에서 Experience로 진화하는 8편의 핵심 논문"
-date: 2026-05-19
-type: paper-research
-topic: "Agentic AI Agent Frameworks and Memory Systems"
-papers_analyzed: 8
-selected_from: 76
-total_collected: 180
-target_audience: CEO / CTO / 아키텍트
-read_minutes: 18
----
-
 # [2026-05-19][AI논문분석] Agentic AI 에이전트 프레임워크와 메모리 시스템
+
+*📅 2026-05-19*
+
+---
 
 ## 1. Executive Summary
 
@@ -486,3 +478,9 @@ LoCoMo 벤치마크가 사실상 표준으로 정착되었으며, 본 분석 8�
 ---
 
 *본 보고서는 어바웃코어랩(@aboutcorelab) AI 논문 분석 팀이 작성하였다.*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-18](<20260518-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-20](<20260520-AI-논문분석-agentic-ai-frameworks-memory-systems>) →
+<!-- nav-end -->

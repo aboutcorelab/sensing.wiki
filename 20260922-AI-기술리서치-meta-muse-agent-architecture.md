@@ -363,3 +363,9 @@ S-40. SoK: Security of Autonomous LLM Agents in Agentic Commerce — Qian'ang Ma
 | attestation | 원격 서버가 약속한 코드를 실제로 돌리고 있음을 암호학적으로 증명하는 절차 |
 | OSWorld / OSWorld 2.0 | 실제 OS 과제로 CUA를 채점하는 벤치마크. 2.0은 과제가 훨씬 긴 별도 벤치마크 |
 | 부분 점수(partial) / 완수(binary) | 과제 일부 달성을 인정하는 점수와 끝까지 완수했을 때만 인정하는 점수 |
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-19](<20260919-AI-기술리서치-typesafe-ai-jev-system-one-model>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-09-23](<20260923-AI-기술리서치-메타-muse-기술구조-차별점>) →
+<!-- nav-end -->

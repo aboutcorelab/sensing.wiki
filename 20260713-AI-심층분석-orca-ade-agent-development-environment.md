@@ -322,3 +322,9 @@ opensourcealternatives.to는 Orca를 Cursor·GitHub Copilot·Devin AI의 오픈�
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: trend-style-guide v3.1.0 (deep-research). 4개 H2 구조 + 이모지 0 + R1~R14 강제. topic_type: product.*
 *생성: 2026-07-13*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-12](<20260712-AI-심층분석-chatgpt-work>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-07-15](<20260715-AI-심층분석-mesh-llm-mesh-agent>) →
+<!-- nav-end -->

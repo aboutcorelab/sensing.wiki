@@ -337,3 +337,9 @@ A2A(Agent-to-Agent), ANP(Agent Network Protocol), Agora 등 에이전트 간 통
 ---
 *본 리포트는 어바웃코어랩 AI 리서치팀이 발행했다.*
 *생성 날짜: 2026-03-27*
+
+<!-- nav-start -->
+---
+
+[논문 분석 아카이브](아카이브-논문분석) · [다음 2026-04-03](<20260403-AI-논문분석-agent-framework-differentiation>) →
+<!-- nav-end -->

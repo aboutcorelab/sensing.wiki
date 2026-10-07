@@ -462,3 +462,9 @@ bias_flags 부여 5건: S-06·S-12(funded_by_subject), S-12·S-14·S-15(vendor_p
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: tech-research-style-guide v1.0 (deep-tech). H2 8개 권장 + IRL 1~9 + [S-NN] 인용 마커 강제.*
 *생성: 2026-06-04*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-04](<20260604-AI-기술리서치-distributed-ai-agent-orchestration>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-05](<20260605-AI-기술리서치-agent-builder>) →
+<!-- nav-end -->

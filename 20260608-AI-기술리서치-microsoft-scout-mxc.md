@@ -355,3 +355,9 @@ zero-trust runtime은 컨테이너를 untrusted로 두는 대신 identity·token
 - IRL (Implementation Readiness Level): 구현 성숙도 1~9 라벨(NASA TRL 어댑테이션).
 - Frontier: Microsoft의 실험적 제품 조기 접근 프로그램.
 - WorkIQ: Scout가 사용자 업무 맥락을 이해하는 데 결합되는 Microsoft 기술.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-08](<20260608-AI-기술리서치-claude-managed-agents>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-09](<20260609-AI-기술리서치-loop-engineering>) →
+<!-- nav-end -->

@@ -352,3 +352,9 @@ AI 분야 순부족 | 12800 | 명 (수요 66,100 / 공급 53,300)
 | MVP | Minimum Viable Product | 핵심 기능만 담아 빠르게 검증하는 최소 제품 |
 | DORA | DevOps Research and Assessment | 구글이 운영하는 소프트웨어 개발 실태 연구 프로그램 |
 | RCT | Randomized Controlled Trial | 대상을 무작위로 나눠 효과를 비교하는 실험 설계 |
+
+<!-- nav-start -->
+---
+
+← [이전 2026-08-10](<20260810-AI-심층분석-google-maps-ask-maps>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-08-28](<20260828-AI-심층분석-ponytail-overengineering-guardrail>) →
+<!-- nav-end -->

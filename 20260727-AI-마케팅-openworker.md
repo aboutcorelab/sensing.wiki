@@ -238,3 +238,9 @@ Claude Cowork는 2026-04 정식 출시된 데스크톱 통합 에이전트로 �
 14. [OpenAI — ChatGPT Work](https://openai.com) — Tier 0 (경쟁 제품 원본 프레임)
 15. [McKinsey — Three Horizons of Growth](https://www.mckinsey.com/capabilities/strategy-and-corporate-finance/our-insights/enduring-ideas-the-three-horizons-of-growth) — Tier 0 (분석 프레임)
 16. [Gartner — Hype Cycle Methodology](https://www.gartner.com/en/research/methodologies/gartner-hype-cycle) — Tier 0 (성숙도 프레임)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-24](<20260724-AI-마케팅-apple-personal-context>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-07-29](<20260729-AI-전략리서치-apple-smart-home>) →
+<!-- nav-end -->

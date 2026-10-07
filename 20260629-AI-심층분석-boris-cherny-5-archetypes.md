@@ -152,3 +152,9 @@ Cherny의 첫 문장이 전환을 압축한다. 오랫동안 일을 나누던 �
 7. [DORA — 2025 State of AI-assisted Software Development](https://dora.dev/dora-report-2025/)
 8. [Stack Overflow — 2025 Developer Survey (AI)](https://survey.stackoverflow.co/2025/ai)
 9. [First Round Review — How to Craft Your Product Team at Every Stage](https://review.firstround.com/how-to-craft-your-product-team-at-every-stage-from-pre-product-market-fit-to-hypergrowth/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-26](<20260626-AI-심층분석-model-eats-the-harness>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-07-05](<20260705-AI-심층분석-claude-fable-5-활용법-도입-전략>) →
+<!-- nav-end -->

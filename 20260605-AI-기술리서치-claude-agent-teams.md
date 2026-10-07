@@ -315,3 +315,9 @@ C 컴파일러 사례의 교훈은 검증 품질이 결과를 좌우한다는 �
 - teammate: 독립 컨텍스트 윈도우에서 작업하는 별도 Claude Code 인스턴스.
 - mailbox: 에이전트 간 통신 시스템.
 - task list: teammate가 claim·완료하는 공유 작업 목록.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-05](<20260605-AI-기술리서치-agent-builder>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-05](<20260605-AI-기술리서치-multi-agent-orchestration>) →
+<!-- nav-end -->

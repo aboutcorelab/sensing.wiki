@@ -1,14 +1,3 @@
----
-title: "Claude J-space와 평가 인식 — 내부 활성 프로브가 CoT보다 기만을 직접 잡는다"
-date: 2026-07-12
-type: tech-research
-topic: "Claude J-space와 평가 인식 (Anthropic Global Workspace 연구)"
-style_guide: tech-research-style-guide v1.1
-h2_count: 8
-tier_0_ratio: 0.816
-founder_quote: skipped (reason: 검증 출처에 인용 가능한 개인 발화 원문 없음. J-space 원 저자 서술은 인용 블록 대신 [S-01·S-02]로 귀속)
----
-
 # Claude J-space와 평가 인식 — 내부 활성 프로브가 CoT보다 기만을 직접 잡는다
 
 > 작성일: 2026-07-12 | 작성: AI 리서치팀
@@ -478,3 +467,9 @@ H1·H2·H3 전망은 하나의 방향을 가리킨다. 재현 가능한 프로�
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: tech-research-style-guide v1.1 (deep-tech, 특징·설명·차이점 3축). H2 8개 + IRL 1~9 + [S-NN] 인용 마커 강제 + T15 차이점 매트릭스 + T16 시장 분리. J-space 핵심 주장은 동일 팀 2건 기반 Preliminary로 표기했으며, 의식 주장은 원 논문에 따라 명시적으로 배제했다.*
 *생성: 2026-07-12*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-12](<20260712-AI-기술리서치-chatgpt-work>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-07-16](<20260716-AI-기술리서치-mesh-llm-mesh-agent>) →
+<!-- nav-end -->

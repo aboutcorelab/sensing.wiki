@@ -1,13 +1,8 @@
----
-title: "20260421 AI 심층분석 — Adobe CX Enterprise Coworker × NVIDIA OpenShell: 엔터프라이즈 에이전트 런타임 동맹"
-date: 2026-04-21
-type: marketing
-topic: "Adobe CX Enterprise Coworker × NVIDIA OpenShell 엔터프라이즈 에이전트 런타임 동맹"
-audience: "CMO, 에이전시 리더, 엔터프라이즈 디지털 전략가"
-author: "어바웃코어랩 AI 마케팅 파트"
----
-
 # Adobe CX Enterprise Coworker × NVIDIA OpenShell: 엔터프라이즈 에이전트 '런타임·거버넌스' 동맹의 전략적 해부
+
+*📅 2026-04-21*
+
+---
 
 ## Executive Summary
 
@@ -312,3 +307,9 @@ Forrester 분석가 Joe Cicman은 CMSWire 인터뷰에서 "Agents are a forcing 
 ---
 
 *본 리포트는 어바웃코어랩 AI 마케팅 파트가 2026-04-21 Adobe Summit 발표 직후 심층 분석해 작성했습니다. Adobe·NVIDIA·Salesforce 공식 자료와 VentureBeat·TechCrunch·MarTech·Constellation Research·CMSWire·Gartner·Diginomica 등 Tier 0~2 소스 17건을 교차 검증한 결과이며, 팩트체크(clean 모드) 완료 버전입니다.*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-20](<20260420-AI-심층분석-harness-engineering>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-21](<20260421-AI-심층분석-claude-design>) →
+<!-- nav-end -->

@@ -1,12 +1,8 @@
----
-title: "[2026-05-20][AI논문분석] Agentic AI 에이전트 프레임워크와 메모리 시스템"
-date: 2026-05-20
-type: paper-research
-topic: "Agentic AI Agent Frameworks and Memory Systems"
-tags: [AI, agent, memory, LLM, agentic, paper-research]
----
-
 # Agentic AI 에이전트 프레임워크와 메모리 시스템 — AI 논문 분석 리포트
+
+*📅 2026-05-20 · 🔖 AI, agent, memory, LLM, agentic, paper-research*
+
+---
 
 > 작성일: 2026-05-20 | 작성: 어바웃코어랩 AI 리서치팀
 
@@ -457,3 +453,9 @@ ROI와 리스크는 함께 봐야 한다. 효율화로 비용을 줄여도 LongM
 ---
 *본 리포트는 어바웃코어랩 AI 논문 분석 팀이 발행했다.*
 *생성 날짜: 2026-05-20*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-19](<20260519-AI-논문분석-Agentic-AI-Frameworks-Memory-Systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-21](<20260521-AI-논문분석-agentic-ai-frameworks-memory-systems>) →
+<!-- nav-end -->

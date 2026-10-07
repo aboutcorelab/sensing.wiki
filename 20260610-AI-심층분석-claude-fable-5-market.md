@@ -185,3 +185,9 @@ Anthropic은 점유·역량·가격·생태계 네 곳에서 동시에 압박을
 ## Appendix — 출처
 
 본문에서 인용한 17개 출처는 `data/verified/20260610/verified_claude-fable-5-market.json`에 전문 기록. 1차 공식(Anthropic·AWS), 권위 기관(Menlo Ventures·Gartner·a16z·Ramp), 독립 미디어(TechCrunch·Fortune·NBC·VentureBeat), 정량 분석(DigitalApplied·Finout·TrueFoundry)으로 교차검증.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-10](<20260610-AI-심층분석-ai-future-of-work>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-20](<20260620-AI-심층분석-solo-ai-multichannel-automation>) →
+<!-- nav-end -->

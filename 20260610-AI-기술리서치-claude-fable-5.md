@@ -345,3 +345,9 @@ Anthropic은 dual-use 위험을 직접 인정한다 — frontier 사이버·생�
 - **SWE-Bench Pro**: 소프트웨어 엔지니어링 에이전트 역량 벤치마크
 - **GDPval-AA**: 지식 노동 역량 Elo 평가
 - **ASL**: Anthropic Responsible Scaling의 안전 레벨 분류
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-09](<20260609-AI-기술리서치-loop-engineering>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-19](<20260619-AI-기술리서치-openrouter-technical-architecture>) →
+<!-- nav-end -->

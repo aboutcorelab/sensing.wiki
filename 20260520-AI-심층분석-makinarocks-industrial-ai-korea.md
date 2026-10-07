@@ -1,13 +1,8 @@
----
-title: "마키나락스(MakinaRocks) 기업 심층 분석 — 한국 산업 AI 스타트업"
-date: 2026-05-20
-type: marketing
-author: 어바웃코어랩 AI 리서치팀
-topic_slug: makinarocks-industrial-ai-korea
-audience: B2B 결정권자·CEO·CISO
----
-
 # 마키나락스(MakinaRocks) 기업 심층 분석 — 한국 산업 AI 스타트업
+
+*📅 2026-05-20*
+
+---
 
 > 작성일: 2026-05-20 | 작성: 어바웃코어랩 AI 리서치팀
 
@@ -176,3 +171,9 @@ Palantir는 한국에서 LG CNS·HD현대가 채택해 선박 생산속도 30% �
 
 ---
 *본 리포트는 어바웃코어랩 AI 리서치팀이 발행했다. 생성 날짜: 2026-05-20*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-19](<20260519-AI-심층분석-karpathy-vibe-to-agentic-engineering>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-23](<20260523-AI-심층분석-google-io-2026-gemini>) →
+<!-- nav-end -->

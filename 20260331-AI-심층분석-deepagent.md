@@ -324,3 +324,9 @@ A: openJiuwen-DeepAgent 사례가 보여주듯, 모델 크기보다 에이전트
 10. [Google vs OpenAI vs Anthropic: Agentic AI Arms Race - MarkTechPost](https://www.marktechpost.com/2025/10/25/google-vs-openai-vs-anthropic-the-agentic-ai-arms-race-breakdown/)
 11. [DeepAgent Paper - Hugging Face Papers](https://huggingface.co/papers/2510.21618)
 12. [7 Agentic AI Trends to Watch in 2026 - Machine Learning Mastery](https://machinelearningmastery.com/7-agentic-ai-trends-to-watch-in-2026/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-03-27](<20260327-AI-심층분석-multi-agent-framework>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-03-31](<20260331-AI-심층분석-openclaw-soulmd-self-correction-agent-framework-비교>) →
+<!-- nav-end -->

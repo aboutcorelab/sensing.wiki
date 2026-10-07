@@ -343,3 +343,8 @@ CEO·이사회는 2027년 예산 사이클에서 "에이전트 인프라"를 별
 *[아키텍처] Google followed its Cloud Next '26 Gemini Enterprise Agent Platform rollout and its Antigravity CLI transition with a broader I/O 2026 agent-develo...*
 *출처: [Google I/O '26 Fills Out Enterprise Agent Stack with Managed Agents, ADK 2.0 -- Virtualization Review](https://virtualizationreview.com/articles/2026/05/19/google-io-26-fills-out-enterprise-agent-stack-with-managed-agents-adk-2,-d-,0.aspx)*
 
+<!-- nav-start -->
+---
+
+← [이전 2026-05-24](<20260524-AI-심층분석-gemini-spark>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-26](<20260526-AI-심층분석-multi-agent-subagent>) →
+<!-- nav-end -->

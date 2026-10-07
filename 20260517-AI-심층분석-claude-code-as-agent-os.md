@@ -1,22 +1,8 @@
----
-title: "Claude Code, IDE를 넘어 운영 표면이 되다 — VS Code·JetBrains·GitHub Action·웹·모바일 확장과 에이전트 OS 비전"
-date: 2026-05-17
-type: marketing
-slug: claude-code-as-agent-os
-tags:
-  - claude-code
-  - anthropic
-  - agent-os
-  - operational-surface
-  - enterprise
-  - governance
-  - multi-agent
-  - vscode
-  - jetbrains
-  - github-actions
----
-
 # Claude Code, IDE를 넘어 운영 표면이 되다
+
+*📅 2026-05-17 · 🔖 claude-code, anthropic, agent-os, operational-surface, enterprise, governance, multi-agent, vscode, jetbrains, github-actions*
+
+---
 
 ## Executive Summary
 
@@ -237,3 +223,9 @@ Claude Code는 단일 IDE 도구의 카테고리를 벗어났다. 6개 표면, 4
 - [Anthropic의 에이전트 컨트롤 플레인 전략 (VentureBeat)](https://venturebeat.com/orchestration/claudes-next-enterprise-battle-is-not-models-its-the-agent-control-plane)
 - [Claude Code 2.1.0 출시 보도](https://venturebeat.com/orchestration/claude-code-2-1-0-arrives-with-smoother-workflows-and-smarter-agents)
 - [Understanding Claude Code's Full Stack — alexop.dev](https://alexop.dev/posts/understanding-claude-code-full-stack/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-16](<20260516-AI-심층분석-oh-my-claudecode-심층-분석-설치법-및-활용법>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-17](<20260517-Blog-Claude-Code-에이전트-OS로의-진화>) →
+<!-- nav-end -->

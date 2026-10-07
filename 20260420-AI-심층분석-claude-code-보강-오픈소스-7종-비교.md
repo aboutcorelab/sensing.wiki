@@ -1,13 +1,8 @@
----
-title: "Claude Code 보강 오픈소스 7종 비교 — ROI·난이도 기반 순차 도입 플레이북"
-date: 2026-04-20
-topic: Claude Code 보강 오픈소스 7종 비교
-type: marketing
-slug: claude-code-보강-오픈소스-7종-비교
-author: 어바웃코어랩 AI 센싱팀
----
-
 # Claude Code 보강 오픈소스 7종 비교 — ROI·난이도 기반 순차 도입 플레이북
+
+*📅 2026-04-20*
+
+---
 
 ## Executive Summary
 
@@ -287,3 +282,9 @@ BuildToLaunch Substack의 11개 플러그인 실전 평가에서 4개가 '항상
 - [Claude API: Agent Skills Overview](https://platform.claude.com/docs/en/agents-and-tools/agent-skills/overview)
 - [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code)
 - [awesome-agent-skills (VoltAgent)](https://github.com/VoltAgent/awesome-agent-skills)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-19](<20260419-AI-심층분석-claude-code-messaging-channels-architecture-ux>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-20](<20260420-AI-심층분석-harness-engineering>) →
+<!-- nav-end -->

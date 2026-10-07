@@ -354,3 +354,9 @@ Predictions Calibration을 붙인다.
 - [agents-sleep-preventer](https://github.com/CharlonTank/agents-sleep-preventer) · [Hold My Lid](https://holdmylid.app) · [KeepingYouAwake](https://github.com/newmarcel/KeepingYouAwake) · [Amphetamine](https://apps.apple.com/us/app/amphetamine/id937984704)
 - [CodeIsland](https://github.com/wxtsky/CodeIsland) · [Vibe Island](https://vibeisland.app) · [Pookify](https://github.com/eyadhammouda/pookify) · [KeyGhost](https://keyghost.dev)
 - [Agent Cat](https://agentcat.app/en) · [Tokcat](https://github.com/handlecusion/tokcat) · [Tamamon](https://www.producthunt.com/products/tamamon-a-tiny-desktop-pet-that-grows) · [claude-code-tamagotchi](https://github.com/Ido-Levi/claude-code-tamagotchi)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-07-18](<20260718-AI-심층분석-claude-모바일-앱의-cowork-기능동작활용법>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-07-24](<20260724-AI-마케팅-apple-personal-context>) →
+<!-- nav-end -->

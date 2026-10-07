@@ -453,3 +453,9 @@ LangChain은 Cisco·Cloudflare·Workday·ServiceNow 등 대기업이 채택하�
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: tech-research-style-guide v1.0.1 (deep-tech). H2 8개 권장 + IRL 1~9 + [S-NN] 인용 마커 강제.*
 *생성: 2026-06-05*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-04](<20260604-AI-기술리서치-perplexity-hybrid-local-cloud-inference>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-05](<20260605-AI-기술리서치-claude-agent-teams>) →
+<!-- nav-end -->

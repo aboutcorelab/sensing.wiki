@@ -1,21 +1,8 @@
----
-title: "[2026-05-14][AI-논문분석] Agentic AI Agent Frameworks and Memory Systems"
-date: 2026-05-14
-type: paper-research
-topic: "Agentic AI Agent Frameworks and Memory Systems"
-papers_analyzed: 8
-research_period: "2026-03-09 ~ 2026-05-12"
-total_papers_collected: 139
-tags:
-  - agentic-ai
-  - llm-agent
-  - agent-memory
-  - agent-framework
-  - graph-memory
-  - paper-research
----
-
 # Agentic AI 에이전트 프레임워크와 메모리 시스템: 8편 핵심 논문 심층 분석
+
+*📅 2026-05-14 · 🔖 agentic-ai, llm-agent, agent-memory, agent-framework, graph-memory, paper-research*
+
+---
 
 ## Executive Summary
 
@@ -387,3 +374,9 @@ A. 메모리 패턴(SAGE/HAGE/EAM)은 언어 독립적이며 한국어에서도 
 ---
 
 *본 보고서는 어바웃코어랩 AI 논문 분석 팀이 2026년 5월 14일 작성했다. arXiv에서 수집한 139편 중 8편을 선별·심층 분석했으며, 평가·도입 우선순위는 어바웃코어랩 제품 로드맵 관점에서 정리했다.*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-13](<20260513-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-15](<20260515-AI-논문분석-agentic-ai-agent-frameworks-and-memory-systems>) →
+<!-- nav-end -->

@@ -291,3 +291,9 @@ DeepMind 블로그(S-01)를 1차 앵커로, 그것이 참조하는 기술 보고
 - IRL(Implementation Readiness Level): 기술 도입 성숙도 1~9 라벨
 - lethal trifecta(치명적 3요소): 비공개 데이터·신뢰되지 않은 콘텐츠·외부 통신의 결합 [S-12]
 - CoT(Chain-of-Thought): 모델의 단계별 추론 흔적 [S-02]
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-20](<20260620-AI-기술리서치-claude-code-multichannel-automation>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-23](<20260623-AI-기술리서치-claude-code-advanced-features>) →
+<!-- nav-end -->

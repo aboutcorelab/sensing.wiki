@@ -436,3 +436,9 @@ S-48. Introducing System One Models & Jev — Diogo Almeida / TypeSafe AI, TypeS
 | RLHF | 사람의 선호로 보상모델을 학습하고 강화학습으로 모델을 다듬는 방법 |
 | p95 | 측정값의 95%가 그 아래에 있는 값 |
 | 오픈 웨이트 | 학습된 모델 파일(가중치)을 공개해 누구나 내려받아 쓸 수 있는 모델 |
+
+<!-- nav-start -->
+---
+
+← [이전 2026-09-19](<20260919-AI-기술리서치-agent-skills-vs-multiagent>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-09-22](<20260922-AI-기술리서치-meta-muse-agent-architecture>) →
+<!-- nav-end -->

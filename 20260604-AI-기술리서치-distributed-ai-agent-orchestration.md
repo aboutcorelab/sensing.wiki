@@ -313,3 +313,9 @@ orchestrator-worker 패턴에서 lead 에이전트는 쿼리를 분석하고 전
 - **fan-out/fan-in** (팬아웃/팬인): 작업을 병렬로 분기했다 결과를 다시 합치는 패턴.
 - **IRL** (Implementation Readiness Level, 구현 성숙도): 기술 도입 준비 단계 1~9 라벨.
 - **MAST** (Multi-Agent System failure Taxonomy): 멀티에이전트 실패 14개 모드 분류 체계.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-02](<20260602-AI-기술리서치-mit-memo-knowledge-acquisition>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-04](<20260604-AI-기술리서치-perplexity-hybrid-local-cloud-inference>) →
+<!-- nav-end -->

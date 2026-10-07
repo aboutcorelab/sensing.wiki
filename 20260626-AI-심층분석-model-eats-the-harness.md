@@ -150,3 +150,9 @@ a16z는 2026년 3월 "AI가 애플리케이션 소프트웨어를 먹어치운�
 8. TechCrunch, "OpenRouter more than doubles valuation to $1.3B" (2026-05-26). https://techcrunch.com/2026/05/26/openrouter-more-than-doubles-valuation-to-1-3b-in-a-year/
 9. OpenAI, "Introducing AgentKit" (2025-10). https://openai.com/index/introducing-agentkit/
 10. Google, "Google I/O 2026 developer highlights (Antigravity)" (2026-05). https://blog.google/innovation-and-ai/technology/developers-tools/google-io-2026-developer-highlights/
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-24](<20260624-AI-심층분석-ms-build-2026-agent-발표-신기능>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-29](<20260629-AI-심층분석-boris-cherny-5-archetypes>) →
+<!-- nav-end -->

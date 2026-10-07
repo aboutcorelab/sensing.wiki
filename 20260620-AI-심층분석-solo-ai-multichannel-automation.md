@@ -139,3 +139,9 @@ AI 멀티채널 자동화는 직원 수가 아니라 시스템 설계가 산출�
 - 솔로 파운더 백만 달러 사례 (HeadshotPro·Base44 등) — https://greyjournal.net/hustle/grow/solo-founders-million-dollar-ai-businesses-2026/
 - 10억 달러 1인 기업 전망 (Dario Amodei 추정 인용) — https://orbilontech.com/ai-automation-1b-one-person-company/
 - 작동 원리(보완): Claude Code 1인 멀티채널 자동화 기술 리서치 — https://github.com/aboutcorelab/sensing/wiki/20260620-AI-기술리서치-claude-code-multichannel-automation
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-10](<20260610-AI-심층분석-claude-fable-5-market>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-24](<20260624-AI-심층분석-ms-build-2026-agent-발표-신기능>) →
+<!-- nav-end -->

@@ -1,13 +1,8 @@
----
-title: "[2026-05-21][AI 논문분석] Agentic AI 에이전트 프레임워크와 메모리 시스템"
-date: 2026-05-21
-type: paper-research
-topic: "Agentic AI Agent Frameworks and Memory Systems"
-tags: [AI, Agentic-AI, LLM-Agent, Memory-System, 논문분석]
-papers_analyzed: 8
----
-
 # Agentic AI 에이전트 프레임워크와 메모리 시스템: 8편 핵심 논문 심층 분석
+
+*📅 2026-05-21 · 🔖 AI, Agentic-AI, LLM-Agent, Memory-System, 논문분석*
+
+---
 
 ## 1. Executive Summary
 
@@ -330,3 +325,9 @@ A. 벤더의 성능 주장 과대 가능성이다. LoCoMo 단일 의존과 LLM-J
 - [EvoAgent: An Evolvable Agent Framework (2604.20133)](https://arxiv.org/abs/2604.20133)
 - [Memory for Autonomous LLM Agents: Mechanisms, Evaluation, and Emerging Frontiers (2603.07670)](https://arxiv.org/html/2603.07670v1)
 - [Agentic Retrieval-Augmented Generation: A Survey on Agentic RAG (2501.09136)](https://arxiv.org/html/2501.09136v4)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-05-20](<20260520-AI-논문분석-agentic-ai-frameworks-memory-systems>) · [논문 분석 아카이브](아카이브-논문분석) · [다음 2026-05-22](<20260522-AI-논문분석-agentic-ai-frameworks-memory-systems>) →
+<!-- nav-end -->

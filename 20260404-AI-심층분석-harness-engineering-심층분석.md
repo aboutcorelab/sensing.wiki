@@ -329,3 +329,9 @@ Anthropic의 Claude Code는 CLAUDE.md 프로젝트 컨텍스트와 JIT(Just-In-T
 ---
 *본 리포트는 어바웃코어랩 AI 리서치팀이 발행했다.*
 *생성 날짜: 2026-04-04*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-02](<20260402-AI-심층분석-zeroclaw-심층-분석>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-04-05](<20260405-AI-심층분석-ai-agent-harness-engineering>) →
+<!-- nav-end -->

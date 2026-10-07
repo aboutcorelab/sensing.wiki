@@ -320,3 +320,9 @@ MAST는 7개 프레임워크·200+ task 분석에서 14개 실패 모드를 3범
 - MAST (Multi-Agent System Failure Taxonomy): 멀티에이전트 실패 분류 체계.
 - Pass@1: 첫 시도 정답 비율 코드생성 메트릭.
 - milestone KPI: 협업 단계별 달성도를 측정하는 핵심 성과 지표.
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-05](<20260605-AI-기술리서치-claude-agent-teams>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-06](<20260606-AI-기술리서치-agent-team-self-organizing-distributed-orchestration>) →
+<!-- nav-end -->

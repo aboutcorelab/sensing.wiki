@@ -288,3 +288,9 @@ Tier 0 9/12(75%, 절대 수 9 ≥5), Tier 1 1건, Tier 3 본문 인용 1건(S-11
 - **ZDR (Zero Data Retention)**: 데이터 무보존 옵션 [S-01].
 - **session thread**: multiagent에서 각 agent의 context-isolated event stream [S-05].
 - **lazy provisioning**: 필요할 때만 tool call로 컨테이너를 띄우는 방식 [S-02].
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-06](<20260606-AI-기술리서치-agent-team-self-organizing-distributed-orchestration>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-08](<20260608-AI-기술리서치-microsoft-scout-mxc>) →
+<!-- nav-end -->

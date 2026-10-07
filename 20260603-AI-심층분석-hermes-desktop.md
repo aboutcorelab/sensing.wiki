@@ -312,3 +312,9 @@ agentic AI 프로젝트의 40% 이상이 2027년까지 불명확한 가치·비�
 ---
 *본 리포트는 AI 리서치팀이 발행했다. 형식: trend-style-guide v3.1.0 (deep-research). 4개 H2 구조 + 이모지 0 + R1~R14 강제.*
 *생성: 2026-06-03*
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-02](<20260602-AI-심층분석-netflix-headroom-token-cost>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-06-08](<20260608-AI-심층분석-agentic-ai-software-engineering>) →
+<!-- nav-end -->

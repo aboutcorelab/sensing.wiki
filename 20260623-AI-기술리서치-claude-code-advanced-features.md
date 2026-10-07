@@ -265,3 +265,9 @@ Anthropic은 2025년 가을 자율성 3종(2.0·플러그인·웹)을 연달아 
 - progressive disclosure: 스킬 본문을 필요할 때만 컨텍스트에 로드하는 방식 [S-05]
 - 컨텍스트 엔지니어링: 추론 시 최적 토큰 집합을 큐레이션·유지하는 작업 [S-14]
 - IRL(Implementation Readiness Level): 도입 성숙도 1~9 라벨
+
+<!-- nav-start -->
+---
+
+← [이전 2026-06-21](<20260621-AI-기술리서치-ai-agent-security-defense-in-depth>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-06-24](<20260624-AI-기술리서치-meta-prompting>) →
+<!-- nav-end -->

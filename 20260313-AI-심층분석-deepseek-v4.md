@@ -301,3 +301,9 @@ A. DeepSeek 연구 기준 화웨이 어센드 910C는 NVIDIA H100 추론 성능�
 - [WaveSpeedAI: DeepSeek V4 Coding AI Model Guide](https://wavespeed.ai/blog/posts/deepseek-v4-everything-we-know-about-the-upcoming-coding-ai-model/)
 - [CNBC: Nvidia loses $600 billion market cap from DeepSeek](https://www.cnbc.com/2025/01/27/nvidia-falls-10percent-in-premarket-trading-as-chinas-deepseek-triggers-global-tech-sell-off.html)
 - [Fortune: DeepSeek founder Liang Wenfeng](https://fortune.com/2025/01/27/deepseek-founder-liang-wenfeng-hedge-fund-manager-high-flyer-quant-trading/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-03-11](<20260311-AI-심층분석-멀티에이전트-프레임워크-심층분석>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-03-13](<20260313-AI-심층분석-perplexity-computer>) →
+<!-- nav-end -->

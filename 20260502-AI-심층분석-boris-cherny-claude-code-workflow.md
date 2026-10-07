@@ -1,12 +1,8 @@
----
-title: "Boris Cherny가 X에 공유한 Claude Code 사용 노하우와 개인 설정 — 창시자의 7대 워크플로우 패턴 심층 분석"
-date: 2026-05-02
-type: marketing
-slug: boris-cherny-claude-code-workflow
-tags: [Claude-Code, Boris-Cherny, Anthropic, AI-Coding, Developer-Productivity, CLAUDE.md, Slash-Commands, Subagents, Plan-Mode, MCP]
----
-
 # Boris Cherny가 X에 공유한 Claude Code 사용 노하우와 개인 설정 — 창시자의 7대 워크플로우 패턴 심층 분석
+
+*📅 2026-05-02 · 🔖 Claude-Code, Boris-Cherny, Anthropic, AI-Coding, Developer-Productivity, CLAUDE.md, Slash-Commands, Subagents, Plan-Mode, MCP*
+
+---
 
 ## Executive Summary
 
@@ -303,3 +299,9 @@ Boris 워크플로우의 강점은 분명하지만 리스크도 동반한다. �
 - [Product with Attitude — How Boris Cherny Uses Claude Code](https://karozieminski.substack.com/p/boris-cherny-claude-code-workflow)
 - [howborisusesclaudecode.com](https://howborisusesclaudecode.com/) — 87개 팁 커뮤니티 정리
 - [Boris Cherny — LinkedIn](https://www.linkedin.com/in/bcherny/)
+
+<!-- nav-start -->
+---
+
+← [이전 2026-04-23](<20260423-AI-심층분석-samsung-agent-identity>) · [심층 분석·마케팅 아카이브](아카이브-심층분석) · [다음 2026-05-04](<20260504-AI-심층분석-claude-code-dev-team-agentic-product>) →
+<!-- nav-end -->
