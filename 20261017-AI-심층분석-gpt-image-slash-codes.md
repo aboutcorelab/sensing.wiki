@@ -16,7 +16,7 @@
 
 촬영 예산 없이 제품 사진 한 장으로 광고 이미지를 만들려는 소상공인이 주 독자다. 릴스를 보고 "댓글로 목록을 받아야 하나" 고민하는 실무자와 팀의 AI 이미지 기준을 세우는 마케터에게도 맞다.
 
-출발점은 Jae가 보낸 릴스 한 편이다. @grappt_ 계정이 2026년 10월 1일 올린 35.9초짜리 영상으로, 오프닝 자막은 "나만 빼고 다 쓰는 GPT 이미지 비밀코드"다. 영상은 제품 사진 한 장을 올리고 한 단어를 입력하는 장면을 다섯 번 보여 준다. 입력어는 /showcase, /metaads, /3d billboard, /360view, /lifestyle shot이다. [릴스 원문](https://www.instagram.com/reel/Dd9GKV2hJCQ/)
+출발점은 릴스 한 편이다. @grappt_ 계정이 2026년 10월 1일 올린 35.9초짜리 영상으로, 오프닝 자막은 "나만 빼고 다 쓰는 GPT 이미지 비밀코드"다. 영상은 제품 사진 한 장을 올리고 한 단어를 입력하는 장면을 다섯 번 보여 준다. 입력어는 /showcase, /metaads, /3d billboard, /360view, /lifestyle shot이다. [릴스 원문](https://www.instagram.com/reel/Dd9GKV2hJCQ/)
 
 ## 3. 슬래시 코드는 공식 기능인가, 그런데 왜 한 단어로도 이미지가 나오나
 
