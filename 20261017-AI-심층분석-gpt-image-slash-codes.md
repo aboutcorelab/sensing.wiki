@@ -6,7 +6,7 @@
 
 ## 1. 30초 요약
 
-인스타그램 릴스가 퍼뜨리는 /showcase, /metaads, /3d billboard 같은 'GPT 이미지 비밀코드'는 ChatGPT 공식 기능이 아니다. OpenAI 이미지 도움말은 대화로 요청하거나 Images 메뉴·템플릿에서 시작하는 방법을 안내한다. 슬래시 명령은 이 문서에 나오지 않는다. [OpenAI 도움말](https://help.openai.com/en/articles/11084440-images-in-chatgpt) 코드 목록을 처음 정리한 영어권 가이드도 "공식 숨은 명령이 아니라 프롬프트 줄임말"이라고 스스로 밝힌다. [The AI Impact](https://www.theaiimpact.co/guides/chatgpt-visual-cheat-codes)
+인스타그램 릴스에 'GPT 이미지 비밀코드'가 돌고 있다. /showcase, /metaads, /3d billboard 같은 슬래시 한 단어다. 이 코드는 ChatGPT 공식 기능이 아니다. OpenAI 이미지 도움말은 대화로 요청하거나 Images 메뉴·템플릿에서 시작하는 방법을 안내한다. 슬래시 명령은 이 문서에 나오지 않는다. [OpenAI 도움말](https://help.openai.com/en/articles/11084440-images-in-chatgpt) 코드 목록을 처음 정리한 영어권 가이드도 "공식 숨은 명령이 아니라 프롬프트 줄임말"이라고 스스로 밝힌다. [The AI Impact](https://www.theaiimpact.co/guides/chatgpt-visual-cheat-codes)
 
 그래도 이미지가 나오는 이유는 단순하다. ChatGPT는 "/metaads"를 명령으로 실행하지 않는다. 단어 뜻을 읽고 "메타 광고처럼 만들어 달라"는 요청으로 추론한다. [schieb.de](https://www.schieb.de/?p=814488) 그래서 같은 코드도 결과가 매번 다르고, 라벨 글자나 배경이 원하지 않게 바뀐다.
 
@@ -48,11 +48,17 @@ ChatGPT 웹 입력창의 / 메뉴를 설명한 공식 문서는 찾지 못했다
 
 ## 4. 이 유행은 어디서 와서 어떻게 퍼지나
 
-국내 릴스(10월 1일)보다 앞서 영어권과 독일어권에 같은 형식의 목록과 해설이 있었다. 8월의 100개 목록 글과 9월 4일의 Schieb 칼럼이 그 예다. [Panstag](https://www.panstag.com/2026/08/100-chatgpt-slash-style-codes-for-photos.html) 확인한 정리본 가운데 릴스 코드와 가장 많이 겹치는 것은 The AI Impact의 'ChatGPT Visual Cheat Codes'다. 이 가이드는 제품·광고용 15개를 포함해 코드 30개를 세 갈래로 나눴다. 같은 계정은 Threads에도 이 유행을 올렸다. [The AI Impact Threads](https://www.threads.com/@theaiimpact/post/Dd9AgmAoK2U/) 다이어그램용 코드(/timeline 등)는 인스타그램 크리에이터 Lucky Balaraman이 유행시켰다고 Inside AI가 전했다. [Inside AI](https://insideai.news/news/prompt-engineering/chatgpt-visual-diagram-prompts/14015/)
+국내 릴스(10월 1일)보다 앞서 영어권과 독일어권에 같은 형식의 목록과 해설이 있었다. 8월의 100개 목록 글과 9월 4일의 Schieb 칼럼이 그 예다. [Panstag](https://www.panstag.com/2026/08/100-chatgpt-slash-style-codes-for-photos.html) 릴스 코드와 가장 많이 겹치는 정리본은 The AI Impact의 'ChatGPT Visual Cheat Codes'다. 이 가이드는 제품·광고용 15개를 포함해 코드 30개를 세 갈래로 나눴다. 같은 계정은 Threads에도 이 유행을 올렸다. [The AI Impact Threads](https://www.threads.com/@theaiimpact/post/Dd9AgmAoK2U/) 다이어그램용 코드(/timeline 등)는 인스타그램 크리에이터 Lucky Balaraman이 유행시켰다고 Inside AI가 전했다. [Inside AI](https://insideai.news/news/prompt-engineering/chatgpt-visual-diagram-prompts/14015/)
+
+<figure>
+<img src="https://raw.githubusercontent.com/aboutcorelab/sensing/main/data/images/20261017/20261017_marketing_architecture_02.webp" alt="ChatGPT 슬래시 코드가 텍스트 요청을 다이어그램으로 바꾼다는 Inside AI 기사 대표 이미지" /><br />
+<figcaption><p><sub>▲ 다이어그램용 슬래시 코드 유행을 다룬 Inside AI 기사(2026-10-10)의 대표 이미지 · 출처: <a href="https://insideai.news/news/prompt-engineering/chatgpt-visual-diagram-prompts/14015/">Inside AI</a></sub></p></figcaption>
+</figure>
+
 
 국내 릴스는 같은 내용을 다른 방식으로 유통한다. The AI Impact는 목록을 웹페이지에 무료로 공개했다. 반면 @grappt_ 릴스의 캡션은 "비밀프롬프트 50개를 용도별로 정리"했다며 필요하면 'GPT'를 댓글로 남기라고 쓴다. 실제로 댓글 대부분이 "GPT", "gpt", "지피티" 같은 한 단어다. [릴스 원문](https://www.instagram.com/reel/Dd9GKV2hJCQ/)
 
-이 구조는 Meta가 공식 제공하는 기능으로 돌아간다. Meta 개발자 문서에 따르면 앱은 프로페셔널 계정 릴스의 댓글을 Webhook(이벤트 알림)으로 받아 작성자에게 비공개 답장(DM)을 보낸다. 조건은 댓글 작성자 한 명당 메시지 1건, 댓글이 달린 뒤 7일 이내다. 후속 메시지는 상대가 답한 뒤 24시간 안에만 보낼 수 있다. [Meta 개발자 문서](https://developers.facebook.com/docs/instagram-platform/private-replies) 이 계정이 어떤 자동화 도구를 쓰는지는 확인하지 못했다.
+이 구조는 Meta가 공식 제공하는 기능으로 돌아간다. Meta 개발자 문서에 따르면 앱은 릴스 댓글을 Webhook(이벤트 알림)으로 받는다. 그리고 작성자에게 비공개 답장(DM)을 보낸다. 조건은 댓글 작성자 한 명당 메시지 1건, 댓글이 달린 뒤 7일 이내다. 후속 메시지는 상대가 답한 뒤 24시간 안에만 보낼 수 있다. [Meta 개발자 문서](https://developers.facebook.com/docs/instagram-platform/private-replies) 이 계정이 어떤 자동화 도구를 쓰는지는 확인하지 못했다.
 
 이 구조가 숫자에 남긴 흔적이 있다. 2026년 10월 17일 조회 기준으로 이 릴스의 좋아요는 5,191개, 댓글은 약 1.9만 개다. 댓글이 좋아요의 약 3.7배다. 이 릴스에서는 목록을 받는 조건이 좋아요가 아니라 댓글이다. 좋아요만 누른 사람은 목록을 받지 못한다. 그래서 댓글 수가 좋아요보다 많아진 것으로 보인다. 이 해석은 캡션의 안내 문구와 댓글 내용에서 끌어낸 추정이다. 같은 계정의 다른 게시물과 비율을 비교하지는 않았다.
 
