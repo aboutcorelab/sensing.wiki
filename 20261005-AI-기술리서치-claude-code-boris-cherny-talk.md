@@ -390,5 +390,5 @@ S-33. Advanced setup — Anthropic. [원문](https://code.claude.com/docs/en/set
 <!-- nav-start -->
 ---
 
-← [이전 2026-10-02](<20261002-AI-기술리서치-thursday-agent>) · [기술 리서치 아카이브](아카이브-기술리서치)
+← [이전 2026-10-02](<20261002-AI-기술리서치-thursday-agent>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-10-20](<20261020-AI-기술리서치-moss-image-base>) →
 <!-- nav-end -->
