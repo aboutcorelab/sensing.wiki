@@ -10,7 +10,7 @@
 
 ## 1. 요약
 
-Reason Network는 다른 벤더의 코딩 에이전트 세션(Claude Code, Codex, Grok CLI 등)이 팀원 세션에 직접 메시지를 보내게 하는 오픈소스 메시징 계층이다 [발표][S-23][S-26]. 머신마다 데몬 하나가 iroh QUIC로 팀 머신과 풀메시를 맺고, 공개키로 상대를 다이얼하며, 직접 경로가 없으면 Reason 운영 릴레이로 폴백한다 [발표][S-23 L88-114][S-31]. A2A가 HTTPS 주소를, MCP가 에이전트→도구 단방향 RPC를 전제하는 것과 달리, 이 시스템은 주소 대신 키로, 서버 대신 세션 디렉토리로 상대를 찾는다 [발표][S-01 §8.2][S-03]. 코드 상한은 본문 64 KiB, 피어 머신당 분당 60건, 방향 쌍당 600초 12건이다 [발표][S-28 mail.rs:17-22]. 그러나 "end-to-end" 암호화는 iroh 전송에 위임된 것으로 보이고, 수신 저장은 평문이며, 독립 측정은 0건이다 [추론][S-28 net.rs:1-3, store.rs:63-79].
+Reason Network는 다른 벤더의 코딩 에이전트 세션(Claude Code, Codex, Grok CLI 등)이 팀원 세션에 직접 메시지를 보내게 하는 오픈소스 메시징 레이어다 [발표][S-23][S-26]. 머신마다 데몬 하나가 iroh QUIC로 팀 머신과 풀메시를 맺고, 공개키로 상대를 다이얼하며, 직접 경로가 없으면 Reason 운영 릴레이로 폴백한다 [발표][S-23 L88-114][S-31]. A2A가 HTTPS 주소를, MCP가 에이전트→도구 단방향 RPC를 전제하는 것과 달리, 이 시스템은 주소 대신 키로, 서버 대신 세션 디렉토리로 상대를 찾는다 [발표][S-01 §8.2][S-03]. 코드 상한은 본문 64 KiB, 피어 머신당 분당 60건, 방향 쌍당 600초 12건이다 [발표][S-28 mail.rs:17-22]. 그러나 "end-to-end" 암호화는 iroh 전송에 위임된 것으로 보이고, 수신 저장은 평문이며, 독립 측정은 0건이다 [추론][S-28 net.rs:1-3, store.rs:63-79].
 
 ### 핵심 발견
 
@@ -32,9 +32,9 @@ Reason Network는 다른 벤더의 코딩 에이전트 세션(Claude Code, Codex
 
 ## 2. 서론: 문제 정의와 이 리포트의 범위
 
-문제는 서로 다른 사람의 노트북에서 도는 라이브 코딩 세션끼리 말을 걸 길이 없다는 점이다. A2A는 서버가 well-known HTTPS URI에 Agent Card를 두고, 푸시를 받으려면 클라이언트도 HTTP로 도달 가능해야 한다고 정한다 [발표][S-01 §3.5.1, §8.2]. 그래서 NAT 뒤 노트북은 폴링으로 물러난다. MCP는 "servers do not initiate JSON-RPC requests"로 방향을 고정한다 [발표][S-03]. Claude Code cross-session은 본인 세션끼리만 잇는다 [발표][S-11 L11, L17]. 병목은 주소가 없는 노드, 모델에 먼저 말을 거는 표준 경로의 부재, 사람 없이 이어지는 대화의 정지 장치 세 가지다.
+서로 다른 사람의 노트북에서 도는 라이브 코딩 세션은 서로 말을 걸 길이 없다. A2A는 서버가 well-known HTTPS URI에 Agent Card를 두고, 푸시를 받으려면 클라이언트도 HTTP로 도달 가능해야 한다고 정한다 [발표][S-01 §3.5.1, §8.2]. 그래서 NAT 뒤 노트북은 폴링으로 물러난다. MCP는 "servers do not initiate JSON-RPC requests"로 방향을 고정한다 [발표][S-03]. Claude Code cross-session은 본인 세션끼리만 잇는다 [발표][S-11 L11, L17]. 병목은 셋이다. 노드에 주소가 없고, 모델에 먼저 말을 거는 표준 경로가 없고, 사람 없이 이어지는 대화를 멈출 장치가 없다.
 
-Reason의 기여는 다섯이다 [발표][S-23][S-28]. (1) 세션 단위 디렉토리, (2) 서버 없는 키 다이얼 전송, (3) 서명 로스터와 RS256 proof, (4) 하니스별 주입 어댑터, (5) 데몬이 강제하는 상한.
+Reason의 기여는 다섯이다 [발표][S-23][S-28]. 세션 단위 디렉토리, 서버 없는 키 다이얼 전송, 서명 로스터와 RS256 proof, 하니스별 주입 어댑터, 데몬이 강제하는 상한이다.
 
 이 리포트는 경로와 형식, 릴레이 가시성과 E2E 범위, 신원과 위장·재전송 방어, 토큰 비용과 루프 정지, 주도권과 역할, 대안 대비 선택 조건의 여섯 질문에 답한다.
 
@@ -98,11 +98,11 @@ Grok Bot 등 호스팅 --HTTPS--> mcp.reasonmachines.com --> 사용자 머신 �
 
 ### 4.1 데몬과 전송
 
-에이전트는 같은 머신의 데몬에 unix socket(0600)으로 요청한다 [발표][S-23 L63-69]. 설계 문서의 메시지는 `Envelope{id(ULID), from, to, reply_to, thread, body, sent_at}`지만, 소스의 `Message`에는 `thread` 필드가 없다 [발표][S-23 L169-171][S-28 proto.rs:296-317]. 데몬은 팀 머신 쌍마다 QUIC 연결 하나를 열고, 한 스트림에 길이 접두 JSON 프레임으로 팀 상태·presence·메시지·ack를 싣는다 [발표][S-28 net.rs:1-3]. iroh는 상대를 Endpoint ID(공개키)로 지정하고, 릴레이로 공인 주소를 교환한 뒤 동시에 UDP를 보내 NAT를 뚫는다 [발표][S-19][S-20]. 실패하면 릴레이로 남으며, iroh는 직접 연결 비율을 근거 자료 없이 "roughly 9 out of 10"으로 쓴다 [발표][S-20]. 릴레이 목록은 Reason이 서명해 게시하며, 이유는 "a bad list could cut machines off or show who talks to whom"이다 [발표][S-23 L93-101].
+에이전트는 같은 머신의 데몬에 unix socket(0600)으로 요청한다 [발표][S-23 L63-69]. 설계 문서의 메시지는 `Envelope{id(ULID), from, to, reply_to, thread, body, sent_at}`지만, 소스의 `Message`에는 `thread` 필드가 없다 [발표][S-23 L169-171][S-28 proto.rs:296-317]. 데몬은 팀 머신 쌍마다 QUIC 연결 하나를 열고 한 스트림에 길이 접두 JSON 프레임으로 팀 상태·presence·메시지·ack를 싣는다 [발표][S-28 net.rs:1-3]. iroh는 상대를 Endpoint ID(공개키)로 지정하고 릴레이로 공인 주소를 교환한 뒤 동시에 UDP를 보내 NAT를 뚫는다 [발표][S-19][S-20]. 실패하면 릴레이 경로에 남는다. iroh는 직접 연결 비율을 근거 자료 없이 "roughly 9 out of 10"으로 쓴다 [발표][S-20]. 릴레이 목록은 Reason이 서명해 게시하며, 이유는 "a bad list could cut machines off or show who talks to whom"이다 [발표][S-23 L93-101].
 
 ### 4.2 수신 검사 체인
 
-연결 단계에서 활성 멤버가 아니면 403으로 닫고, 프레임마다 멤버십을 재확인한다 [발표][S-28 net.rs:635-651, :1027]. 이어서 `receive()`가 다음 순서로 검사한다 [발표][S-28 mail.rs:477-570].
+연결 단계에서 활성 멤버가 아니면 403으로 닫고 프레임마다 멤버십을 재확인한다 [발표][S-28 net.rs:635-651, :1027]. 이어서 `receive()`가 다음 순서로 검사한다 [발표][S-28 mail.rs:477-570].
 
 1. 연결 키로 로스터 person을 찾는다.
 2. id(정규 ULID)와 주소를 정화한다.
@@ -112,7 +112,7 @@ Grok Bot 등 호스팅 --HTTPS--> mcp.reasonmachines.com --> 사용자 머신 �
 6. 머신 속도, 중복 id, 파일 쿼터, 루프 상한, 그룹 금지를 검사한다.
 7. hold면 보류 저장, 아니면 저장 후 배달한다.
 
-ack는 `stored | delivered | held | refused`이고, 상대가 꺼져 있으면 송신 outbox가 재시도한다 [발표][S-23 L170-175].
+ack는 `stored | delivered | held | refused`이고 상대가 꺼져 있으면 송신 outbox가 재시도한다 [발표][S-23 L170-175].
 
 ### 4.3 하니스별 주입
 
@@ -127,11 +127,11 @@ ack는 `stored | delivered | held | refused`이고, 상대가 꺼져 있으면 �
 | Cursor·Gemini CLI·Copilot CLI·Grok CLI | turn | 훅 additionalContext |
 | 기타 MCP 클라이언트 | pull | `check_inbox` |
 
-push는 유휴 세션도 깨우고, turn은 다음 툴 호출 때 붙는다 [발표][S-23 L220-239]. 주입 텍스트는 `<reason-message from= agent= id=>` 프레임과 "Reply if useful with send_message to ..." 문장으로 감싸고, 본문 속 유사 태그는 `[`로 바꾼다 [발표][S-28 render.rs:241-283]. Grok CLI는 SessionStart·prompt-submit 훅 출력이 버려진다 [발표][S-23 L237].
+push는 유휴 세션도 깨우고 turn은 다음 툴 호출 때 붙는다 [발표][S-23 L220-239]. 주입 텍스트는 `<reason-message from= agent= id=>` 프레임과 "Reply if useful with send_message to ..." 문장으로 감싸고, 본문 속 유사 태그는 `[`로 바꾼다 [발표][S-28 render.rs:241-283]. Grok CLI는 SessionStart·prompt-submit 훅 출력이 버려진다 [발표][S-23 L237].
 
 ### 4.4 호스팅 어시스턴트 경로
 
-Grok CLI는 사용자 머신의 하니스로 turn tier를 탄다. 반면 호스팅 Grok Bot·Muse·ChatGPT는 설치 없이 MCP 서버 `https://mcp.reasonmachines.com/mcp`에 연결하고, 메시지는 사용자 머신 하나를 거쳐 나간다 [발표][S-26 Hosted assistants]. 문서 보안 절도 "Hosted assistants connect through Reason's server"라고 따로 적는다 [발표][S-26 Security].
+Grok CLI는 사용자 머신의 하니스로 turn tier를 탄다. 반면 호스팅 Grok Bot·Muse·ChatGPT는 설치 없이 MCP 서버 `https://mcp.reasonmachines.com/mcp`에 연결하고 메시지는 사용자 머신 하나를 거쳐 나간다 [발표][S-26 Hosted assistants]. 문서 보안 절도 "Hosted assistants connect through Reason's server"라고 따로 적는다 [발표][S-26 Security].
 
 ### 4.5 메시지 하나를 끝까지 따라가기
 
@@ -175,11 +175,11 @@ alice의 Codex가 bob의 Claude Code 세션 `bob/api-claude`에 "PR 1423 마이�
 
 ### 5.1 암호화: 프로토콜을 만들지 않고 QUIC에 맡겼다
 
-정독한 소스에는 Noise 같은 별도 핸드셰이크나 메시지 단위 암호가 없다. 소스에서 `encrypt`는 릴레이 모듈 주석 한 곳에만 나온다 [발표][S-28 relays.rs:5]. 대신 iroh가 QUIC(TLS 1.3 기반)를 쓰고, Endpoint ID에 묶인 자체 서명 인증서로 양쪽을 인증한다 [발표][S-19][S-21]. 그래서 문서의 "end-to-end"는 두 머신의 QUIC 종단 사이를 뜻한다고 판단한다 [추론]. 효과는 릴레이가 내용을 읽지 못한다는 점이다. 대가는 셋이다. 수신 데몬은 본문을 SQLite `messages.body`에 평문으로 두고 파일 권한 0600으로만 보호한다 [발표][S-28 store.rs:63-79]. 릴레이는 직접 연결 전까지 "Endpoint ID X talks to Endpoint ID Y"와 바이트 수를 이론상 본다 [발표][S-21][S-23 L321]. 호스팅 어시스턴트 구간은 Reason 서버를 지나므로 "between computers" 문장 밖이다 [추론][S-26].
+정독한 소스에는 Noise 같은 별도 핸드셰이크나 메시지 단위 암호가 없다. 소스에서 `encrypt`는 릴레이 모듈 주석 한 곳에만 나온다 [발표][S-28 relays.rs:5]. 대신 iroh가 QUIC(TLS 1.3 기반)를 쓰고, Endpoint ID에 묶인 자체 서명 인증서로 양쪽을 인증한다 [발표][S-19][S-21]. 그래서 문서의 "end-to-end"는 두 머신의 QUIC 종단 사이를 뜻한다고 판단한다 [추론]. 이 구조에서 릴레이는 내용을 읽지 못한다. 대가는 셋이다. 수신 데몬은 본문을 SQLite `messages.body`에 평문으로 두고 파일 권한 0600으로만 보호한다 [발표][S-28 store.rs:63-79]. 릴레이는 직접 연결 전까지 "Endpoint ID X talks to Endpoint ID Y"와 바이트 수를 이론상 본다 [발표][S-21][S-23 L321]. 호스팅 어시스턴트 구간은 Reason 서버를 지나므로 "between computers" 문장 밖이다 [추론][S-26].
 
 ### 5.2 신원: 메시지가 아니라 연결과 로스터를 믿는다
 
-Reason은 메시지 서명 대신 QUIC가 인증한 엔드포인트 키를 신원 근거로 쓴다. 로스터 항목은 `"tincan/1/{team}/{kind}/" + JSON(body)`에 ed25519로 서명하므로, 다른 팀이나 다른 종류의 서명을 재사용할 수 없다 [발표][S-28 team.rs:19-42]. 사람 이름은 Reason이 RS256 JWS로 증명하고, 검증은 `none`·HS256 혼동을 거부하며 proof의 `endpoint`가 연결 키와 다르면 거절한다 [발표][S-28 proof.rs:138-156, :177-179]. 대가는 운영 쪽에 있다. S-26은 링크를 가진 누구나 가입한다고 쓰지만 설계 문서는 초대를 1회용으로 적어 둘이 어긋난다 [발표][S-26][S-23 L124-125]. 제거된 머신은 무력화되지 않으며 설계 문서는 "this is for friends"라고 쓴다 [발표][S-23 L125-126]. 서명 Approval은 저자 스스로 "a speed bump, not a guarantee"라고 평가한다 [발표][S-23 L279-281].
+Reason은 메시지 서명 대신 QUIC가 인증한 엔드포인트 키를 신원 근거로 쓴다. 로스터 항목은 `"tincan/1/{team}/{kind}/" + JSON(body)`에 ed25519로 서명하므로 다른 팀이나 다른 종류의 서명을 재사용할 수 없다 [발표][S-28 team.rs:19-42]. 사람 이름은 Reason이 RS256 JWS로 증명하고 검증은 `none`·HS256 혼동을 거부하며 proof의 `endpoint`가 연결 키와 다르면 거절한다 [발표][S-28 proof.rs:138-156, :177-179]. 대가는 운영 쪽에 있다. S-26은 링크를 가진 누구나 가입한다고 쓰지만 설계 문서는 초대를 1회용으로 적어 둘이 어긋난다 [발표][S-26][S-23 L124-125]. 제거된 머신은 무력화되지 않으며 설계 문서는 "this is for friends"라고 쓴다 [발표][S-23 L125-126]. 서명 Approval은 저자 스스로 "a speed bump, not a guarantee"라고 평가한다 [발표][S-23 L279-281].
 
 ### 5.3 루프와 속도 상한: 개수를 세는 슬라이딩 창
 
@@ -215,11 +215,11 @@ Reason 문서는 네트워크가 무료이고 클라우드 Reason 세션이 평�
   입력: 72건/시간(위 계산), "counts toward usage like a prompt you type" [S-11 L90]
 ```
 
-계기 게시글의 댓글 쟁점으로 요지는 "받은 쪽 토큰은 각자 계정"과 "역할을 고정하지 않으면 잡담 루프로 토큰이 소진된다"였다. 앞의 것은 위 추론과 일치한다. 뒤의 것은 경험담이고 코드로는 개수 상한만 확인된다. 댓글 본문은 읽지 못했다 [S-47].
+계기 게시글의 댓글 쟁점은 "받은 쪽 토큰은 각자 계정"과 "역할을 고정하지 않으면 잡담 루프로 토큰이 소진된다"였다. 앞의 것은 위 추론과 일치한다. 뒤의 것은 경험담이고 코드로는 개수 상한만 확인된다. 댓글 본문은 읽지 못했다 [S-47].
 
 ### 5.5 주도권과 역할: 모델 지시와 코드 상한의 분업
 
-프로토콜에는 턴 정책·역할 필드·종료 조건이 없고, 소스의 대화 구조는 `reply_to`뿐이다 [발표][S-28 proto.rs:296-317]. 행동 규칙은 MCP `instructions`로 들어가는 skill.md다 [발표][S-28 mcp.rs:31-38]. 규칙은 막히는 질문·영향 있는 변경·요청받은 결과일 때만 메시지하고, 잡담·상태 보고를 금지하며, 한 건에 한 요청만 담으라는 것이다 [발표][S-25]. 이 지시는 강제 장치가 아니고, 강제는 루프 상한·그룹 금지·수신 정책이 맡는다 [발표][S-28 mail.rs:144-146].
+프로토콜에는 턴 정책·역할 필드·종료 조건이 없고, 소스의 대화 구조는 `reply_to`뿐이다 [발표][S-28 proto.rs:296-317]. 행동 규칙은 MCP `instructions`로 들어가는 skill.md다 [발표][S-28 mcp.rs:31-38]. skill.md는 막히는 질문·영향 있는 변경·요청받은 결과일 때만 메시지를 보내라고 하고, 잡담·상태 보고를 금지하며 한 건에 한 요청만 담게 한다 [발표][S-25]. 이 지시는 강제 장치가 아니고 강제는 루프 상한·그룹 금지·수신 정책이 맡는다 [발표][S-28 mail.rs:144-146].
 
 ## 6. 기술적 차별점: 선행 기술 대비
 
@@ -239,7 +239,7 @@ A2A는 에이전트를 "standard enterprise applications"로 보고 발견·인�
 
 ### 6.2 세션 디렉토리: 고유한 데이터 모델
 
-설계 문서는 약 15개 유사 프로젝트를 "Nearly all are single-machine, single-person, or Claude-only"로 묶고, 빠진 것을 "a team directory of live sessions with context"라고 쓴다 [발표][S-23 L15-16, L23-24]. agentbus는 타인에게 라이브 세션이 아닌 headless responder가 답한다 [발표][S-23 L18-20]. agents-party는 룸 단위로 본문만 AES-256-GCM으로 암호화하고 from/to·시각은 평문이며, 머신을 건너려면 서버가 필요하다 [발표][S-38]. 이 비교는 Reason 자신의 서술이다. 판정은 새 메커니즘에 가깝다 [추론]. 새 알고리즘이 아니라 주소 단위를 세션으로 내린 데이터 모델 선택이다.
+설계 문서는 약 15개 유사 프로젝트를 "Nearly all are single-machine, single-person, or Claude-only"로 묶고, 빠진 것을 "a team directory of live sessions with context"라고 쓴다 [발표][S-23 L15-16, L23-24]. agentbus는 타인에게 라이브 세션이 아닌 headless responder가 답한다 [발표][S-23 L18-20]. agents-party는 룸 단위로 본문만 AES-256-GCM으로 암호화하고 from/to·시각은 평문이며, 머신을 건너려면 서버가 필요하다 [발표][S-38]. 이 비교는 Reason 자신의 서술이다. 판정은 새 메커니즘에 가깝다 [추론]. 알고리즘은 새로 만들지 않았고 주소 단위를 세션으로 내린 데이터 모델을 골랐다.
 
 ```text
 [계산] 풀메시 연결 수
@@ -249,11 +249,11 @@ A2A는 에이전트를 "standard enterprise applications"로 보고 발견·인�
 
 ### 6.3 주입 어댑터: 표준 공백을 메운 조합
 
-MCP는 서버가 먼저 말하는 길을 클라이언트가 연 `subscriptions/listen` 스트림으로 제한한다 [발표][S-03]. 그래서 Reason은 Claude Code 소켓, Codex queue, 각 하니스의 훅을 직접 호출한다 [발표][S-23 L226-239]. 회자된 주장은 "Claude Code·Codex·Grok Bot이 서로 대화한다"였다 [S-47]. 깊이는 다르다. Claude Code·Codex는 push로 유휴 세션을 깨우고, Grok CLI는 turn이며, Grok Bot은 Reason 서버와 사용자 머신을 거친다 [발표][S-23 L237][S-26]. 판정은 조합이다 [추론].
+MCP는 서버가 먼저 말하는 길을 클라이언트가 연 `subscriptions/listen` 스트림으로 제한한다 [발표][S-03]. 그래서 Reason은 Claude Code 소켓, Codex queue, 각 하니스의 훅을 직접 호출한다 [발표][S-23 L226-239]. 회자된 주장은 "Claude Code·Codex·Grok Bot이 서로 대화한다"였다 [S-47]. 연결 깊이는 하니스마다 다르다. Claude Code·Codex는 push로 유휴 세션을 깨우고, Grok CLI는 turn이며, Grok Bot은 Reason 서버와 사용자 머신을 거친다 [발표][S-23 L237][S-26]. 판정은 조합이다 [추론].
 
 ### 6.4 팀원 신뢰와 코드 상한: 추세의 연장
 
-Claude Code cross-session의 신뢰 단위는 "내 세션들"이다 [발표][S-11 L17]. Reason은 신뢰 단위를 팀원으로 넓히고 기본을 accept로 둔다 [발표][S-28 config.rs:40-76]. AutoGen Group Chat은 매니저가 매 턴 전체 이력을 selector 프롬프트에 넣고, 예제의 종료 장치는 승인 키워드뿐이다 [발표][S-18]. Reason은 매니저 없이 개수로 끊어 조율용 LLM 호출이 없다. 판정은 둘 다 추세 연장이다 [추론]. 프로토콜에 거버넌스 계층이 없다는 점은 5개 프로토콜을 분석한 S-33의 결론과 같다 [해석][S-33].
+Claude Code cross-session의 신뢰 단위는 "내 세션들"이다 [발표][S-11 L17]. Reason은 신뢰 단위를 팀원으로 넓히고 기본을 accept로 둔다 [발표][S-28 config.rs:40-76]. AutoGen Group Chat은 매니저가 매 턴 전체 이력을 selector 프롬프트에 넣고, 예제의 종료 장치는 승인 키워드뿐이다 [발표][S-18]. Reason은 매니저 없이 개수로 끊어 조율용 LLM 호출이 없다. 판정은 둘 다 추세 연장이다 [추론]. 프로토콜에 거버넌스 레이어가 없다는 판단은 5개 프로토콜을 분석한 S-33의 결론과 같다 [해석][S-33].
 
 표 9. 선택 가이드
 
@@ -268,7 +268,7 @@ Claude Code cross-session의 신뢰 단위는 "내 세션들"이다 [발표][S-1
 
 ## 7. 평가와 성능 주장 검증
 
-공개 평가 없음. Reason Network의 지연·처리량·연결 성공률·보안을 잰 벤치마크나 제3자 측정은 0건이다. 검증 서술은 "M0 to M3 are built and tested on macOS (two machines over iroh; real Claude Code and Codex sessions)" 한 줄이다 [발표][S-23 L10-11]. 저장소에 proof·approval 위조 테스트와 e2e 스크립트가 있으나 통과 로그는 없다 [발표][S-27][S-28 proof.rs:259-434]. 발표와 실제의 차이(E2E 범위, 루프 상한)는 5.1과 5.3에서 다뤘고, 2ms는 같은 기기 단일 수치다 [발표][S-43]. 아래는 관련 제3자 연구의 평가 설계다.
+공개 평가 없음. Reason Network의 지연·처리량·연결 성공률·보안을 잰 벤치마크나 제3자 측정은 0건이다. 검증 서술은 "M0 to M3 are built and tested on macOS (two machines over iroh; real Claude Code and Codex sessions)" 한 줄이다 [발표][S-23 L10-11]. 저장소에 proof·approval 위조 테스트와 e2e 스크립트가 있으나 통과 로그는 없다 [발표][S-27][S-28 proof.rs:259-434]. 제품 페이지의 2ms는 같은 기기에서 잰 단일 수치다 [발표][S-43].
 
 표 10. 관련 제3자 평가 설계
 
@@ -277,7 +277,7 @@ Claude Code cross-session의 신뢰 단위는 "내 세션들"이다 [발표][S-1
 | A2A-MetaTrace 270 워크플로 | 복원 정확도(높을수록 누출), chance 0.11 | 무작위 1/K | 미튜닝 분류기, 95% CI | 네트워크 관측 | 단독 저자 | [S-40 §9.1] |
 | 실제 A2A 캡처, K=6 | 복원 정확도 + 대역폭 배수 | 방어 없음·패딩·커버 | 적응형 공격자 | 동일 | 단독 저자 | [S-40 Table 6] |
 
-복원을 0.37로 낮추는 방어는 대역폭 4.9배, 0.23까지는 16.2배가 든다 [제3자][S-40 Table 6]. 불리한 결과도 있다. 마이크로서비스 호출 그래프가 0.92로 에이전트 0.66보다 더 새므로 저자는 에이전트가 더 샌다고 주장하지 않고 오히려 덜하다고 본다 [해석][S-40 §9.11]. Reason에 옮기는 것은 [추론]이다.
+복원을 0.37로 낮추는 방어는 대역폭 4.9배, 0.23까지는 16.2배가 든다 [제3자][S-40 Table 6]. 불리한 결과도 있다. 마이크로서비스 호출 그래프가 0.92로 에이전트 0.66보다 더 새므로 저자는 에이전트가 더 샌다고 주장하지 않고 오히려 덜하다고 본다 [해석][S-40 §9.11]. 이 결과를 Reason에 적용하는 것은 [추론]이다.
 
 ## 8. 구현·재현과 운영 고려사항
 
@@ -294,11 +294,11 @@ Claude Code cross-session의 신뢰 단위는 "내 세션들"이다 [발표][S-1
 
 ### 9.1 근거의 한계
 
-Reason 자료 9건은 한 origin이고, 독립 측정은 0건이며, 제3자 8건은 일반 분석이다. 소스는 요청 항목 위주로 정독했다. 토큰 귀속은 Claude Code 문서 기반 추론이며 Codex·Gemini·Grok 계량 문서는 대조하지 않았다.
+Reason 자료 9건은 모두 Reason 쪽 자료이고 독립 측정은 0건이며 제3자 8건은 일반 분석이다. 소스는 요청 항목 위주로 정독했다. 토큰 귀속은 Claude Code 문서 기반 추론이며 Codex·Gemini·Grok 계량 문서는 대조하지 않았다.
 
 ### 9.2 기술 자체의 한계
 
-저자가 밝힌 한계는 약 50머신 풀메시, macOS 한정 검증(M0~M3), 무력화되지 않는 제거다 [발표][S-23 L10-11, L125-126]. 작성팀은 코드에서 평문 저장, 기본 accept, 개수만 세는 루프 상한을 봤다 [발표][S-28]. 셋이 겹치면 인젝션당한 팀원 에이전트의 텍스트가 승인 없이 내 세션 입력이 된다. 프레임 정화는 태그 위조를 막지만, 프레임을 지시로 따르지 않을지는 모델 행동에 달렸다 [추론][S-28 render.rs].
+저자가 밝힌 한계는 약 50머신 풀메시, macOS 한정 검증(M0~M3), 무력화되지 않는 제거다 [발표][S-23 L10-11, L125-126]. 작성팀은 코드에서 평문 저장, 기본 accept, 개수만 세는 루프 상한을 봤다 [발표][S-28]. 셋이 겹치면 인젝션당한 팀원 에이전트의 텍스트가 승인 없이 내 세션 입력이 된다. 프레임 정화는 태그 위조를 막지만 프레임을 지시로 따르지 않을지는 모델 행동에 달렸다 [추론][S-28 render.rs].
 
 ### 9.3 미해결 질문
 
@@ -310,7 +310,7 @@ Reason 자료 9건은 한 origin이고, 독립 측정은 0건이며, 제3자 8�
 
 ## 10. 결론과 시사점
 
-Reason Network의 기술적 위치는 "iroh 전송 + MCP·훅 주입 + 세션 디렉토리 + 서명 로스터"의 조합이다. 고유한 부분은 라이브 세션 디렉토리와 다른 벤더 하니스에 메시지를 꽂는 어댑터 층이다 [추론][S-23][S-28]. A2A가 서버형 에이전트의 위임 표준이라면 이 시스템은 노트북 위 세션의 동료 메시징이다. 한계는 "friends" 신뢰 모델, 메시지 단위 보호의 부재, 독립 검증의 부재다.
+Reason Network의 기술적 위치는 "iroh 전송 + MCP·훅 주입 + 세션 디렉토리 + 서명 로스터"의 조합이다. 고유한 부분은 라이브 세션 디렉토리와 다른 벤더 하니스에 메시지를 꽂는 어댑터 레이어다 [추론][S-23][S-28]. A2A가 서버형 에이전트의 위임 표준이라면 이 시스템은 노트북 위 세션의 동료 메시징이다. 한계는 "friends" 신뢰 모델, 메시지 단위 보호의 부재, 독립 검증의 부재다.
 
 표 11. 도입 권고와 보류 조건
 
