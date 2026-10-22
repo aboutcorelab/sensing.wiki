@@ -12,12 +12,12 @@
 - 10-18 [웹은 AI 에이전트에게 문을 닫기 시작했고, 성적은 모델보다 하네스…](<20261018-AI-센싱-리포트>)
 - [전체 보기 →](아카이브-센싱)
 
-**기술 리서치** (46)
+**기술 리서치** (47)
 - 10-22 [Reason Network는 새 암호 프로토콜이 아니라 iroh 위…](<20261022-AI-기술리서치-reason-network-p2p>)
+- 10-22 [Meta Muse는 에이전트가 속는다고 가정하고 승인 권한을 Sen…](<20261022-AI-기술리서치-musemaxxing-meta-muse-personal-agent>)
 - 10-20 [MOSS-Image-Base는 레이아웃을 모듈이 아니라 텍스트로 배…](<20261020-AI-기술리서치-moss-image-base>)
 - 10-05 [Claude Code는 인덱스 없이 모델이 직접 탐색한다](<20261005-AI-기술리서치-claude-code-boris-cherny-talk>)
 - 10-02 [Thursday는 말하는 모델과 일하는 봇을 떼어 놓았다 — GPT…](<20261002-AI-기술리서치-thursday-agent>)
-- 09-26 [Muse는 모델을 믿지 않도록 설계됐다 — Sentinel·대체 토…](<20260926-AI-기술리서치-meta-muse-spark-agent-r2>)
 - [전체 보기 →](아카이브-기술리서치)
 
 **심층 분석·마케팅** (103)

@@ -392,5 +392,5 @@ Reason Network의 기술적 위치는 "iroh 전송 + MCP·훅 주입 + 세션 �
 <!-- nav-start -->
 ---
 
-← [이전 2026-10-20](<20261020-AI-기술리서치-moss-image-base>) · [기술 리서치 아카이브](아카이브-기술리서치)
+← [이전 2026-10-22](<20261022-AI-기술리서치-musemaxxing-meta-muse-personal-agent>) · [기술 리서치 아카이브](아카이브-기술리서치)
 <!-- nav-end -->
