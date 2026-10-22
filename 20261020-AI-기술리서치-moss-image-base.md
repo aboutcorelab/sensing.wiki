@@ -457,5 +457,5 @@ MOSS-Image-Base는 데이터·직렬화 설계로 레이아웃과 긴 글자 성
 <!-- nav-start -->
 ---
 
-← [이전 2026-10-05](<20261005-AI-기술리서치-claude-code-boris-cherny-talk>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-10-22](<20261022-AI-기술리서치-musemaxxing-meta-muse-personal-agent>) →
+← [이전 2026-10-05](<20261005-AI-기술리서치-claude-code-boris-cherny-talk>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-10-22](<20261022-AI-기술리서치-ecc-claude-code-harness>) →
 <!-- nav-end -->
