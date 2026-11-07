@@ -13,12 +13,12 @@
 - 11-03 [에이전트 비용은 사는 쪽까지 조이고, 성능의 여지는 모델 밖 틀로 …](<20261103-AI-센싱-리포트>)
 - [전체 보기 →](아카이브-센싱)
 
-**기술 리서치** (48)
+**기술 리서치** (49)
+- 11-07 [Claude dreaming은 메모리 정리를 워크플로 프로그램으로 …](<20261107-AI-기술리서치-claude-managed-agents-dreaming-dynamic-workflow>)
 - 10-22 [Reason Network는 새 암호 프로토콜이 아니라 iroh 위…](<20261022-AI-기술리서치-reason-network-p2p>)
 - 10-22 [Meta Muse는 에이전트가 속는다고 가정하고 승인 권한을 Sen…](<20261022-AI-기술리서치-musemaxxing-meta-muse-personal-agent>)
 - 10-22 [ECC는 Claude Code 확장 표면을 전부 채웠고 순서 강제는…](<20261022-AI-기술리서치-ecc-claude-code-harness>)
 - 10-20 [MOSS-Image-Base는 레이아웃을 모듈이 아니라 텍스트로 배…](<20261020-AI-기술리서치-moss-image-base>)
-- 10-05 [Claude Code는 인덱스 없이 모델이 직접 탐색한다](<20261005-AI-기술리서치-claude-code-boris-cherny-talk>)
 - [전체 보기 →](아카이브-기술리서치)
 
 **심층 분석·마케팅** (106)
