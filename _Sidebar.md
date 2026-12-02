@@ -14,12 +14,12 @@
 - 11-28 [규칙 문서는 조언에 그쳤고, 금지 요청을 막은 것은 관문이었다](<20261128-AI-센싱-리포트>)
 - [전체 보기 →](아카이브-센싱)
 
-**기술 리서치** (49)
+**기술 리서치** (50)
+- 12-02 [Anthropic knowledge-wiki는 문서 읽기를 구축 시…](<20261202-AI-기술리서치-anthropic-knowledge-wiki-managed-agents>)
 - 11-07 [Claude dreaming은 메모리 정리를 워크플로 프로그램으로 …](<20261107-AI-기술리서치-claude-managed-agents-dreaming-dynamic-workflow>)
 - 10-22 [Reason Network는 새 암호 프로토콜이 아니라 iroh 위…](<20261022-AI-기술리서치-reason-network-p2p>)
 - 10-22 [Meta Muse는 에이전트가 속는다고 가정하고 승인 권한을 Sen…](<20261022-AI-기술리서치-musemaxxing-meta-muse-personal-agent>)
 - 10-22 [ECC는 Claude Code 확장 표면을 전부 채웠고 순서 강제는…](<20261022-AI-기술리서치-ecc-claude-code-harness>)
-- 10-20 [MOSS-Image-Base는 레이아웃을 모듈이 아니라 텍스트로 배…](<20261020-AI-기술리서치-moss-image-base>)
 - [전체 보기 →](아카이브-기술리서치)
 
 **심층 분석·마케팅** (106)

@@ -407,5 +407,5 @@ lead가 쓴 코드는 병렬 분석 뒤 단일 정리를 하는 map-reduce 모�
 <!-- nav-start -->
 ---
 
-← [이전 2026-10-22](<20261022-AI-기술리서치-reason-network-p2p>) · [기술 리서치 아카이브](아카이브-기술리서치)
+← [이전 2026-10-22](<20261022-AI-기술리서치-reason-network-p2p>) · [기술 리서치 아카이브](아카이브-기술리서치) · [다음 2026-12-02](<20261202-AI-기술리서치-anthropic-knowledge-wiki-managed-agents>) →
 <!-- nav-end -->
